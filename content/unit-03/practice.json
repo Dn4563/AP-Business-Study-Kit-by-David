@@ -1,0 +1,695 @@
+{
+ "sections": [
+  {
+   "name": "Set A: Saving and borrowing (3.1-3.2)",
+   "mode": "practice",
+   "tips": [
+    "Read the question first, then the scenario, so you know what to look for.",
+    "Several choices can be true. Pick the one the scenario supports BEST.",
+    "Use the numbers: if a table is given, at least one question needs it.",
+    "Watch for choices that are too extreme (\"always,\" \"guarantees\") or that answer a different question."
+   ],
+   "sources": {
+    "P1": {
+     "title": "Maya and Carlos choose accounts",
+     "attr": "Practice scenario: choosing a savings vehicle.",
+     "label": "Practice scenario written for this kit from your class materials; the company is made up.",
+     "paras": [
+      "Carlos needs $8,000 for college in exactly two years and won't touch his savings before then. Maya has $3,000 for emergencies and needs to reach it quickly if something happens.",
+      "Their bank offers the three accounts below. All are federally insured."
+     ],
+     "table": [
+      [
+       "Account",
+       "Rate (APY)",
+       "Rules"
+      ],
+      [
+       "A: Savings account",
+       "1%",
+       "No minimum, no fee"
+      ],
+      [
+       "B: Money market account",
+       "4%",
+       "$2,500 minimum balance, no fee"
+      ],
+      [
+       "C: Certificate of deposit",
+       "5%",
+       "2-year term, early-withdrawal penalty"
+      ]
+     ]
+    },
+    "P2": {
+     "title": "Joey's raise",
+     "attr": "Practice scenario: barriers to saving.",
+     "label": "Practice scenario written for this kit from your class materials; the company is made up.",
+     "paras": [
+      "Joey's take-home pay rises from $4,000 to $5,000 a month. He sets up an automatic $400 a month into a tax-advantaged retirement account and leaves the other $600 in checking.",
+      "Over six months, inflation pushes his grocery and utility bills up 6%, and his spending on coffee, dining out and weekend trips slowly grows to use up the extra cash. When his dog needs a $1,200 surgery, he has no savings he can reach quickly."
+     ]
+    },
+    "P3": {
+     "title": "Jordan's car loan",
+     "attr": "Practice scenario: comparing loans.",
+     "label": "Practice scenario written for this kit from your class materials; the company is made up.",
+     "paras": [
+      "Jordan wants a $12,000 used car. She has $3,000 saved and steady part-time income. Three lenders made offers."
+     ],
+     "table": [
+      [
+       "Loan",
+       "Amount",
+       "APR",
+       "Other terms"
+      ],
+      [
+       "A",
+       "$12,000",
+       "9%",
+       "No down payment"
+      ],
+      [
+       "B",
+       "$9,000",
+       "6%",
+       "Requires her $3,000 as a down payment"
+      ],
+      [
+       "C",
+       "$12,000",
+       "18%",
+       "No credit check"
+      ]
+     ]
+    },
+    "P4": {
+     "title": "Three debts",
+     "attr": "Practice scenario: paying down debt.",
+     "label": "Practice scenario written for this kit from your class materials; the company is made up.",
+     "paras": [
+      "Andre has some extra money each month after making all his minimum payments. He owes:"
+     ],
+     "table": [
+      [
+       "Debt",
+       "Balance",
+       "APR"
+      ],
+      [
+       "Credit card",
+       "$3,000",
+       "22%"
+      ],
+      [
+       "Student loan",
+       "$12,000",
+       "4.5%"
+      ],
+      [
+       "Auto loan",
+       "$15,000",
+       "6%"
+      ]
+     ]
+    }
+   },
+   "questions": [
+    {
+     "id": "U3-1",
+     "type": "mcq",
+     "skill": "Evaluate savings options",
+     "topic": "3.1 Where to keep savings",
+     "stem": "Which account fits Carlos's goal BEST?",
+     "options": [
+      "A, because a savings account with no minimum is safest for a large goal",
+      "B, because it pays the most of the three accounts",
+      "Any of them, since all three are insured",
+      "C, the CD"
+     ],
+     "ans": 3,
+     "exp": "He doesn't need the money for two years, so locking it in a 5% CD earns the most.",
+     "why": [
+      "All three are insured; A just earns the least.",
+      "C pays more, and Carlos doesn't need access.",
+      "They earn very different amounts.",
+      ""
+     ],
+     "src": "P1"
+    },
+    {
+     "id": "U3-2",
+     "type": "mcq",
+     "skill": "Evaluate savings options",
+     "topic": "3.1 Where to keep savings",
+     "stem": "Which account fits Maya's emergency fund BEST?",
+     "options": [
+      "C, because the highest rate always wins for any kind of savings goal",
+      "B, the money market account",
+      "A, because emergency money shouldn't earn any interest",
+      "None; emergency money belongs in cash at home"
+     ],
+     "ans": 1,
+     "exp": "She keeps quick access and her $3,000 meets the $2,500 minimum, so she earns 4% instead of 1%.",
+     "why": [
+      "A CD locks her money and charges a penalty.",
+      "",
+      "It should earn what it can while staying reachable.",
+      "Cash earns nothing and can be lost or stolen."
+     ],
+     "src": "P1"
+    },
+    {
+     "id": "U3-3",
+     "type": "mcq",
+     "skill": "Trade-offs",
+     "topic": "3.1 Where to keep savings",
+     "stem": "If Maya chose Account C instead, what is the MAIN drawback?",
+     "options": [
+      "Losing her deposit insurance, since CDs aren't insured the way savings are",
+      "Earning less interest than in A",
+      "Paying a penalty to reach it early",
+      "Needing a $2,500 minimum"
+     ],
+     "ans": 2,
+     "exp": "A CD trades access for rate, which is wrong for money that may be needed suddenly.",
+     "why": [
+      "CDs at insured banks are insured.",
+      "C pays the most.",
+      "",
+      "That's Account B's rule."
+     ],
+     "src": "P1"
+    },
+    {
+     "id": "U3-4",
+     "type": "mcq",
+     "skill": "Calculate",
+     "topic": "3.1 Interest",
+     "stem": "About how much MORE interest would Carlos's $8,000 earn in one year in Account C than in Account A?",
+     "options": [
+      "$40, since the 5% and 1% rates only differ by 4 percentage points",
+      "$400",
+      "$80",
+      "$320"
+     ],
+     "ans": 3,
+     "exp": "C: $8,000 × 5% = $400. A: $8,000 × 1% = $80. Difference: $320.",
+     "why": [
+      "4% of $8,000 is $320.",
+      "That's C's total, not the difference.",
+      "That's A's total.",
+      ""
+     ],
+     "src": "P1"
+    },
+    {
+     "id": "U3-5",
+     "type": "mcq",
+     "skill": "Barriers to saving",
+     "topic": "3.1 Barriers",
+     "stem": "Which BEST explains why Joey had no emergency money despite a $1,000 raise?",
+     "options": [
+      "His retirement account's tax penalties cut his income below what he spends",
+      "He saved a fixed percentage instead of a fixed amount",
+      "Inflation and lifestyle inflation used up the extra",
+      "Banking laws limited how much he could keep in checking"
+     ],
+     "ans": 2,
+     "exp": "Rising prices (an external factor) and growing spending (a psychological one) absorbed the $600.",
+     "why": [
+      "Nothing says he withdrew or paid penalties.",
+      "Not the issue described.",
+      "",
+      "No such limit."
+     ],
+     "src": "P2"
+    },
+    {
+     "id": "U3-6",
+     "type": "mcq",
+     "skill": "Incentives",
+     "topic": "3.1 Incentives",
+     "stem": "Joey's $400 a month into a retirement account uses which two saving tools?",
+     "options": [
+      "A certificate of deposit and federal deposit insurance on his whole balance",
+      "Automation and a tax-advantaged plan",
+      "Impulse control and an emergency fund",
+      "Lifestyle inflation and a 529 plan"
+     ],
+     "ans": 1,
+     "exp": "The money moves automatically each paycheck into a tax-advantaged retirement account.",
+     "why": [
+      "Neither is described.",
+      "",
+      "The retirement money isn't an emergency fund.",
+      "A 529 is for education."
+     ],
+     "src": "P2"
+    },
+    {
+     "id": "U3-7",
+     "type": "mcq",
+     "skill": "Trade-offs",
+     "topic": "3.1 Incentives",
+     "stem": "If Joey takes $1,200 out of his retirement account for the vet bill, what is the main trade-off?",
+     "options": [
+      "He keeps his checking balance but loses his deposit insurance on everything",
+      "He avoids new debt but loses tax-advantaged growth",
+      "He ends lifestyle inflation but gives up checking interest",
+      "He lowers his cost of living but exposes his data"
+     ],
+     "ans": 1,
+     "exp": "Early withdrawals can bring penalties and take money away from long-term goals.",
+     "why": [
+      "Insurance isn't affected.",
+      "",
+      "Neither follows.",
+      "Unrelated."
+     ],
+     "src": "P2"
+    },
+    {
+     "id": "U3-8",
+     "type": "mcq",
+     "skill": "Recommend",
+     "topic": "3.1 Savings plan",
+     "stem": "Without stopping his retirement saving, what should Joey do with the $600 to prevent this next time?",
+     "options": [
+      "Put all of it into a 5-year CD so he can't touch it until the term finally ends",
+      "Keep it in a mobile payment app for quick access",
+      "Automate part of it into an emergency fund",
+      "Spend it before inflation raises prices more"
+     ],
+     "ans": 2,
+     "exp": "Automatic transfers into a high-yield savings or money market account build reachable emergency money.",
+     "why": [
+      "A locked CD fails as an emergency fund.",
+      "Apps aren't insured and pay no interest.",
+      "",
+      "That's the problem, not the fix."
+     ],
+     "src": "P2"
+    },
+    {
+     "id": "U3-9",
+     "type": "mcq",
+     "skill": "Compare loans",
+     "topic": "3.2 Loan terms",
+     "stem": "Which loan would MOST likely cost Jordan the least in total?",
+     "options": [
+      "Loan B",
+      "Loan A, because not paying anything up front always makes a loan cheaper",
+      "Loan C, because no credit check means no fees",
+      "All cost the same over time"
+     ],
+     "ans": 0,
+     "exp": "B borrows the least ($9,000) at the lowest APR (6%).",
+     "why": [
+      "",
+      "She'd borrow more at a higher rate.",
+      "Its 18% APR is the most expensive.",
+      "Different amounts and rates."
+     ],
+     "src": "P3"
+    },
+    {
+     "id": "U3-10",
+     "type": "mcq",
+     "skill": "Explain",
+     "topic": "3.2 Creditworthiness",
+     "stem": "Why does Loan C most likely charge 18%?",
+     "options": [
+      "Because the car is worth more under Loan C than under the other loans",
+      "With no credit check, the lender takes more risk",
+      "Consumer protection laws require it",
+      "Bigger loans always cost 18%"
+     ],
+     "ans": 1,
+     "exp": "Lenders charge riskier borrowers more; skipping the credit check means accepting more risk.",
+     "why": [
+      "The car is the same.",
+      "",
+      "Laws don't set that rate.",
+      "A is the same size at 9%."
+     ],
+     "src": "P3"
+    },
+    {
+     "id": "U3-11",
+     "type": "mcq",
+     "skill": "Trade-offs",
+     "topic": "3.2 Down payment",
+     "stem": "What is the main DISADVANTAGE of using her $3,000 for Loan B's down payment?",
+     "options": [
+      "She'd have no savings left for emergencies",
+      "Her APR would rise because she put money down at the start of the loan",
+      "She'd borrow more money in total",
+      "The loan would become unsecured"
+     ],
+     "ans": 0,
+     "exp": "A down payment lowers the loan, but it can empty the savings she'd need if something goes wrong.",
+     "why": [
+      "",
+      "A down payment improves terms.",
+      "She'd borrow less.",
+      "The car still backs it."
+     ],
+     "src": "P3"
+    },
+    {
+     "id": "U3-12",
+     "type": "mcq",
+     "skill": "Apply",
+     "topic": "3.2 Secured loans",
+     "stem": "If Jordan loses her job and stops paying Loan B, what can the lender do?",
+     "options": [
+      "Nothing, because a car loan is an unsecured loan like a credit card",
+      "Take the car, which is the collateral",
+      "Take her savings account",
+      "Cancel the debt"
+     ],
+     "ans": 1,
+     "exp": "An auto loan is secured by the car; after default, the lender may take it.",
+     "why": [
+      "Auto loans are secured.",
+      "",
+      "Only the collateral backs the loan.",
+      "She still owes it."
+     ],
+     "src": "P3"
+    },
+    {
+     "id": "U3-13",
+     "type": "mcq",
+     "skill": "Debt strategy",
+     "topic": "3.2 Managing debt",
+     "stem": "To pay the LEAST total interest, where should Andre send his extra money first?",
+     "options": [
+      "The auto loan, because it is the biggest balance and so costs the most",
+      "Split it equally among all three",
+      "The credit card",
+      "The student loan"
+     ],
+     "ans": 2,
+     "exp": "The high-rate method pays the highest-APR debt (22%) first and saves the most.",
+     "why": [
+      "The highest RATE costs the most per dollar.",
+      "Doesn't target the costliest debt.",
+      "",
+      "Lowest rate."
+     ],
+     "src": "P4"
+    },
+    {
+     "id": "U3-14",
+     "type": "mcq",
+     "skill": "Debt strategy",
+     "topic": "3.2 Managing debt",
+     "stem": "Andre's friend says to always pay the smallest balance first to stay motivated (the snowball method). Compared with the high-rate method, what is the snowball method's general drawback?",
+     "options": [
+      "It always damages your credit score, because large balances stay open for longer",
+      "It's illegal under consumer protection laws",
+      "It only works with a balance transfer",
+      "It can cost more total interest"
+     ],
+     "ans": 3,
+     "exp": "The snowball targets small balances for motivation, so higher-rate debts may wait longer. In Andre's case both methods start with the card, since it's the smallest AND the highest rate.",
+     "why": [
+      "Paying any debt on time doesn't damage credit.",
+      "It's legal.",
+      "No transfer needed.",
+      ""
+     ],
+     "src": "P4"
+    },
+    {
+     "id": "U3-15",
+     "type": "mcq",
+     "skill": "Inflation",
+     "topic": "3.1 Inflation",
+     "stem": "A savings account pays 2% APY while inflation is 4%. What happens to the saver's purchasing power?",
+     "options": [
+      "It grows by 6%, since interest and inflation both add to what the money buys",
+      "It grows by 2%",
+      "It falls by about 2% a year",
+      "It stays the same, since the account is insured"
+     ],
+     "ans": 2,
+     "exp": "Real return = 2% − 4% = −2%.",
+     "why": [
+      "Inflation subtracts.",
+      "That ignores inflation.",
+      "",
+      "Insurance doesn't protect against inflation."
+     ]
+    },
+    {
+     "id": "U3-16",
+     "type": "mcq",
+     "skill": "Account types",
+     "topic": "3.1 Incentives",
+     "stem": "Luis works for a nonprofit hospital, wants a tax break for retirement and also has a health plan whose unused money rolls over. Which pair fits?",
+     "options": [
+      "403(b) and HSA",
+      "401(k) and FSA, the plans for nonprofit workers and health money that rolls over",
+      "529 and HSA",
+      "Roth IRA and FSA"
+     ],
+     "ans": 0,
+     "exp": "Nonprofit employer plan = 403(b); health money that rolls over = HSA.",
+     "why": [
+      "",
+      "401(k) is for-profit; FSA money doesn't roll over.",
+      "A 529 is for education.",
+      "FSA money typically doesn't roll over."
+     ]
+    },
+    {
+     "id": "U3-17",
+     "type": "mcq",
+     "skill": "Credit reports",
+     "topic": "3.2 Creditworthiness",
+     "stem": "A high-income applicant gets a higher mortgage rate than average. Which item on her credit report MOST likely caused it?",
+     "options": [
+      "Late payments and maxed-out cards",
+      "A long history of keeping a high balance in her money market account",
+      "Regular transfers into a high-yield savings account",
+      "A bonus tied to her company's profits"
+     ],
+     "ans": 0,
+     "exp": "Late payments (character) and high utilization make a borrower look riskier.",
+     "why": [
+      "",
+      "That signals good habits.",
+      "Saving isn't a risk.",
+      "Not a credit-report item."
+     ]
+    },
+    {
+     "id": "U3-18",
+     "type": "mcq",
+     "skill": "Alternative financial services",
+     "topic": "3.2 Where people borrow",
+     "stem": "Without a bank account, Sean pays to cash paychecks and once took a payday loan. Which idea describes his situation?",
+     "options": [
+      "Lifestyle inflation, because his spending rose as his income went up each year",
+      "Real return",
+      "An employer match",
+      "The poverty tax"
+     ],
+     "ans": 3,
+     "exp": "Not having a bank account makes life more expensive.",
+     "why": [
+      "These are fees for being unbanked.",
+      "That's about savings growth.",
+      "That's free money.",
+      ""
+     ]
+    },
+    {
+     "id": "U3-19",
+     "type": "mcq",
+     "skill": "BNPL",
+     "topic": "3.2 Credit",
+     "stem": "A shopper uses \"pay in 4, 0% interest\" on six small orders in one month. What is the BEST evaluation?",
+     "options": [
+      "It's free money, because 0% interest means the shopper never has to pay it back",
+      "It's a secured loan backed by the orders",
+      "It builds savings automatically",
+      "It's still unsecured debt that can pile up"
+     ],
+     "ans": 3,
+     "exp": "BNPL is an unsecured loan; many small ones add up like credit card debt.",
+     "why": [
+      "It must be repaid.",
+      "BNPL is unsecured.",
+      "It's borrowing.",
+      ""
+     ]
+    },
+    {
+     "id": "U3-20",
+     "type": "mcq",
+     "skill": "Bankruptcy",
+     "topic": "3.2 Managing debt",
+     "stem": "A borrower wants to keep her house and car but needs a court-approved plan to repay creditors. Which option fits?",
+     "options": [
+      "Chapter 13 bankruptcy",
+      "Chapter 7 bankruptcy, the type that lets borrowers keep all of their assets",
+      "A balance transfer",
+      "A grace period"
+     ],
+     "ans": 0,
+     "exp": "Chapter 13 (reorganization): keep assets, follow a repayment plan.",
+     "why": [
+      "",
+      "Chapter 7 sells non-exempt assets.",
+      "That only moves card debt.",
+      "Not a repayment plan."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Math drills: real return, loan costs, fees",
+   "mode": "practice",
+   "tips": [
+    "Read the question first, then the scenario, so you know what to look for.",
+    "Several choices can be true. Pick the one the scenario supports BEST.",
+    "Use the numbers: if a table is given, at least one question needs it.",
+    "Watch for choices that are too extreme (\"always,\" \"guarantees\") or that answer a different question."
+   ],
+   "sources": {},
+   "questions": [
+    {
+     "id": "U3M-1",
+     "type": "mcq",
+     "skill": "Calculate",
+     "topic": "Real return",
+     "stem": "A CD pays 4.5% APY. Inflation is 2.5%. What is the real return?",
+     "options": [
+      "7%, since the interest and inflation rates are added together",
+      "4.5%",
+      "2%",
+      "-2%"
+     ],
+     "ans": 2,
+     "exp": "4.5% − 2.5% = 2%.",
+     "why": [
+      "Inflation is subtracted.",
+      "That's the nominal return.",
+      "",
+      "Backwards."
+     ]
+    },
+    {
+     "id": "U3M-2",
+     "type": "mcq",
+     "skill": "Calculate",
+     "topic": "Real wage",
+     "stem": "Your pay rises 5% while inflation is 3%. What is your real wage change?",
+     "options": [
+      "+8%, because both the raise and inflation push your pay upward",
+      "+2%",
+      "+5%",
+      "-2%"
+     ],
+     "ans": 1,
+     "exp": "5% − 3% = 2%.",
+     "why": [
+      "Subtract inflation.",
+      "",
+      "Ignores inflation.",
+      "Backwards."
+     ]
+    },
+    {
+     "id": "U3M-3",
+     "type": "mcq",
+     "skill": "Calculate",
+     "topic": "Loan cost",
+     "stem": "Loan X: $250 a month for 48 months. Loan Y: $350 a month for 30 months. How much more does X cost in total?",
+     "options": [
+      "$100 less, because its monthly payment is $100 smaller than Y's",
+      "$500 more",
+      "The same",
+      "$1,500 more"
+     ],
+     "ans": 3,
+     "exp": "X: $250 × 48 = $12,000. Y: $350 × 30 = $10,500. Difference: $1,500.",
+     "why": [
+      "Multiply by the months.",
+      "X is $12,000, Y is $10,500.",
+      "$12,000 ≠ $10,500.",
+      ""
+     ]
+    },
+    {
+     "id": "U3M-4",
+     "type": "mcq",
+     "skill": "Calculate",
+     "topic": "Payday loan",
+     "stem": "A payday loan charges $15 per $100 for two weeks. What does a $400 loan cost for two weeks?",
+     "options": [
+      "$60",
+      "$15, since the fee is a flat $15 no matter how much money you borrow",
+      "$400",
+      "$6"
+     ],
+     "ans": 0,
+     "exp": "4 × $15 = $60.",
+     "why": [
+      "",
+      "It's $15 per $100.",
+      "That's the loan, not the fee.",
+      "Off by 10."
+     ]
+    },
+    {
+     "id": "U3M-5",
+     "type": "mcq",
+     "skill": "Calculate",
+     "topic": "Check cashing",
+     "stem": "A 3% fee is charged to cash each $800 paycheck, 26 paychecks a year. What is the yearly cost?",
+     "options": [
+      "$24, since the 3% fee is only charged one time on the first paycheck",
+      "$624",
+      "$240",
+      "$78"
+     ],
+     "ans": 1,
+     "exp": "$800 × 3% = $24 per paycheck × 26 = $624.",
+     "why": [
+      "It's charged every time.",
+      "",
+      "Wrong multiplication.",
+      "That's 26 × $3."
+     ]
+    },
+    {
+     "id": "U3M-6",
+     "type": "mcq",
+     "skill": "Calculate",
+     "topic": "Interest",
+     "stem": "$5,000 sits for one year at 1% APY or at 4.5% APY. How much more does the 4.5% account earn?",
+     "options": [
+      "$175",
+      "$3.50, since the gap between the two rates is only 3.5 points",
+      "$225",
+      "$50"
+     ],
+     "ans": 0,
+     "exp": "$225 − $50 = $175.",
+     "why": [
+      "",
+      "3.5% of $5,000 is $175.",
+      "That's the 4.5% total.",
+      "That's the 1% total."
+     ]
+    }
+   ]
+  }
+ ]
+}

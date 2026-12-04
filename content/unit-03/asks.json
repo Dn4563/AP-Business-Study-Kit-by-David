@@ -1,0 +1,1976 @@
+{
+ "Income": [
+  {
+   "q": "Priya works part-time at a café, rents out a spare room and gets a small payment from a government program. How many sources of income does she have?",
+   "right": "Three",
+   "wrong": [
+    [
+     "One, because only the café job counts as real income",
+     "Rent and government programs are income too."
+    ],
+    [
+     "Two: the job and the rent",
+     "Government programs count too."
+    ],
+    [
+     "None, since she doesn't work full-time",
+     "Any money received is income."
+    ]
+   ],
+   "exp": "Income is any money received: wages, rent, government programs, investments."
+  }
+ ],
+ "Saving": [
+  {
+   "q": "Malik gets $200 for his birthday. He spends $50 and puts $150 in a jar for a bike next summer. Which part is saving?",
+   "right": "The $150 set aside for the bike",
+   "wrong": [
+    [
+     "The $50 he spent on things he wanted right away",
+     "Spending now is the opposite of saving."
+    ],
+    [
+     "All $200, because it was a gift",
+     "Only what he sets aside counts."
+    ],
+    [
+     "None, since a jar earns no interest",
+     "It's still saving, just not earning interest."
+    ]
+   ],
+   "exp": "Saving is setting part of current income aside for future use."
+  }
+ ],
+ "Reasons to save": [
+  {
+   "q": "Which goal is an example of saving for an EMERGENCY rather than a planned purchase?",
+   "right": "Covering bills if you lose your job",
+   "wrong": [
+    [
+     "Paying for college tuition in four years",
+     "Tuition is a planned major purchase."
+    ],
+    [
+     "Buying a car next spring",
+     "A car is a planned purchase."
+    ],
+    [
+     "Retiring at 65",
+     "Retirement is a long-term goal."
+    ]
+   ],
+   "exp": "People save for major purchases, long-term goals like retirement, and emergencies."
+  }
+ ],
+ "Financial asset": [
+  {
+   "q": "Which of these is a financial asset for Dana?",
+   "right": "The $900 in her savings account",
+   "wrong": [
+    [
+     "The $300 she owes on her credit card at the end of the month",
+     "Money owed is a liability, not an asset."
+    ],
+    [
+     "Her monthly phone bill",
+     "A bill is an expense."
+    ],
+    [
+     "A loan she plans to take out",
+     "Borrowing creates a liability."
+    ]
+   ],
+   "exp": "A financial asset is something you own with money value: cash, bank deposits, stocks, bonds."
+  }
+ ],
+ "Interest (on savings)": [
+  {
+   "q": "Leo keeps $1,000 in a savings account, and after a year the bank adds $40. What is the $40?",
+   "right": "Interest the bank paid him",
+   "wrong": [
+    [
+     "A fee the bank charged him for holding his money for a whole year",
+     "A fee would take money away."
+    ],
+    [
+     "A loan he must repay",
+     "He didn't borrow anything."
+    ],
+    [
+     "His APR",
+     "APR is the cost of borrowing."
+    ]
+   ],
+   "exp": "Banks pay interest to savers for keeping money with them."
+  }
+ ],
+ "Interest earned depends on": [
+  {
+   "q": "Two friends both save $500 at the same bank, but one earns more interest. Which difference could explain it?",
+   "right": "Different account types",
+   "wrong": [
+    [
+     "One friend lives closer to a branch, so the bank pays her more",
+     "Distance doesn't set interest."
+    ],
+    [
+     "Their ages",
+     "Age doesn't set the rate."
+    ],
+    [
+     "One deposited on a Monday",
+     "The day doesn't matter."
+    ]
+   ],
+   "exp": "Interest depends on the rate, the amount, the type of account and the economy."
+  }
+ ],
+ "APY (Annual Percentage Yield)": [
+  {
+   "q": "Account A pays 1% APY; Account B pays 4% APY. On $2,000 for a year, about how much more does B earn?",
+   "right": "$60 more",
+   "wrong": [
+    [
+     "$3 more, because the difference between the two rates is just 3",
+     "3% of $2,000 is $60, not $3."
+    ],
+    [
+     "$80 more",
+     "That's B's total, not the difference."
+    ],
+    [
+     "$20 more",
+     "That's A's total."
+    ]
+   ],
+   "exp": "B earns $80 and A earns $20, so B earns $60 more."
+  }
+ ],
+ "Inconsistent income": [
+  {
+   "q": "Ruby drives for a delivery app: $1,400 one month, $500 the next. Which barrier to saving does she face most?",
+   "right": "Inconsistent income",
+   "wrong": [
+    [
+     "Lifestyle inflation, because her spending rises every time she gets a raise",
+     "Nothing says her spending is rising."
+    ],
+    [
+     "Impulse buying",
+     "Nothing about unplanned purchases."
+    ],
+    [
+     "A high minimum balance",
+     "That's an account rule, not a barrier."
+    ]
+   ],
+   "exp": "Pay that changes month to month makes it hard to set a portion aside."
+  }
+ ],
+ "High recurring expenses": [
+  {
+   "q": "After rent, a car payment, utilities and insurance, Jamal has $20 left each month. What's his main barrier to saving?",
+   "right": "High recurring expenses",
+   "wrong": [
+    [
+     "Impulse buying, because he buys things he didn't plan on at the store",
+     "The scenario is about regular bills."
+    ],
+    [
+     "Inconsistent income",
+     "Nothing says his pay changes."
+    ],
+    [
+     "Inflation alone",
+     "The bills, not prices, are named."
+    ]
+   ],
+   "exp": "Regular bills like rent and loans leave less income to save."
+  }
+ ],
+ "Impulse buying": [
+  {
+   "q": "Tess plans to save $100 but sees a flash sale on sneakers and buys them on the spot. Which barrier is this?",
+   "right": "Impulse buying",
+   "wrong": [
+    [
+     "High recurring expenses, since sneakers are a regular monthly cost for her",
+     "A one-time unplanned buy isn't a recurring bill."
+    ],
+    [
+     "Lifestyle inflation",
+     "Nothing says her income rose."
+    ],
+    [
+     "Inconsistent income",
+     "Her income isn't mentioned."
+    ]
+   ],
+   "exp": "Instant gratification leads to unplanned purchases that leave less for goals."
+  }
+ ],
+ "Lifestyle inflation": [
+  {
+   "q": "Carlos gets a $500-a-month raise. Within months he has a nicer apartment and eats out more, and his savings haven't grown. This is:",
+   "right": "Lifestyle inflation",
+   "wrong": [
+    [
+     "Inflation, because the general level of prices in his city went up",
+     "His own spending rose, not prices."
+    ],
+    [
+     "Impulse buying",
+     "These are steady upgrades, not one-time buys."
+    ],
+    [
+     "Inconsistent income",
+     "His income went up and stayed up."
+    ]
+   ],
+   "exp": "Spending grows with income, so the extra money isn't saved."
+  }
+ ],
+ "External PESTEL barriers": [
+  {
+   "q": "A recession hits and Mia's hours at work are cut. Which kind of barrier to saving is this?",
+   "right": "An external economic factor",
+   "wrong": [
+    [
+     "A psychological barrier, because she feels worried about money every day",
+     "The cause is outside her: the economy."
+    ],
+    [
+     "Lifestyle inflation",
+     "Her income fell, not rose."
+    ],
+    [
+     "Impulse buying",
+     "Nothing about unplanned purchases."
+    ]
+   ],
+   "exp": "Economic conditions are external PESTEL factors that affect income and saving."
+  }
+ ],
+ "Psychological barriers": [
+  {
+   "q": "Which pair do the slides call some of the HARDEST barriers to overcome?",
+   "right": "Impulse buying and lifestyle inflation",
+   "wrong": [
+    [
+     "A recession and new government tax policies that change how much you keep",
+     "Those are external factors."
+    ],
+    [
+     "High rent and utility bills",
+     "Those are recurring expenses."
+    ],
+    [
+     "Low and inconsistent pay",
+     "That's an income barrier."
+    ]
+   ],
+   "exp": "Psychological factors like impulse buying and lifestyle inflation are the hardest to beat."
+  }
+ ],
+ "Automated savings plan": [
+  {
+   "q": "Ana sets her paycheck so $100 moves to savings automatically every payday. What does this do for her?",
+   "right": "Makes saving consistent and less tempting to skip",
+   "wrong": [
+    [
+     "Cuts her income taxes, because any automated saving is tax-free",
+     "Automating by itself gives no tax benefit."
+    ],
+    [
+     "Guarantees a higher interest rate",
+     "The account sets the rate."
+    ],
+    [
+     "Insures the money above $250,000",
+     "Insurance has nothing to do with automation."
+    ]
+   ],
+   "exp": "Automation makes saving consistent and reduces the urge to spend; it doesn't create tax benefits."
+  }
+ ],
+ "Retirement savings plans": [
+  {
+   "q": "Why does the government give tax benefits to retirement savings plans like a 401(k)?",
+   "right": "To encourage people to save for retirement",
+   "wrong": [
+    [
+     "To make sure every worker retires at exactly the same age, no matter their job",
+     "That's not the purpose."
+    ],
+    [
+     "To pay for unemployment insurance",
+     "Unrelated."
+    ],
+    [
+     "To raise interest rates",
+     "Tax breaks don't set rates."
+    ]
+   ],
+   "exp": "Tax benefits such as lower taxable income reward saving for retirement."
+  }
+ ],
+ "401(k)": [
+  {
+   "q": "Sam works for a for-profit tech company that offers a retirement plan through payroll. It's most likely a:",
+   "right": "401(k)",
+   "wrong": [
+    [
+     "403(b), because every employer plan offered through a paycheck is called that",
+     "A 403(b) is for nonprofits."
+    ],
+    [
+     "529 plan",
+     "That's for education."
+    ],
+    [
+     "HSA",
+     "That's for health costs."
+    ]
+   ],
+   "exp": "A 401(k) is the employer-sponsored plan at a for-profit company."
+  }
+ ],
+ "403(b)": [
+  {
+   "q": "Nora is a teacher at a nonprofit school. Her employer's retirement plan is most likely a:",
+   "right": "403(b)",
+   "wrong": [
+    [
+     "401(k), the plan that only government agencies and nonprofit schools can offer",
+     "The 401(k) is the for-profit version."
+    ],
+    [
+     "Roth IRA through her employer",
+     "A Roth IRA is an individual account."
+    ],
+    [
+     "CD",
+     "A CD isn't a retirement plan."
+    ]
+   ],
+   "exp": "A 403(b) is the employer-sponsored plan at a nonprofit."
+  }
+ ],
+ "Roth IRA": [
+  {
+   "q": "Kai puts money he has ALREADY paid taxes on into a retirement account, and his withdrawals in retirement will be tax-free. Which account is it?",
+   "right": "A Roth IRA",
+   "wrong": [
+    [
+     "A traditional 401(k), where you pay taxes on everything when you take it out later",
+     "That's the opposite tax timing."
+    ],
+    [
+     "An FSA",
+     "FSAs are for health costs."
+    ],
+    [
+     "A money market account",
+     "No special tax treatment."
+    ]
+   ],
+   "exp": "Roth IRA: after-tax money in, tax-free growth and withdrawals in retirement."
+  }
+ ],
+ "Employer match": [
+  {
+   "q": "Lena's employer matches 401(k) contributions up to 5% of pay. She contributes 2%. What is she missing?",
+   "right": "Free money from the match",
+   "wrong": [
+    [
+     "Lower interest on her credit cards, because the match also pays down her debt",
+     "The match goes into the retirement account."
+    ],
+    [
+     "Deposit insurance",
+     "Unrelated to the match."
+    ],
+    [
+     "A higher salary",
+     "The match isn't salary."
+    ]
+   ],
+   "exp": "An employer match is free money; contributing less than the match leaves it on the table."
+  }
+ ],
+ "Health Savings Account (HSA)": [
+  {
+   "q": "Omar has $400 left in his health account at year's end, and it carries over to next year. Which account does he most likely have?",
+   "right": "An HSA",
+   "wrong": [
+    [
+     "An FSA, the health account where any money you don't spend always rolls over",
+     "FSA money typically does NOT roll over."
+    ],
+    [
+     "A 529 plan",
+     "That's for education."
+    ],
+    [
+     "A CD",
+     "Not a health account."
+    ]
+   ],
+   "exp": "HSA money rolls over; FSA money typically doesn't."
+  }
+ ],
+ "Flexible Spending Account (FSA)": [
+  {
+   "q": "In December, Bea rushes to buy glasses with her health account because unused money will be lost. Which account has this rule?",
+   "right": "An FSA",
+   "wrong": [
+    [
+     "An HSA, because health savings accounts expire on December 31 every year",
+     "HSA money rolls over."
+    ],
+    [
+     "A Roth IRA",
+     "Retirement money doesn't expire."
+    ],
+    [
+     "A savings account",
+     "No use-it-or-lose-it rule."
+    ]
+   ],
+   "exp": "FSA money typically does not roll over: use it or lose it."
+  }
+ ],
+ "529 plan": [
+  {
+   "q": "A family wants a state-sponsored account with tax advantages for their child's future tuition. Which fits?",
+   "right": "A 529 plan",
+   "wrong": [
+    [
+     "A 403(b), since it's the plan built for families saving for a child's schooling",
+     "A 403(b) is a nonprofit retirement plan."
+    ],
+    [
+     "An FSA",
+     "That's for health costs."
+    ],
+    [
+     "A mobile payment account",
+     "No tax advantages."
+    ]
+   ],
+   "exp": "A 529 plan is a state-sponsored, tax-advantaged education account."
+  }
+ ],
+ "Inflation": [
+  {
+   "q": "Over a year, prices for groceries, rent and gas all rise about 4%. What happens to Zoe's $1,000 in a jar?",
+   "right": "It buys less than before",
+   "wrong": [
+    [
+     "It earns 4% interest, since money grows along with the prices it buys",
+     "Cash in a jar earns nothing."
+    ],
+    [
+     "It buys the same amount",
+     "Higher prices mean less buying power."
+    ],
+    [
+     "It is insured against the loss",
+     "Insurance doesn't cover inflation."
+    ]
+   ],
+   "exp": "Inflation lowers what each dollar can buy."
+  }
+ ],
+ "Purchasing power": [
+  {
+   "q": "If inflation speeds up, what happens to the purchasing power of money?",
+   "right": "It falls",
+   "wrong": [
+    [
+     "It rises, because people have to spend more dollars to buy the same things",
+     "More dollars needed means each buys less."
+    ],
+    [
+     "It stays the same",
+     "Inflation changes it."
+    ],
+    [
+     "It doubles",
+     "No."
+    ]
+   ],
+   "exp": "Purchasing power moves opposite to inflation."
+  }
+ ],
+ "Real return": [
+  {
+   "q": "A CD pays 5% while inflation is 3%. What is the real return?",
+   "right": "2%",
+   "wrong": [
+    [
+     "8%, because you add the interest rate and the inflation rate together",
+     "Inflation is subtracted, not added."
+    ],
+    [
+     "5%",
+     "That's the nominal return."
+    ],
+    [
+     "-2%",
+     "That would be 3% minus 5%."
+    ]
+   ],
+   "exp": "Real return = nominal return − inflation = 5% − 3% = 2%."
+  }
+ ],
+ "Real wage change": [
+  {
+   "q": "Jess gets a 3% raise in a year when inflation is 4%. What is her real wage change?",
+   "right": "A 1% cut",
+   "wrong": [
+    [
+     "A 7% raise, since both the raise and inflation push her pay upward",
+     "Inflation is subtracted."
+    ],
+    [
+     "A 3% raise",
+     "That ignores inflation."
+    ],
+    [
+     "No change",
+     "3% − 4% isn't zero."
+    ]
+   ],
+   "exp": "Real wage change = 3% − 4% = −1%: she can buy less than before."
+  }
+ ],
+ "Economic factors and saving": [
+  {
+   "q": "Which is an ECONOMIC factor that makes saving harder?",
+   "right": "A rising cost of living",
+   "wrong": [
+    [
+     "A new law that requires banks to explain their fees to every customer clearly",
+     "That's a legal factor."
+    ],
+    [
+     "A tax break for retirement saving",
+     "That's political and helps saving."
+    ],
+    [
+     "Buying on impulse",
+     "That's psychological."
+    ]
+   ],
+   "exp": "Recessions, job loss and rising living costs are economic factors."
+  }
+ ],
+ "Political factors and saving": [
+  {
+   "q": "Congress passes a tax break for money put into childcare savings accounts. Which PESTEL factor is this, and its effect?",
+   "right": "Political; it encourages saving",
+   "wrong": [
+    [
+     "Economic; it raises prices across the country and makes saving harder",
+     "Tax policy is political."
+    ],
+    [
+     "Legal; it insures deposits",
+     "Insurance is a legal protection, not this."
+    ],
+    [
+     "Social; it discourages saving",
+     "It's a tax policy and it encourages saving."
+    ]
+   ],
+   "exp": "Government tax policy is a political factor that can encourage saving."
+  }
+ ],
+ "Legal factors and saving": [
+  {
+   "q": "Laws that regulate how banks and credit unions operate mainly help savers by:",
+   "right": "Protecting consumers and stability",
+   "wrong": [
+    [
+     "Guaranteeing that every savings account pays the same high interest rate",
+     "Laws don't set one rate for all."
+    ],
+    [
+     "Raising their income",
+     "Regulation doesn't pay savers."
+    ],
+    [
+     "Ending inflation",
+     "Not what bank laws do."
+    ]
+   ],
+   "exp": "Legal factors protect consumers and promote financial stability."
+  }
+ ],
+ "Savings vehicle": [
+  {
+   "q": "Which of these is a savings vehicle?",
+   "right": "A certificate of deposit",
+   "wrong": [
+    [
+     "A credit card that gives cash-back rewards whenever you make a purchase",
+     "A credit card is a way to borrow."
+    ],
+    [
+     "A car loan",
+     "A loan is borrowing."
+    ],
+    [
+     "A paycheck",
+     "That's income."
+    ]
+   ],
+   "exp": "A savings vehicle is an account or product that holds savings: savings accounts, MMAs, CDs."
+  }
+ ],
+ "Savings account": [
+  {
+   "q": "Which goal fits a basic savings account BEST?",
+   "right": "An emergency fund you can reach any time",
+   "wrong": [
+    [
+     "Money you won't touch for exactly five years and want the highest rate on",
+     "A CD fits a known date better."
+    ],
+    [
+     "Paying a credit card",
+     "That's not saving."
+    ],
+    [
+     "A retirement tax break",
+     "Retirement plans give tax breaks."
+    ]
+   ],
+   "exp": "Savings accounts give easy access, good for emergencies and short-term goals."
+  }
+ ],
+ "Traditional vs. high-yield savings": [
+  {
+   "q": "Two savings accounts: one pays 0.1%, the other 4%, both insured with no fees. Which should a saver usually pick, and why?",
+   "right": "The 4% one: more interest, same safety",
+   "wrong": [
+    [
+     "The 0.1% one, because a lower rate means the account carries less risk overall",
+     "Both are insured; the rate doesn't add risk."
+    ],
+    [
+     "Neither; savings accounts can't pay 4%",
+     "High-yield accounts can."
+    ],
+    [
+     "It doesn't matter",
+     "4% earns far more."
+    ]
+   ],
+   "exp": "High-yield savings accounts may pay much more than traditional ones."
+  }
+ ],
+ "Money market account (MMA)": [
+  {
+   "q": "An account pays more than regular savings, lets you write checks, but requires a $2,500 minimum balance. What is it?",
+   "right": "A money market account",
+   "wrong": [
+    [
+     "A certificate of deposit, which lets you write checks against it any time",
+     "CDs lock money for a term."
+    ],
+    [
+     "A mobile payment account",
+     "Those pay no interest."
+    ],
+    [
+     "A traditional savings account",
+     "Lower rate, no big minimum."
+    ]
+   ],
+   "exp": "MMAs pay more but often need higher minimum balances and may allow checks."
+  }
+ ],
+ "Certificate of deposit (CD)": [
+  {
+   "q": "Ivy agrees to leave $5,000 in an account for 2 years at 5%; withdrawing early costs a penalty. What is it?",
+   "right": "A certificate of deposit",
+   "wrong": [
+    [
+     "A money market account, where the money is locked for a set number of years",
+     "MMAs aren't locked for a term."
+    ],
+    [
+     "A high-yield savings account",
+     "No term or penalty."
+    ],
+    [
+     "An FSA",
+     "That's for health costs."
+    ]
+   ],
+   "exp": "A CD pays a higher rate for keeping money deposited for a set term."
+  }
+ ],
+ "CD trade-off": [
+  {
+   "q": "Maya's $3,000 is her emergency fund. Why is a 2-year CD a poor choice for it, even at 5%?",
+   "right": "She may need it early and pay a penalty",
+   "wrong": [
+    [
+     "CDs aren't federally insured, so an emergency fund in one could be lost completely",
+     "CDs at insured banks are insured."
+    ],
+    [
+     "CDs pay no interest",
+     "They pay the highest of these."
+    ],
+    [
+     "CDs require $10,000",
+     "No such rule here."
+    ]
+   ],
+   "exp": "A CD trades access for a higher rate: bad for money needed unexpectedly."
+  }
+ ],
+ "Online bank": [
+  {
+   "q": "Why can an online-only bank often pay higher savings rates?",
+   "right": "Lower overhead costs",
+   "wrong": [
+    [
+     "It isn't required to follow banking laws, so it can do whatever it wants",
+     "Online banks are regulated too."
+    ],
+    [
+     "It charges higher loan fees",
+     "Not the reason given."
+    ],
+    [
+     "It isn't insured",
+     "Insured online banks exist."
+    ]
+   ],
+   "exp": "Without branches, online banks have lower overhead and can pay more."
+  }
+ ],
+ "Credit union": [
+  {
+   "q": "Which is TRUE of a credit union compared with a typical bank?",
+   "right": "It's nonprofit and often has better rates",
+   "wrong": [
+    [
+     "It's a for-profit company owned by outside investors who want high returns",
+     "Credit unions are member-owned nonprofits."
+    ],
+    [
+     "It can't make loans",
+     "It makes loans, often at lower rates."
+    ],
+    [
+     "Its deposits are never insured",
+     "NCUA insures them."
+    ]
+   ],
+   "exp": "Credit unions are nonprofit and often pay better savings rates and charge lower loan rates."
+  }
+ ],
+ "Mobile payment account": [
+  {
+   "q": "Kim keeps $2,000 in a payment app for convenience. What is the biggest risk?",
+   "right": "It isn't federally insured",
+   "wrong": [
+    [
+     "It charges an early withdrawal penalty if she spends the money too soon",
+     "That's a CD rule."
+    ],
+    [
+     "It locks her money for a term",
+     "Apps give instant access."
+    ],
+    [
+     "It pays too much interest",
+     "Apps typically pay none."
+    ]
+   ],
+   "exp": "Mobile payment accounts give instant access but aren't insured and usually pay no interest."
+  }
+ ],
+ "Cash at home": [
+  {
+   "q": "Grandpa keeps $8,000 under his mattress. Which is NOT a downside of this?",
+   "right": "It can be withdrawn instantly",
+   "wrong": [
+    [
+     "It earns no interest, so inflation slowly shrinks what it can buy",
+     "That is a downside."
+    ],
+    [
+     "It's easier to spend",
+     "That is a downside."
+    ],
+    [
+     "It can be lost or stolen",
+     "That is a downside."
+    ]
+   ],
+   "exp": "Cash at home earns nothing, is easy to spend and can be lost or stolen; quick access is its only plus."
+  }
+ ],
+ "Federal deposit insurance": [
+  {
+   "q": "Ben has $180,000 in an insured bank, and the bank fails. What happens?",
+   "right": "His deposit is protected",
+   "wrong": [
+    [
+     "He loses everything, since insurance only applies when a bank is still open",
+     "Insurance applies when an insured bank fails."
+    ],
+    [
+     "He gets back $100,000",
+     "The limit is $250,000."
+    ],
+    [
+     "He gets interest only",
+     "The deposit itself is covered."
+    ]
+   ],
+   "exp": "FDIC/NCUA insurance protects qualifying deposits up to $250,000."
+  }
+ ],
+ "Insurance limits": [
+  {
+   "q": "Which money is NOT protected by federal deposit insurance?",
+   "right": "$400 in a mobile payment app",
+   "wrong": [
+    [
+     "$5,000 in a CD at an insured bank that later goes out of business",
+     "Insured CDs are covered."
+    ],
+    [
+     "$2,000 in a credit union savings account",
+     "NCUA covers it."
+    ],
+    [
+     "$9,000 in an insured money market account",
+     "Covered."
+    ]
+   ],
+   "exp": "Insurance covers qualifying deposits at insured institutions, not every place money is kept."
+  }
+ ],
+ "Savings plan checklist": [
+  {
+   "q": "Rafael says, \"I'll just save whatever's left.\" Which checklist step would help him MOST first?",
+   "right": "Set a specific goal and amount",
+   "wrong": [
+    [
+     "Choose the account that pays the very highest interest rate he can find",
+     "Without a goal and timeline he can't pick the right account."
+    ],
+    [
+     "Review the plan next year",
+     "There's no plan yet."
+    ],
+    [
+     "Ignore inflation",
+     "Not a step."
+    ]
+   ],
+   "exp": "The checklist starts with a specific goal, how much you need and by when."
+  }
+ ],
+ "Emergency fund": [
+  {
+   "q": "Where should an emergency fund usually be kept?",
+   "right": "A high-yield savings account",
+   "wrong": [
+    [
+     "A 5-year CD, because the higher rate matters more than reaching it quickly",
+     "A CD locks the money up."
+    ],
+    [
+     "A retirement account",
+     "Early withdrawals cost penalties."
+    ],
+    [
+     "A payment app",
+     "Not insured."
+    ]
+   ],
+   "exp": "Emergency money needs quick access plus some interest: high-yield savings or an MMA."
+  }
+ ],
+ "Credit": [
+  {
+   "q": "A store lets Ella take a $600 laptop home today and pay for it over the next six months. What is the store giving her?",
+   "right": "Credit",
+   "wrong": [
+    [
+     "Interest, because the store is paying her to take the laptop now",
+     "Interest is a cost she would pay."
+    ],
+    [
+     "A financial asset",
+     "She gains a debt, not an asset."
+    ],
+    [
+     "A down payment",
+     "She paid nothing up front."
+    ]
+   ],
+   "exp": "Credit is the ability to buy or borrow now and pay later."
+  }
+ ],
+ "Loan": [
+  {
+   "q": "Tyler borrows $4,000 from his credit union for a used car and must pay it back over 3 years. The $4,000 is a:",
+   "right": "Loan",
+   "wrong": [
+    [
+     "Financial asset, since anything you can spend counts as something you own",
+     "Borrowed money must be repaid: it's a loan."
+    ],
+    [
+     "Grant",
+     "Grants don't have to be repaid."
+    ],
+    [
+     "Savings vehicle",
+     "It's borrowing, not saving."
+    ]
+   ],
+   "exp": "A loan is money borrowed that must be repaid."
+  }
+ ],
+ "Debt": [
+  {
+   "q": "After two payments, Tyler still owes $3,700. That $3,700 is his:",
+   "right": "Debt",
+   "wrong": [
+    [
+     "Interest, which is the total amount he has left to pay on the car",
+     "Interest is the cost of borrowing, not the balance."
+    ],
+    [
+     "Collateral",
+     "The car is collateral."
+    ],
+    [
+     "Credit score",
+     "That's a number from 300 to 850."
+    ]
+   ],
+   "exp": "Debt is the money owed to someone else."
+  }
+ ],
+ "Liability": [
+  {
+   "q": "On a list of what she owns and what she owes, where does Nina's $2,000 student loan go?",
+   "right": "Under what she owes: a liability",
+   "wrong": [
+    [
+     "Under what she owns, since a student loan helps her earn more money later",
+     "Borrowing creates an obligation."
+    ],
+    [
+     "Under income",
+     "A loan isn't income."
+    ],
+    [
+     "Under savings",
+     "It's money owed."
+    ]
+   ],
+   "exp": "Borrowing creates a liability, the opposite of an asset."
+  }
+ ],
+ "Interest (on loans)": [
+  {
+   "q": "Ali borrows $1,000 and repays $1,080 a year later. What is the $80?",
+   "right": "Interest, the cost of borrowing",
+   "wrong": [
+    [
+     "A down payment that he paid to the lender before the loan started",
+     "A down payment comes first and lowers the loan."
+    ],
+    [
+     "His APY",
+     "APY is what savers earn."
+    ],
+    [
+     "Collateral",
+     "Collateral is an asset pledged."
+    ]
+   ],
+   "exp": "Interest is the cost of borrowing, paid on top of the amount borrowed."
+  }
+ ],
+ "APR (Annual Percentage Rate)": [
+  {
+   "q": "Two card offers: Card A 24% APR, Card B 19% APR, everything else equal. Which is cheaper to carry a balance on, and why?",
+   "right": "Card B, its yearly borrowing cost is lower",
+   "wrong": [
+    [
+     "Card A, because a higher APR means the bank trusts you with more credit",
+     "APR is a cost: higher costs more."
+    ],
+    [
+     "Both cost the same",
+     "Different APRs mean different costs."
+    ],
+    [
+     "Neither charges interest",
+     "Both do."
+    ]
+   ],
+   "exp": "APR is the yearly cost of borrowing and is used to compare offers."
+  }
+ ],
+ "Reasons to borrow": [
+  {
+   "q": "Which situation is the strongest reason to borrow, according to your slides?",
+   "right": "Paying for college you can't afford in cash",
+   "wrong": [
+    [
+     "Buying concert tickets you could easily pay for out of this week's paycheck",
+     "Borrowing makes sense when needs exceed income and savings."
+    ],
+    [
+     "Lending to a friend",
+     "That's lending, not borrowing."
+    ],
+    [
+     "Buying a gift you don't need",
+     "Not a need."
+    ]
+   ],
+   "exp": "People borrow when big needs (home, car, college, emergencies) exceed income and savings."
+  }
+ ],
+ "Mortgage": [
+  {
+   "q": "The Parks borrow $280,000 to buy a house. What kind of loan is this?",
+   "right": "A mortgage",
+   "wrong": [
+    [
+     "A payday loan, since they will repay it out of each paycheck over 30 years",
+     "Payday loans are short-term and tiny."
+    ],
+    [
+     "A credit card",
+     "Revolving credit, not a home loan."
+    ],
+    [
+     "A balance transfer",
+     "That moves card debt."
+    ]
+   ],
+   "exp": "A mortgage is a loan to buy a home or real estate."
+  }
+ ],
+ "Credit card vs. debit card": [
+  {
+   "q": "Sara pays for dinner with a card, and the money comes straight out of her checking account. Which card did she use?",
+   "right": "A debit card",
+   "wrong": [
+    [
+     "A credit card, because every card payment is borrowed money you repay later",
+     "A credit card borrows; debit uses your own money."
+    ],
+    [
+     "A store card",
+     "Store financing is borrowing."
+    ],
+    [
+     "A balance-transfer card",
+     "That's for moving debt."
+    ]
+   ],
+   "exp": "Debit spends your own money; credit spends borrowed money."
+  }
+ ],
+ "Total cost of a loan": [
+  {
+   "q": "Which change makes a $10,000 loan cost MORE in total?",
+   "right": "Stretching repayment from 3 to 6 years",
+   "wrong": [
+    [
+     "Making a bigger down payment so less money has to be borrowed in the first place",
+     "That lowers the cost."
+    ],
+    [
+     "A lower interest rate",
+     "That lowers the cost."
+    ],
+    [
+     "Removing the fees",
+     "That lowers the cost."
+    ]
+   ],
+   "exp": "Total cost depends on amount, rate, fees and repayment period; longer usually costs more."
+  }
+ ],
+ "Banks and credit unions": [
+  {
+   "q": "Lina needs a car loan and a credit card and wants low rates. Where should she look first?",
+   "right": "A bank or credit union",
+   "wrong": [
+    [
+     "A payday lender, because it approves people the fastest of any kind of lender",
+     "Fast but extremely expensive."
+    ],
+    [
+     "A check-cashing store",
+     "They don't make car loans."
+    ],
+    [
+     "A mobile payment app",
+     "Not a lender."
+    ]
+   ],
+   "exp": "Banks and credit unions offer car loans, mortgages and credit cards at regular rates."
+  }
+ ],
+ "Revolving credit": [
+  {
+   "q": "Jay pays his card down to $0, then uses it again next month. What kind of credit is this?",
+   "right": "Revolving credit",
+   "wrong": [
+    [
+     "A mortgage, because it can be paid off and borrowed again many times",
+     "A mortgage is one loan for a home."
+    ],
+    [
+     "Collateral",
+     "Collateral is an asset."
+    ],
+    [
+     "A CD",
+     "A CD is savings."
+    ]
+   ],
+   "exp": "Revolving credit can be borrowed, repaid and borrowed again."
+  }
+ ],
+ "Store financing": [
+  {
+   "q": "A furniture store offers: \"Take the couch home today, pay over 12 months.\" This is:",
+   "right": "Store financing",
+   "wrong": [
+    [
+     "A down payment, since the customer pays a little each month to the store",
+     "A down payment is paid up front."
+    ],
+    [
+     "A savings plan",
+     "It's borrowing."
+    ],
+    [
+     "An employer match",
+     "Unrelated."
+    ]
+   ],
+   "exp": "Retailers may offer financing to buy now and pay over time."
+  }
+ ],
+ "Specialized lenders": [
+  {
+   "q": "Which lender is MOST likely to focus only on home loans?",
+   "right": "A mortgage lender",
+   "wrong": [
+    [
+     "A credit card issuer like Discover, since homes are big purchases on a card",
+     "Card issuers offer revolving credit."
+    ],
+    [
+     "A check-cashing store",
+     "Not a home lender."
+    ],
+    [
+     "A payment app",
+     "Not a lender."
+    ]
+   ],
+   "exp": "Specialized lenders make loans for one purpose, such as homes or cars."
+  }
+ ],
+ "Alternative financial services": [
+  {
+   "q": "Why can payday loans and check-cashing be risky even though they're quick?",
+   "right": "They cost far more than banks",
+   "wrong": [
+    [
+     "They're federally insured, so borrowers end up paying for the insurance cost",
+     "Insurance isn't the issue."
+    ],
+    [
+     "They pay savers interest",
+     "They don't."
+    ],
+    [
+     "They need collateral",
+     "Speed and cost are the issue."
+    ]
+   ],
+   "exp": "Alternative financial services give quick money at much higher costs."
+  }
+ ],
+ "Payday loan": [
+  {
+   "q": "A payday lender charges $15 for every $100 borrowed for two weeks. About what yearly rate is that?",
+   "right": "About 390% APR",
+   "wrong": [
+    [
+     "About 15% APR, because the fee is $15 for each $100 that is borrowed",
+     "That's for just two weeks; a year has 26 of them."
+    ],
+    [
+     "About 30% APR",
+     "Too low."
+    ],
+    [
+     "About 7.5% APR",
+     "Far too low."
+    ]
+   ],
+   "exp": "$15 per $100 every two weeks × 26 periods ≈ 390% a year."
+  }
+ ],
+ "Check-cashing service": [
+  {
+   "q": "Dev has no bank account and pays 3% to cash each $1,000 paycheck, twice a month. How much does that cost in a year?",
+   "right": "$720",
+   "wrong": [
+    [
+     "$30, since the fee is charged only once on his very first paycheck",
+     "It's charged on every paycheck."
+    ],
+    [
+     "$360",
+     "That's 12 paychecks, not 24."
+    ],
+    [
+     "$60",
+     "That's two paychecks."
+    ]
+   ],
+   "exp": "$30 × 24 paychecks = $720 a year."
+  }
+ ],
+ "Poverty tax": [
+  {
+   "q": "Dev's $720 a year in check-cashing fees is an example of:",
+   "right": "The poverty tax",
+   "wrong": [
+    [
+     "Lifestyle inflation, because his spending keeps going up as his pay rises",
+     "These are fees for being unbanked."
+    ],
+    [
+     "An employer match",
+     "That's free money, not a cost."
+    ],
+    [
+     "A real return",
+     "That's about savings."
+    ]
+   ],
+   "exp": "Not having a bank account makes life more expensive: the poverty tax."
+  }
+ ],
+ "Buy now, pay later (BNPL)": [
+  {
+   "q": "Ava splits five small online orders into \"4 easy payments\" each, at 0% interest. Why can this still be risky?",
+   "right": "Many small payments add up to real debt",
+   "wrong": [
+    [
+     "Because buy-now-pay-later plans are secured loans, so the store can take her car",
+     "BNPL is unsecured."
+    ],
+    [
+     "Because 0% means she pays double",
+     "0% means no interest."
+    ],
+    [
+     "It's not risky at all",
+     "Missed payments and piled-up debt are risks."
+    ]
+   ],
+   "exp": "BNPL is an unsecured loan; several at once can add up like credit card debt."
+  }
+ ],
+ "Collateral": [
+  {
+   "q": "If Leo stops paying his auto loan, the lender can take his car. The car is the loan's:",
+   "right": "Collateral",
+   "wrong": [
+    [
+     "Down payment, because it is the asset that the lender keeps if he stops paying",
+     "A down payment is cash paid up front."
+    ],
+    [
+     "APR",
+     "That's the rate."
+    ],
+    [
+     "Credit score",
+     "That's a number."
+    ]
+   ],
+   "exp": "Collateral is the asset a borrower pledges to back a loan."
+  }
+ ],
+ "Secured loan": [
+  {
+   "q": "Which loan is secured?",
+   "right": "An auto loan backed by the car",
+   "wrong": [
+    [
+     "A credit card with a $2,000 limit that you use for gas and groceries each month",
+     "Credit cards are unsecured."
+    ],
+    [
+     "Most student loans",
+     "Usually unsecured."
+    ],
+    [
+     "A BNPL plan",
+     "Unsecured."
+    ]
+   ],
+   "exp": "A secured loan is backed by collateral, like a car or house."
+  }
+ ],
+ "Unsecured loan": [
+  {
+   "q": "Which loan is unsecured?",
+   "right": "A credit card balance",
+   "wrong": [
+    [
+     "A mortgage, since nobody would ever take away a family's house for missed payments",
+     "A mortgage is backed by the house."
+    ],
+    [
+     "An auto loan",
+     "Backed by the car."
+    ],
+    [
+     "A home equity loan",
+     "Backed by the home."
+    ]
+   ],
+   "exp": "Unsecured loans, like credit cards and most student loans, have no collateral."
+  }
+ ],
+ "Why secured loans cost less": [
+  {
+   "q": "Why is a car loan's rate usually lower than a credit card's?",
+   "right": "The car lowers the lender's risk",
+   "wrong": [
+    [
+     "Car loans are always much smaller, and small loans always carry lower rates",
+     "Size isn't the reason given."
+    ],
+    [
+     "Credit cards are insured",
+     "Insurance isn't involved."
+    ],
+    [
+     "Car buyers have higher scores",
+     "Not the general reason."
+    ]
+   ],
+   "exp": "Collateral reduces lender risk, so secured loans usually have lower rates."
+  }
+ ],
+ "Down payment": [
+  {
+   "q": "Jordan buys a $12,000 car. Paying $3,000 down instead of $0 means:",
+   "right": "She borrows $9,000 and pays less interest",
+   "wrong": [
+    [
+     "She borrows $15,000, since a down payment is added on top of the price of the car",
+     "A down payment reduces the loan."
+    ],
+    [
+     "Her APR must rise",
+     "Bigger down payments usually improve terms."
+    ],
+    [
+     "Nothing changes",
+     "The loan shrinks."
+    ]
+   ],
+   "exp": "A larger down payment means a smaller loan and less total interest."
+  }
+ ],
+ "Loan terms": [
+  {
+   "q": "Before signing, which question about loan terms matters MOST?",
+   "right": "What will it cost in total?",
+   "wrong": [
+    [
+     "Will the lender approve me quickly, so I can drive the car home today?",
+     "Approval speed isn't a term to compare."
+    ],
+    [
+     "Does the lender have a nice office?",
+     "Irrelevant."
+    ],
+    [
+     "Is the logo familiar?",
+     "Irrelevant."
+    ]
+   ],
+   "exp": "Terms include the rate or APR, fees, penalties, monthly payment and repayment period."
+  }
+ ],
+ "Lower monthly payment trap": [
+  {
+   "q": "Loan A: $300 a month for 36 months. Loan B: $200 a month for 60 months. Which costs more in total?",
+   "right": "Loan B: $12,000 vs. $10,800",
+   "wrong": [
+    [
+     "Loan A, because $300 is a bigger monthly payment than $200 is",
+     "Multiply by the months: A is $10,800, B is $12,000."
+    ],
+    [
+     "They cost the same",
+     "$10,800 ≠ $12,000."
+    ],
+    [
+     "Can't tell without the APR",
+     "The totals can be calculated."
+    ]
+   ],
+   "exp": "A lower monthly payment over more months can cost more in total."
+  }
+ ],
+ "Default": [
+  {
+   "q": "Marcus stops making the payments on his loan for six months. He is in:",
+   "right": "Default",
+   "wrong": [
+    [
+     "A grace period, since lenders always give borrowers six free months to catch up",
+     "A grace period is a short no-interest window on cards."
+    ],
+    [
+     "Chapter 13",
+     "That's a bankruptcy plan."
+    ],
+    [
+     "A balance transfer",
+     "That moves debt."
+    ]
+   ],
+   "exp": "Default is failing to repay a debt as required."
+  }
+ ],
+ "Creditworthiness": [
+  {
+   "q": "Which applicant looks MOST creditworthy to a lender?",
+   "right": "Steady income, low debt, on-time history",
+   "wrong": [
+    [
+     "High income but many late payments and credit cards that are nearly maxed out",
+     "Late payments and high utilization signal risk."
+    ],
+    [
+     "No income and no history",
+     "Capacity is missing."
+    ],
+    [
+     "A recent default",
+     "A big red flag."
+    ]
+   ],
+   "exp": "Lenders judge income, savings, existing debt and history of repaying."
+  }
+ ],
+ "Higher-risk borrowers": [
+  {
+   "q": "Two people apply for the same car loan. One has missed payments in the past. What will likely happen to that person?",
+   "right": "A higher rate or a denial",
+   "wrong": [
+    [
+     "The same rate as everyone, since lenders aren't allowed to look at payment history",
+     "Lenders do check history."
+    ],
+    [
+     "A lower rate",
+     "More risk means higher rates."
+    ],
+    [
+     "Free collateral",
+     "Not a thing."
+    ]
+   ],
+   "exp": "Riskier borrowers may be turned down or charged more."
+  }
+ ],
+ "Credit report": [
+  {
+   "q": "A landlord wants to see how Amy has handled credit in the past. What should the landlord look at?",
+   "right": "Her credit report",
+   "wrong": [
+    [
+     "Her credit score only, because the score lists every account and payment she made",
+     "The score is a number; the report is the record."
+    ],
+    [
+     "Her APY",
+     "That's savings interest."
+    ],
+    [
+     "Her 529 plan",
+     "That's education savings."
+    ]
+   ],
+   "exp": "A credit report is the record of a person's credit history."
+  }
+ ],
+ "Credit bureaus": [
+  {
+   "q": "Which of these is one of the three major credit bureaus?",
+   "right": "Experian",
+   "wrong": [
+    [
+     "The FDIC, the agency that protects bank deposits up to $250,000 when a bank fails",
+     "That's deposit insurance."
+    ],
+    [
+     "A payday lender",
+     "A lender, not a bureau."
+    ],
+    [
+     "The NCUA",
+     "Insures credit unions."
+    ]
+   ],
+   "exp": "The three bureaus are Equifax, TransUnion and Experian."
+  }
+ ],
+ "Credit score": [
+  {
+   "q": "Which credit score is IMPOSSIBLE?",
+   "right": "900",
+   "wrong": [
+    [
+     "300, because no one can have a score that is this close to the very bottom",
+     "300 is the minimum, but it's possible."
+    ],
+    [
+     "850",
+     "The maximum is possible."
+    ],
+    [
+     "640",
+     "In range."
+    ]
+   ],
+   "exp": "Credit scores range from 300 to 850."
+  }
+ ],
+ "Fair Credit Reporting Act": [
+  {
+   "q": "Under the Fair Credit Reporting Act, who may see your credit report for a permissible purpose?",
+   "right": "A landlord deciding on your lease",
+   "wrong": [
+    [
+     "A curious classmate who wants to know how much money your family has saved",
+     "Not a permissible purpose."
+    ],
+    [
+     "A social media company",
+     "Not allowed."
+    ],
+    [
+     "Anyone who asks",
+     "Access is regulated."
+    ]
+   ],
+   "exp": "The law limits access to lenders, landlords, employers, insurers and the government."
+  }
+ ],
+ "Character (5 Cs)": [
+  {
+   "q": "A lender notes that Pia has paid every bill on time for six years. Which of the 5 Cs is that?",
+   "right": "Character",
+   "wrong": [
+    [
+     "Capacity, since paying on time proves that her income is high enough for any loan",
+     "Capacity is income versus debt."
+    ],
+    [
+     "Capital",
+     "That's her own money in the deal."
+    ],
+    [
+     "Conditions",
+     "That's the economy."
+    ]
+   ],
+   "exp": "Character is the borrower's track record of paying on time."
+  }
+ ],
+ "Capacity (5 Cs)": [
+  {
+   "q": "Gus earns $3,000 a month but already pays $1,800 toward other debts. Which C is the lender worried about?",
+   "right": "Capacity",
+   "wrong": [
+    [
+     "Character, since a person with that much debt must be dishonest with lenders",
+     "Nothing says he pays late."
+    ],
+    [
+     "Collateral",
+     "No asset is mentioned."
+    ],
+    [
+     "Capital",
+     "That's a down payment."
+    ]
+   ],
+   "exp": "Capacity is the ability to repay given income and existing debt."
+  }
+ ],
+ "Capital (5 Cs)": [
+  {
+   "q": "Rosa offers a 20% down payment on a house. Which C does that strengthen?",
+   "right": "Capital",
+   "wrong": [
+    [
+     "Conditions, because the down payment improves the economy around the loan",
+     "Conditions are the broader economy."
+    ],
+    [
+     "Character",
+     "That's payment history."
+    ],
+    [
+     "Capacity",
+     "That's income versus debt."
+    ]
+   ],
+   "exp": "Capital is the borrower's own money in the deal."
+  }
+ ],
+ "Collateral (5 Cs)": [
+  {
+   "q": "A bank is more willing to lend to Hugo because the loan is backed by his paid-off truck. Which C is this?",
+   "right": "Collateral",
+   "wrong": [
+    [
+     "Capital, since the truck shows how much cash he keeps in his bank account",
+     "Capital is his own money in the deal."
+    ],
+    [
+     "Character",
+     "Payment history."
+    ],
+    [
+     "Conditions",
+     "The economy."
+    ]
+   ],
+   "exp": "Collateral is an asset pledged to secure the loan."
+  }
+ ],
+ "Conditions (5 Cs)": [
+  {
+   "q": "During a recession, a bank tightens lending even for good applicants. Which C explains this?",
+   "right": "Conditions",
+   "wrong": [
+    [
+     "Character, because during recessions most borrowers stop paying their bills",
+     "Character is one borrower's record."
+    ],
+    [
+     "Capital",
+     "A down payment."
+    ],
+    [
+     "Collateral",
+     "An asset."
+    ]
+   ],
+   "exp": "Conditions are the broader economic environment."
+  }
+ ],
+ "Building good credit": [
+  {
+   "q": "Which habit builds credit the MOST?",
+   "right": "Paying every bill on time",
+   "wrong": [
+    [
+     "Opening several new cards at once and using each one up to its full limit",
+     "High utilization looks risky."
+    ],
+    [
+     "Never using any credit at all",
+     "No history means nothing to score."
+    ],
+    [
+     "Paying only some bills",
+     "Late payments hurt."
+    ]
+   ],
+   "exp": "On-time payments, low balances and little unnecessary borrowing build credit."
+  }
+ ],
+ "Credit utilization": [
+  {
+   "q": "Lee has a $5,000 limit and a $4,600 balance. What does that say to a lender?",
+   "right": "High utilization: he looks riskier",
+   "wrong": [
+    [
+     "Good credit, because using nearly all of your limit proves you trust the bank",
+     "Using most of your limit signals risk."
+    ],
+    [
+     "Nothing, utilization isn't checked",
+     "It is."
+    ],
+    [
+     "He has a grace period",
+     "Unrelated."
+    ]
+   ],
+   "exp": "Using a large share of available credit makes a borrower look riskier."
+  }
+ ],
+ "Grace period": [
+  {
+   "q": "Nia pays her full card balance every month. Why does she pay no interest on new purchases?",
+   "right": "The grace period",
+   "wrong": [
+    [
+     "Her card has no APR at all, since every credit card charges 0% interest",
+     "Cards have APRs."
+    ],
+    [
+     "A balance transfer",
+     "She isn't moving debt."
+    ],
+    [
+     "Chapter 7",
+     "That's bankruptcy."
+    ]
+   ],
+   "exp": "With last month's balance paid in full, the grace period means no interest on new purchases."
+  }
+ ],
+ "Annual fee": [
+  {
+   "q": "Card A: no annual fee, 22% APR. Card B: $95 annual fee, 22% APR, same rewards. Which is cheaper for a typical user?",
+   "right": "Card A",
+   "wrong": [
+    [
+     "Card B, because cards with annual fees always have a lower APR than others",
+     "The APRs are equal here."
+    ],
+    [
+     "They cost the same",
+     "B adds $95 a year."
+    ],
+    [
+     "Card B, since the fee is optional",
+     "It's charged yearly."
+    ]
+   ],
+   "exp": "An annual fee is a flat yearly charge on some cards."
+  }
+ ],
+ "High-rate method": [
+  {
+   "q": "Debts: $3,000 card at 22%, $12,000 student loan at 4.5%, $15,000 car loan at 6%. To save the MOST money, pay extra toward:",
+   "right": "The 22% card first",
+   "wrong": [
+    [
+     "The $15,000 car loan, because it is the largest balance of the three",
+     "Balance size doesn't minimize interest."
+    ],
+    [
+     "All three equally",
+     "Doesn't target the costliest debt."
+    ],
+    [
+     "The student loan",
+     "Lowest rate."
+    ]
+   ],
+   "exp": "The high-rate method pays the highest-interest debt first and saves the most money."
+  }
+ ],
+ "Snowball method": [
+  {
+   "q": "Kai pays off his smallest debt first, even though it isn't the highest rate, to get a quick win. This is:",
+   "right": "The snowball method",
+   "wrong": [
+    [
+     "The high-rate method, because small debts always have the highest interest rates",
+     "High-rate means highest interest first."
+    ],
+    [
+     "A balance transfer",
+     "Not moving debt."
+    ],
+    [
+     "Chapter 13",
+     "Not bankruptcy."
+    ]
+   ],
+   "exp": "Snowball: smallest balance first for momentum."
+  }
+ ],
+ "Balance transfer": [
+  {
+   "q": "Zara moves her $2,000 card balance from 24% APR to a card with 0% for 12 months. This is:",
+   "right": "A balance transfer",
+   "wrong": [
+    [
+     "Bankruptcy, since moving a balance to another card wipes out the old debt",
+     "The debt still exists."
+    ],
+    [
+     "A grace period",
+     "That's for full-balance payers."
+    ],
+    [
+     "Store financing",
+     "Not a store."
+    ]
+   ],
+   "exp": "A balance transfer moves debt to a lower-APR or 0% card."
+  }
+ ],
+ "Bankruptcy": [
+  {
+   "q": "What is the main downside of bankruptcy?",
+   "right": "It badly damages credit",
+   "wrong": [
+    [
+     "It makes all of your debts bigger, including your student loans and mortgage",
+     "It can wipe out or restructure debts."
+    ],
+    [
+     "It's illegal",
+     "It's a legal process."
+    ],
+    [
+     "It raises your credit score",
+     "It lowers it."
+    ]
+   ],
+   "exp": "Bankruptcy can eliminate or restructure debt, but it hurts credit and future borrowing."
+  }
+ ],
+ "Chapter 7 bankruptcy": [
+  {
+   "q": "In bankruptcy, Ted's unsecured debts are wiped out and some of his non-exempt assets are sold. Which chapter is this?",
+   "right": "Chapter 7",
+   "wrong": [
+    [
+     "Chapter 13, the type where the borrower keeps everything and follows a plan",
+     "Chapter 13 keeps assets."
+    ],
+    [
+     "A balance transfer",
+     "Not bankruptcy."
+    ],
+    [
+     "Default",
+     "Default comes before bankruptcy."
+    ]
+   ],
+   "exp": "Chapter 7 is liquidation."
+  }
+ ],
+ "Chapter 13 bankruptcy": [
+  {
+   "q": "Ana keeps her house and car but follows a court-approved plan to repay creditors. Which chapter is this?",
+   "right": "Chapter 13",
+   "wrong": [
+    [
+     "Chapter 7, which always lets borrowers keep every one of their assets",
+     "Chapter 7 sells non-exempt assets."
+    ],
+    [
+     "A grace period",
+     "Not bankruptcy."
+    ],
+    [
+     "A snowball plan",
+     "That's a payoff strategy."
+    ]
+   ],
+   "exp": "Chapter 13 is reorganization: keep assets, follow a repayment plan."
+  }
+ ],
+ "Consumer protection laws": [
+  {
+   "q": "A lender must clearly list a loan's APR, fees and penalties before you sign. What requires this?",
+   "right": "Consumer protection laws",
+   "wrong": [
+    [
+     "The 5 Cs of credit, which lenders use to decide what borrowers are told",
+     "The 5 Cs judge borrowers."
+    ],
+    [
+     "Federal deposit insurance",
+     "That protects deposits."
+    ],
+    [
+     "The snowball method",
+     "A payoff strategy."
+    ]
+   ],
+   "exp": "Consumer protection laws require clear credit terms and ban unfair practices."
+  }
+ ],
+ "Predatory lending": [
+  {
+   "q": "A lender targets first-time borrowers with hidden fees and a rate that jumps sharply after three months. This is:",
+   "right": "Predatory lending",
+   "wrong": [
+    [
+     "A balance transfer, since the rate changes after an introductory time period",
+     "That moves your own debt to a cheaper card."
+    ],
+    [
+     "Creditworthiness",
+     "That's the lender's judgment of risk."
+    ],
+    [
+     "A secured loan",
+     "Nothing is backing it."
+    ]
+   ],
+   "exp": "Predatory lending uses unfair, deceptive or excessively costly terms."
+  }
+ ],
+ "Approved isn't affordable": [
+  {
+   "q": "A bank approves Leo for a $40,000 car loan. Why might he still say no?",
+   "right": "The payments may not fit his budget",
+   "wrong": [
+    [
+     "Approval means he's legally required to borrow the full amount right away",
+     "He doesn't have to borrow."
+    ],
+    [
+     "Approved loans have no interest",
+     "They charge interest."
+    ],
+    [
+     "Approval lowers his score",
+     "Not the reason."
+    ]
+   ],
+   "exp": "Being approved doesn't mean you can afford it; check total cost and payments first."
+  }
+ ]
+}

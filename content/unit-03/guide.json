@@ -1,0 +1,223 @@
+{
+ "flows": [
+  {
+   "id": "F1",
+   "title": "A savings plan (your slides' checklist)",
+   "deck": 1,
+   "steps": [
+    "Set a specific goal: what are you saving for?",
+    "How much do you need?",
+    "By when? Set a time frame",
+    "How much can you save? Income minus expenses and obligations",
+    "Name your barriers: impulse buying, lifestyle inflation",
+    "Account for inflation and the economy",
+    "Choose a savings vehicle that fits the goal, time frame and need for access",
+    "Review and adjust as life changes"
+   ]
+  },
+  {
+   "id": "F2",
+   "title": "How a lender decides (the 5 Cs)",
+   "deck": 2,
+   "steps": [
+    "Character: do you pay on time?",
+    "Capacity: can your income cover it?",
+    "Capital: how much of your own money is in?",
+    "Collateral: what backs the loan?",
+    "Conditions: what is the economy like?",
+    "Result: approve or deny, and at what rate"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "Where to keep savings",
+   "deck": 1,
+   "rows": [
+    [
+     "Vehicle",
+     "Interest",
+     "Access",
+     "Insured?",
+     "Catch"
+    ],
+    [
+     "Traditional savings",
+     "Very low",
+     "Easy",
+     "Yes (up to $250,000)",
+     "Earns little"
+    ],
+    [
+     "High-yield savings",
+     "Higher",
+     "Easy",
+     "Yes",
+     "Rates vary"
+    ],
+    [
+     "Money market account",
+     "Higher",
+     "Checks or debit card",
+     "Yes",
+     "Higher minimum balance, maybe fees"
+    ],
+    [
+     "Certificate of deposit",
+     "Highest of these",
+     "Locked for a term",
+     "Yes",
+     "Early withdrawal penalty"
+    ],
+    [
+     "Mobile payment account",
+     "Usually none",
+     "Instant",
+     "No",
+     "Not insured"
+    ],
+    [
+     "Cash at home",
+     "None",
+     "Instant",
+     "No",
+     "Can be lost, stolen or spent"
+    ]
+   ]
+  },
+  {
+   "title": "Tax-advantaged accounts",
+   "deck": 1,
+   "rows": [
+    [
+     "Account",
+     "For",
+     "Key fact"
+    ],
+    [
+     "401(k)",
+     "Retirement",
+     "Employer plan at a for-profit company"
+    ],
+    [
+     "403(b)",
+     "Retirement",
+     "Employer plan at a nonprofit"
+    ],
+    [
+     "Roth IRA",
+     "Retirement",
+     "Pay tax now; growth and withdrawals tax-free"
+    ],
+    [
+     "HSA",
+     "Health costs",
+     "Unused money rolls over"
+    ],
+    [
+     "FSA",
+     "Health costs",
+     "Unused money typically does NOT roll over"
+    ],
+    [
+     "529 plan",
+     "Education",
+     "State-sponsored"
+    ]
+   ]
+  },
+  {
+   "title": "Secured vs. unsecured loans",
+   "deck": 2,
+   "rows": [
+    [
+     "",
+     "Secured",
+     "Unsecured"
+    ],
+    [
+     "Backed by",
+     "Collateral (house, car)",
+     "Nothing"
+    ],
+    [
+     "Examples",
+     "Mortgage, auto loan",
+     "Credit card, most student loans, BNPL"
+    ],
+    [
+     "Interest",
+     "Lower",
+     "Higher"
+    ],
+    [
+     "If you don't pay",
+     "Lender may take the collateral",
+     "Collections and damaged credit"
+    ]
+   ]
+  },
+  {
+   "title": "Paying down debt",
+   "deck": 2,
+   "rows": [
+    [
+     "Strategy",
+     "Pay first",
+     "Why"
+    ],
+    [
+     "High-rate method",
+     "Highest interest rate",
+     "Saves the most money"
+    ],
+    [
+     "Snowball method",
+     "Smallest balance",
+     "Quick wins keep you going"
+    ],
+    [
+     "Balance transfer",
+     "Move to a lower or 0% APR card",
+     "Cuts interest while you pay"
+    ]
+   ]
+  }
+ ],
+ "cheat": [
+  {
+   "title": "Formulas",
+   "kind": "list",
+   "items": [
+    "Real return = nominal return − inflation.",
+    "Real wage change = wage change − inflation.",
+    "Payday loan: $15 per $100 for 2 weeks ≈ 390–400% a year.",
+    "Total loan cost = monthly payment × number of months."
+   ]
+  },
+  {
+   "title": "Saving",
+   "kind": "list",
+   "items": [
+    "Reasons: big purchases, retirement, emergencies.",
+    "Barriers: inconsistent income, high bills, impulse buying, lifestyle inflation, PESTEL.",
+    "More interest usually means less access or more rules.",
+    "Deposit insurance (FDIC/NCUA): up to $250,000; mobile apps aren't insured."
+   ]
+  },
+  {
+   "title": "Borrowing",
+   "kind": "list",
+   "items": [
+    "APR = yearly cost of borrowing; compare loans with it.",
+    "Secured (collateral) = lower rate; unsecured = higher.",
+    "Bigger down payment = smaller loan, less interest.",
+    "Lower monthly payment over more months can cost more in total.",
+    "5 Cs: character, capacity, capital, collateral, conditions.",
+    "Credit scores: 300–850; bureaus: Equifax, TransUnion, Experian.",
+    "High-rate method saves the most; snowball builds momentum.",
+    "Chapter 7 = liquidate; Chapter 13 = keep and repay."
+   ]
+  }
+ ]
+}
