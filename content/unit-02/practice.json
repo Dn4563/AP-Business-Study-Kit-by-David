@@ -2362,7 +2362,7 @@
      "topic": "2.1 Customer value",
      "stem": "What is Harbor's customer acquisition cost (CAC)?",
      "options": [
-      "$70, because each new member pays one month's fee when they first join",
+      "$70",
       "$75",
       "$1,050",
       "$9,000"
@@ -2384,7 +2384,7 @@
      "topic": "2.1 Customer value",
      "stem": "What is the estimated lifetime value (CLV) of an average member?",
      "options": [
-      "$75, since that's what Harbor spent to win each member in the first place",
+      "$75 per member",
       "$1,050",
       "$70",
       "$1,125"
@@ -2407,7 +2407,7 @@
      "stem": "If the beginner class keeps the average member 3 months longer, which BEST describes the effect?",
      "options": [
       "CLV rises by $210 a member",
-      "CAC falls by $210 a member, because the class is cheaper than the ads were",
+      "CAC falls by $210 a member",
       "CLV falls, since the class costs $4,000",
       "Nothing changes"
      ],
@@ -2428,7 +2428,7 @@
      "topic": "2.2 Cialdini",
      "stem": "Tactic 1, the free one-week test ride, draws MOST directly on which principle?",
      "options": [
-      "Consistency, because riders commit to the bike once they've used it for a week",
+      "Commitment and consistency",
       "Scarcity",
       "Reciprocity",
       "Authority"
@@ -2451,7 +2451,7 @@
      "stem": "Which TWO tactics use authority and scarcity?",
      "options": [
       "Tactics 2 and 3",
-      "Tactics 1 and 4, since a free ride and a club both feel exclusive to buyers",
+      "Tactics 1, 3 and 4",
       "Tactics 3 and 4",
       "Tactics 1 and 2"
      ],
@@ -2473,7 +2473,7 @@
      "stem": "Given the price, how will a typical Northstar buyer MOST likely decide?",
      "options": [
       "Rationally, comparing options",
-      "On impulse, because the banner says only 40 bikes are left at this price",
+      "On impulse, driven by scarcity",
       "By habit",
       "Routinely"
      ],
@@ -2495,7 +2495,7 @@
      "stem": "The scooter ban is MOST likely to affect bike sales because:",
      "options": [
       "A legal change pushes riders to substitutes",
-      "It's a psychological factor that makes commuters feel differently about every bicycle",
+      "It's a psychological factor that changes commuters' feelings",
       "It will lower demand for e-bikes",
       "It only affects in-store purchases"
      ],
@@ -2516,7 +2516,7 @@
      "topic": "2.5 Markup and margin",
      "stem": "At a $20 price, what is Maple & Moss's markup?",
      "options": [
-      "60%, which is the share of the $20 price that's left after the cost",
+      "60% of the price",
       "12%",
       "150%",
       "250%"
@@ -2538,7 +2538,7 @@
      "topic": "2.5 Markup and margin",
      "stem": "At a $20 price, what is the profit margin?",
      "options": [
-      "150%, since that's how much more the price is than the cost of each candle",
+      "150%",
       "40%",
       "12%",
       "60%"
@@ -2560,7 +2560,7 @@
      "topic": "2.5 Elasticity",
      "stem": "Moving from $16 to $20 cuts sales from 1,000 to 550. What does this show?",
      "options": [
-      "Demand is inelastic, so the higher price brings in more total revenue each month",
+      "Demand is inelastic, and revenue rises",
       "Demand is elastic, and revenue rises",
       "Demand is elastic, and revenue falls",
       "Nothing; revenue stays the same"
@@ -2583,7 +2583,7 @@
      "stem": "Given the shoppers' comments and the data, which pricing strategy fits Maple & Moss BEST?",
      "options": [
       "Competitive pricing near $16",
-      "Premium pricing at $24, because hand-poured candles always signal higher quality",
+      "Premium pricing at $24 a candle",
       "Value-based pricing at $20",
       "Cost-based pricing at $8"
      ],
@@ -2604,7 +2604,7 @@
      "topic": "2.3 Research",
      "stem": "Which research activity is secondary research?",
      "options": [
-      "Research 4, because the coaches already know what athletes eat before practice",
+      "Research 4 only",
       "Research 3",
       "Research 2",
       "Research 1"
@@ -2626,7 +2626,7 @@
      "topic": "2.3 Bias",
      "stem": "What are the TWO problems with Research 2?",
      "options": [
-      "It's secondary data and only measures what people actually do, not what they say",
+      "It's secondary data about what people actually do",
       "A leading question and a biased sample",
       "It's too large a sample",
       "It's an A/B test"
@@ -2648,7 +2648,7 @@
      "topic": "2.3 Research",
      "stem": "Research 3 is BEST described as:",
      "options": [
-      "A focus group, because two groups of shoppers gave their opinions on the designs",
+      "A focus group",
       "Secondary research",
       "An A/B test",
       "An interview"
@@ -2670,7 +2670,7 @@
      "topic": "2.3 Research",
      "stem": "Peakside wants to understand WHY athletes choose certain snacks. Which method fits BEST?",
      "options": [
-      "A much larger survey that asks athletes to rate the granola from 1 to 5 stars",
+      "A much larger survey with 1-to-5 star ratings",
       "Another A/B test",
       "A government report",
       "In-depth interviews with athletes"
@@ -2692,7 +2692,7 @@
      "topic": "2.7 Metrics",
      "stem": "What is the email campaign's conversion rate (purchases ÷ clicks)?",
      "options": [
-      "0.5%, since only 100 of the 20,000 subscribers ended up buying the cream",
+      "0.5%",
       "5%",
       "10%",
       "2%"
@@ -2715,7 +2715,7 @@
      "stem": "Which campaign has the higher return on ad spend (ROAS), and what is it?",
      "options": [
       "Email, 6",
-      "Instagram, 4, because it brought in more total revenue than the email did",
+      "Instagram, 4",
       "Instagram, 8",
       "Email, 3"
      ],
@@ -2736,7 +2736,7 @@
      "topic": "2.7 Promotion",
      "stem": "Glow has $1,000 more. Why might it be WRONG to put it all into email, despite email's higher ROAS?",
      "options": [
-      "Email isn't a form of direct marketing, so its results can't be tracked accurately",
+      "Email isn't a kind of direct marketing at all",
       "Every subscriber already gets each email",
       "Email's conversion rate is lower",
       "Instagram's ROAS is higher"
@@ -2758,7 +2758,7 @@
      "topic": "2.4 Product life cycle",
      "stem": "Which stage of the product life cycle are BoardCraft's boards in?",
      "options": [
-      "Growth, because the company sold more boards in each of its first three years",
+      "Growth",
       "Maturity",
       "Decline",
       "Introduction"
@@ -2781,7 +2781,7 @@
      "stem": "Which is the BEST evaluation of the sporting goods chain's offer?",
      "options": [
       "More reach, but $100 less per board",
-      "More money per board, because the chain pays BoardCraft more than its website does",
+      "More money per board, since the chain pays more",
       "No change in control",
       "A direct channel"
      ],
@@ -2802,7 +2802,7 @@
      "topic": "2.7 Promotion",
      "stem": "Each board is customized and costs $250. Which promotional tool is MOST likely to persuade a hesitant buyer?",
      "options": [
-      "A 10%-off coupon, which drives quick decisions and builds long-term loyalty",
+      "A 10%-off coupon",
       "Personal selling",
       "A roadside billboard",
       "Publicity"
@@ -2824,7 +2824,7 @@
      "topic": "2.1 Customer data",
      "stem": "Which item in a customer report is psychographic?",
      "options": [
-      "They are 25 to 34 years old and live in apartments in large cities",
+      "They are 25 to 34 and live in cities",
       "They spend $40 a month",
       "They make up 30% of buyers",
       "They value eco-friendly brands"
@@ -2845,7 +2845,7 @@
      "topic": "2.5 Legal limits",
      "stem": "After a hurricane, a store triples the price of bottled water. This is:",
      "options": [
-      "Dynamic pricing, a normal and always-legal strategy for any kind of product",
+      "Dynamic pricing",
       "Price gouging",
       "Penetration pricing",
       "A loss leader"
@@ -2866,7 +2866,7 @@
      "topic": "2.6 Legal limits",
      "stem": "A drug company can sell its medicine only through licensed pharmacies. This is an example of:",
      "options": [
-      "Exclusive distribution, chosen freely by the company so it can raise prices",
+      "Exclusive distribution",
       "Multichannel distribution",
       "Price discrimination",
       "A channel restriction"
@@ -2887,7 +2887,7 @@
      "topic": "2.4 Product development",
      "stem": "A team builds a rough model to test how a new backpack's straps fit before deciding on the final design. This is a:",
      "options": [
-      "Minimum viable product sold to the public to test whether people will pay for it",
+      "Minimum viable product",
       "Positioning strategy",
       "Generic product",
       "Prototype"
@@ -2908,7 +2908,7 @@
      "topic": "2.5 Pricing power",
      "stem": "Which business MOST likely has the most pricing power?",
      "options": [
-      "A gas station on a street lined with five other gas stations",
+      "A gas station on a street with five others",
       "A wheat farmer among thousands",
       "The only pharmacy in a remote town",
       "A T-shirt shop in a busy mall"

@@ -774,7 +774,7 @@
      "topic": "3.1 Saving",
      "stem": "What should Dani do FIRST with her paycheck savings to get the most from her employer?",
      "options": [
-      "Put everything into the 3-year CD, since it pays the highest interest rate of any option",
+      "Put everything into the 3-year CD instead",
       "Keep saving in the payment app",
       "Contribute 6% to get the full match",
       "Skip the 401(k) until she's older"
@@ -796,7 +796,7 @@
      "topic": "3.1 Where to keep savings",
      "stem": "Where should Dani move her $1,500 emergency money?",
      "options": [
-      "The money market account, because it pays the highest rate she can reach any time",
+      "The money market account at her bank",
       "The high-yield savings account",
       "The 3-year CD",
       "Leave it in the app"
@@ -818,7 +818,7 @@
      "topic": "3.1 Protecting savings",
      "stem": "What is the MAIN risk of keeping her money in the payment app?",
      "options": [
-      "It charges an early withdrawal penalty whenever she spends her own money",
+      "It charges an early withdrawal penalty",
       "It pays too much interest",
       "It isn't federally insured",
       "It's a secured loan"
@@ -841,7 +841,7 @@
      "stem": "If inflation is 3%, what is the real return on the high-yield account?",
      "options": [
       "1%",
-      "7%, since the account's interest and inflation both increase the money",
+      "7%",
       "4%",
       "-1%"
      ],
@@ -862,7 +862,7 @@
      "topic": "3.2 Managing debt",
      "stem": "Using the high-rate method, which debt should Marco pay extra on first?",
      "options": [
-      "The car loan, because it has the biggest balance and the longest repayment time",
+      "The car loan",
       "The credit card",
       "All three equally",
       "The store card"
@@ -884,7 +884,7 @@
      "topic": "3.2 Secured loans",
      "stem": "Why does the car loan have the lowest APR?",
      "options": [
-      "Car loans are protected by federal deposit insurance up to $250,000",
+      "It has federal deposit insurance",
       "The car is collateral",
       "It has the smallest balance",
       "He pays it late"
@@ -906,7 +906,7 @@
      "topic": "3.2 Creditworthiness",
      "stem": "Marco's two late payments mainly hurt which of the 5 Cs?",
      "options": [
-      "Capacity, because late payments mean his income has fallen below his debts",
+      "Capacity",
       "Capital",
       "Collateral",
       "Character"
@@ -928,7 +928,7 @@
      "topic": "3.2 Managing debt",
      "stem": "Marco moves his $4,000 card balance to a card with 0% APR for 12 months. What is the BEST evaluation?",
      "options": [
-      "It erases the debt, because a balance transfer works like Chapter 7 bankruptcy",
+      "It erases the debt like bankruptcy",
       "It raises his APR",
       "It cuts interest if he pays it down",
       "It turns the debt into a secured loan"
@@ -950,7 +950,7 @@
      "topic": "3.2 Loan terms",
      "stem": "Loan 1: $320 a month for 36 months. Loan 2: $240 a month for 60 months. Which costs more in total, and by how much?",
      "options": [
-      "Loan 1, by $80 a month, because its monthly payment is the higher of the two",
+      "Loan 1, by $80 a month",
       "Loan 2, by $80",
       "They cost the same",
       "Loan 2, by $2,880"
@@ -972,7 +972,7 @@
      "stem": "An employee at a nonprofit hospital wants to save for retirement AND for her toddler's college. Which pair fits?",
      "options": [
       "403(b) and 529 plan",
-      "401(k) and FSA, the plans for nonprofit workers and for college costs",
+      "401(k) and FSA plans",
       "Roth IRA and HSA",
       "403(b) and FSA"
      ],
@@ -992,7 +992,7 @@
      "topic": "3.2 Alternative financial services",
      "stem": "Without a bank account, Ken pays a 3% fee to cash each $900 paycheck, 26 times a year. What does this cost him yearly, and what idea does it show?",
      "options": [
-      "$27, lifestyle inflation, because his spending rises as his pay goes up",
+      "$27, lifestyle inflation",
       "$702, the poverty tax",
       "$702, an employer match",
       "$270, real return"
@@ -1014,7 +1014,7 @@
      "stem": "Which situation makes borrowing MOST reasonable, according to your slides?",
      "options": [
       "A car needed to get to a new job",
-      "A vacation that will be paid off over three years on a 25% credit card",
+      "A vacation on a 25% credit card",
       "A payday loan for concert tickets",
       "Six buy-now-pay-later orders of clothes"
      ],

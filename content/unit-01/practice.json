@@ -1907,7 +1907,7 @@
      "topic": "1.2 Markets and prices",
      "stem": "At $600 per kayak, what happens in the market?",
      "options": [
-      "A shortage of 600, so buyers compete and push the price up",
+      "A shortage of 600, so prices rise",
       "A surplus of 300, so prices fall",
       "Equilibrium, since some kayaks still sell",
       "A surplus of 600, so prices fall"
@@ -1929,8 +1929,8 @@
      "topic": "1.2 Markets and prices",
      "stem": "Where is the equilibrium price most likely to be?",
      "options": [
-      "At $300, because that's where buyers want the most kayaks of all",
-      "At $600, where sellers offer the most",
+      "At $300, where buyers want the most",
+      "At $600, where sellers offer most",
       "Exactly $400",
       "Between $400 and $500"
      ],
@@ -1951,9 +1951,9 @@
      "topic": "1.2 Market structures",
      "stem": "Because the five shops sell the same basic kayak, a shop that charges $50 more than the others will most likely:",
      "options": [
-      "Gain buyers, because a higher price signals higher quality to customers",
+      "Gain buyers who see higher quality",
       "Lose most of its buyers",
-      "Keep its buyers because of brand loyalty",
+      "Keep buyers through brand loyalty",
       "Create a barrier to entry"
      ],
      "ans": 1,
@@ -1973,7 +1973,7 @@
      "topic": "1.2 Market structures",
      "stem": "Which market structure BEST describes Westbrook's food trucks?",
      "options": [
-      "Perfect competition, because there are so many trucks competing for the same customers",
+      "Perfect competition among trucks",
       "Oligopoly",
       "Monopolistic competition",
       "Monopoly"
@@ -1995,7 +1995,7 @@
      "topic": "1.2 Competitive advantage",
      "stem": "Fuego can charge $2 more without losing customers MAINLY because:",
      "options": [
-      "It uses a low-cost strategy, producing tacos more cheaply than any other truck",
+      "It uses a low-cost leadership strategy",
       "Tacos are commodities",
       "Its salsa is differentiated",
       "It is a price taker"
@@ -2017,7 +2017,7 @@
      "topic": "1.2 Barriers to entry",
      "stem": "Tripling the permit fee will MOST likely:",
      "options": [
-      "Force every existing truck to merge into one large company",
+      "Force every truck to merge into one firm",
       "Discourage new trucks from entering",
       "Turn the market into perfect competition",
       "Lower prices for customers"
@@ -2039,7 +2039,7 @@
      "topic": "1.3 PESTEL",
      "stem": "The new state law about parking near restaurants is BEST classified as a:",
      "options": [
-      "Political factor and an opportunity, since the council voted on it this spring",
+      "Political factor and an opportunity",
       "Social factor and a threat",
       "Legal factor and an opportunity",
       "Legal factor and a threat"
@@ -2061,7 +2061,7 @@
      "topic": "1.7 Business structures",
      "stem": "If the bakery loses the lawsuit, what can happen to the owners' homes?",
      "options": [
-      "Nothing, because a partnership protects owners' personal property from business debts",
+      "Nothing; a partnership protects them",
       "They could be used to pay",
       "Only the bank account can be used",
       "The city pays instead"
@@ -2084,9 +2084,9 @@
      "stem": "Which structure would BEST protect the owners' homes while staying simple to run?",
      "options": [
       "An LLC",
-      "A sole proprietorship, since one owner makes decisions faster than two partners can",
+      "A sole proprietorship",
       "A larger partnership",
-      "A C-corporation listed on the stock market"
+      "A C-corporation"
      ],
      "ans": 0,
      "exp": "An LLC limits owners' losses to what they invested, with flexible management.",
@@ -2105,7 +2105,7 @@
      "topic": "1.6 Ethics",
      "stem": "What BEST explains the salesperson's false delivery promises?",
      "options": [
-      "A strong code of conduct that pushes employees to sign as many cafés as possible",
+      "A strong code of conduct for sales",
       "A poorly designed incentive",
       "Ethics training",
       "Ethical leadership"
@@ -2127,7 +2127,7 @@
      "topic": "1.6 Ethics",
      "stem": "Which change would MOST directly reduce the false promises?",
      "options": [
-      "Raise the bonus for each new contract so salespeople feel more motivated to perform",
+      "Raise the bonus for each new contract",
       "Hire a third salesperson",
       "Tie bonuses to on-time deliveries",
       "Stop selling wholesale"
@@ -2149,7 +2149,7 @@
      "topic": "1.8 Supply chains",
      "stem": "The empty shelves in 120 stores are an example of:",
      "options": [
-      "Economies of scale, because Threadline makes so many shirts in one place",
+      "Economies of scale",
       "Stockouts",
       "Vertical integration",
       "Merchandising"
@@ -2171,7 +2171,7 @@
      "topic": "1.8 Supply chain risk",
      "stem": "Which part of Threadline's supply chain made the strike so damaging?",
      "options": [
-      "Hiring an outside factory, because outsourcing always slows down every shipment",
+      "Hiring an outside factory to sew",
       "Using a distributor",
       "Designing in the U.S.",
       "Relying on a single supplier"
@@ -2193,7 +2193,7 @@
      "topic": "1.7 Organization",
      "stem": "Threadline hiring a factory to sew its shirts is an example of:",
      "options": [
-      "Vertical integration, because Threadline now controls the sewing stage",
+      "Vertical integration",
       "Outsourcing",
       "Artisan production",
       "A stockout"
@@ -2216,7 +2216,7 @@
      "stem": "Which change would BEST reduce the risk of another empty-shelf season?",
      "options": [
       "Buy fabric from more than one supplier",
-      "Cut the number of stores so that each store gets more shirts per shipment",
+      "Cut the number of stores so each gets more",
       "Raise shirt prices",
       "Stop using a distributor"
      ],
@@ -2237,7 +2237,7 @@
      "topic": "1.4 Design thinking and the MVP",
      "stem": "The one-page sign-up form is BEST described as:",
      "options": [
-      "A minimum marketable product that's ready to sell to every student in the country",
+      "A minimum marketable product",
       "A prototype of the logo",
       "A minimum viable product",
       "A mission statement"
@@ -2260,7 +2260,7 @@
      "stem": "Using your study guide's test, does Study Buddy have product-market fit yet?",
      "options": [
       "Yes: 45% would be very disappointed",
-      "No, because fewer than half of the sign-ups have used it more than once so far",
+      "No: fewer than half have used it twice",
       "No: it needs 100% satisfaction",
       "Can't tell without profits"
      ],
@@ -2282,7 +2282,7 @@
      "stem": "Launching a form, measuring how students use it, and then improving it follows which process?",
      "options": [
       "Build-measure-learn",
-      "Limit pricing, because the founder keeps the cost low so rivals can't enter",
+      "Limit pricing",
       "Vertical integration",
       "Mass production"
      ],
@@ -2304,7 +2304,7 @@
      "stem": "\"We give every student in our city a free, safe place to study after school.\" This is MOST likely the statement of a:",
      "options": [
       "Nonprofit's mission",
-      "For-profit company's vision for where it wants to be in twenty years",
+      "For-profit company's vision",
       "Social enterprise's slogan",
       "Corporation's code of conduct"
      ],
@@ -2324,7 +2324,7 @@
      "topic": "1.6 Stakeholders",
      "stem": "A grocery chain is deciding whether to close a store. Which group is an INTERNAL stakeholder?",
      "options": [
-      "The town government, which collects property taxes from the store each year",
+      "The town government that taxes it",
       "Nearby shoppers",
       "Suppliers",
       "The store's employees"
@@ -2346,7 +2346,7 @@
      "stem": "A company recalls a slightly defective toy, even though few were harmed, mainly so news coverage won't hurt public trust. Which framework is it using?",
      "options": [
       "Reputation",
-      "Net benefit, because the recall creates the greatest total good for everyone involved",
+      "Net benefit",
       "Strategic alignment",
       "Price discrimination"
      ],
@@ -2366,7 +2366,7 @@
      "topic": "1.2 Barriers to entry",
      "stem": "A large coffee chain signs contracts that stop the region's only bean roaster from selling to new cafés. This creates a barrier to entry through:",
      "options": [
-      "Limit pricing, keeping coffee prices so low that no new café could earn a profit",
+      "Limit pricing to block rivals",
       "A patent",
       "Exclusive agreements",
       "Economies of scale"
