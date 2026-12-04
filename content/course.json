@@ -6,7 +6,7 @@
   "accent": "#6B3A7A",
   "accentDark": "#C9A0D6",
   "examTab": "Mock test",
-  "midterm": { "week": "2026-12-14", "mockQs": 40, "verify": "VERIFY: the week of Dec 14 is from David; the exact day, length, format and which units are on it are not confirmed yet, and mockQs (40) is a placeholder." },
+  "midterm": {"date": "2026-12-11", "time": "8–10 A.M.", "extraTime": "Extended time: until 11 A.M. (+50%) or 12 P.M. (+100%)", "mins": 120, "format": "50 multiple choice + 2 FRQs (the FRQs on Unit 2)", "mc": 50, "frq": {"n": 2, "units": ["u2"]}, "units": ["u1", "u2"], "verify": "Date and time: school schedule. Format from David (Dec 4). He isn't sure whether part of Unit 3 is on it (the kit has Units 1 and 2). FRQ format VERIFY until a real FRQ."},
   "units": [
     {
       "id": "u1",
