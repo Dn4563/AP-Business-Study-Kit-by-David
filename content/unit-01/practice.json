@@ -1824,6 +1824,563 @@
     "Turn the Timer on and leave Shuffle off. About one minute per question.",
     "Many questions have two good answers: choose the one the scenario supports best."
    ]
+  },
+  {
+   "name": "Midterm bank",
+   "mode": "bank",
+   "tips": [],
+   "sources": {
+    "K1": {
+     "title": "Coastline Kayaks: the town market",
+     "attr": "Practice scenario: markets and prices.",
+     "label": "Practice scenario written for this kit from your class materials; the company is made up.",
+     "paras": [
+      "Five shops in Port Reyes rent and sell the same basic sit-on-top kayak. The table shows how many kayaks buyers want and shops offer each summer at different prices."
+     ],
+     "table": [
+      [
+       "Price per kayak",
+       "$300",
+       "$400",
+       "$500",
+       "$600"
+      ],
+      [
+       "Quantity demanded",
+       "900",
+       "700",
+       "500",
+       "300"
+      ],
+      [
+       "Quantity supplied",
+       "300",
+       "500",
+       "700",
+       "900"
+      ]
+     ]
+    },
+    "K2": {
+     "title": "Westbrook's food trucks",
+     "attr": "Practice scenario: market structures and competitive advantage.",
+     "label": "Practice scenario written for this kit from your class materials; the company is made up.",
+     "paras": [
+      "About 40 food trucks sell tacos, burgers and noodles in Westbrook. Each has its own recipes and loyal regulars, and opening a new truck takes a used truck (about $30,000) and a city permit.",
+      "Fuego, one taco truck, uses a family salsa recipe that people line up for, and it charges $2 more per taco than nearby trucks without losing customers.",
+      "This spring the city council voted to triple the permit fee, and a new state law will ban trucks from parking within 100 feet of a restaurant's door."
+     ]
+    },
+    "K3": {
+     "title": "Rise & Crumb Bakery",
+     "attr": "Practice scenario: business structures and ethics.",
+     "label": "Practice scenario written for this kit from your class materials; the company is made up.",
+     "paras": [
+      "Two friends own Rise & Crumb Bakery as a general partnership. Last month a customer with a nut allergy got sick after eating a muffin that was labeled nut-free, and she is suing for $200,000. The bakery has $40,000 in the bank; each owner owns a home.",
+      "The bakery also pays its two salespeople a bonus for every new wholesale contract. One salesperson has started promising cafés delivery times the kitchen can't meet."
+     ]
+    },
+    "K4": {
+     "title": "Threadline Apparel's supply chain",
+     "attr": "Practice scenario: supply chains.",
+     "label": "Practice scenario written for this kit from your class materials; the company is made up.",
+     "paras": [
+      "Threadline designs T-shirts in the U.S. It buys all its cotton fabric from a single overseas supplier, which ships it to a factory that Threadline hires to sew the shirts. A distributor then delivers the shirts to 300 stores.",
+      "This fall a six-week port strike stopped the fabric shipments. By November, 120 stores had no Threadline shirts left on their shelves during the busiest season."
+     ]
+    },
+    "K5": {
+     "title": "Study Buddy app",
+     "attr": "Practice scenario: new ideas and the MVP.",
+     "label": "Practice scenario written for this kit from your class materials; the company is made up.",
+     "paras": [
+      "A student founder thinks classmates waste time finding study partners. Before building a full app, she launches a one-page sign-up form that matches students by class and sends them a text.",
+      "After a month, 600 students have signed up, 55% have used it more than once, and in a survey 45% said they'd be \"very disappointed\" if it disappeared."
+     ]
+    }
+   },
+   "questions": [
+    {
+     "id": "MB1-1",
+     "type": "mcq",
+     "skill": "Calculate",
+     "topic": "1.2 Markets and prices",
+     "stem": "At $600 per kayak, what happens in the market?",
+     "options": [
+      "A shortage of 600, so buyers compete and push the price up",
+      "A surplus of 300, so prices fall",
+      "Equilibrium, since some kayaks still sell",
+      "A surplus of 600, so prices fall"
+     ],
+     "ans": 3,
+     "exp": "Supplied 900 − demanded 300 = a surplus of 600; sellers compete and the price falls.",
+     "why": [
+      "At $600 more are offered (900) than wanted (300).",
+      "900 − 300 = 600, not 300.",
+      "Quantities aren't equal.",
+      ""
+     ],
+     "src": "K1"
+    },
+    {
+     "id": "MB1-2",
+     "type": "mcq",
+     "skill": "Analyze data",
+     "topic": "1.2 Markets and prices",
+     "stem": "Where is the equilibrium price most likely to be?",
+     "options": [
+      "At $300, because that's where buyers want the most kayaks of all",
+      "At $600, where sellers offer the most",
+      "Exactly $400",
+      "Between $400 and $500"
+     ],
+     "ans": 3,
+     "exp": "At $400 there's a shortage of 200; at $500 a surplus of 200; the quantities cross between them.",
+     "why": [
+      "There's a shortage of 600 at $300.",
+      "There's a surplus at $600.",
+      "At $400 there's still a shortage of 200.",
+      ""
+     ],
+     "src": "K1"
+    },
+    {
+     "id": "MB1-3",
+     "type": "mcq",
+     "skill": "Apply",
+     "topic": "1.2 Market structures",
+     "stem": "Because the five shops sell the same basic kayak, a shop that charges $50 more than the others will most likely:",
+     "options": [
+      "Gain buyers, because a higher price signals higher quality to customers",
+      "Lose most of its buyers",
+      "Keep its buyers because of brand loyalty",
+      "Create a barrier to entry"
+     ],
+     "ans": 1,
+     "exp": "With identical products, firms are close to price takers: charge more and buyers go elsewhere.",
+     "why": [
+      "Identical products give no reason to pay more.",
+      "",
+      "The kayaks are the same basic product.",
+      "Prices don't create that here."
+     ],
+     "src": "K1"
+    },
+    {
+     "id": "MB1-4",
+     "type": "mcq",
+     "skill": "Identify",
+     "topic": "1.2 Market structures",
+     "stem": "Which market structure BEST describes Westbrook's food trucks?",
+     "options": [
+      "Perfect competition, because there are so many trucks competing for the same customers",
+      "Oligopoly",
+      "Monopolistic competition",
+      "Monopoly"
+     ],
+     "ans": 2,
+     "exp": "Many sellers, differentiated products, some price control and low barriers.",
+     "why": [
+      "Their products are differentiated, not identical.",
+      "There are many trucks, not a few giants.",
+      "",
+      "There are 40 sellers."
+     ],
+     "src": "K2"
+    },
+    {
+     "id": "MB1-5",
+     "type": "mcq",
+     "skill": "Analyze",
+     "topic": "1.2 Competitive advantage",
+     "stem": "Fuego can charge $2 more without losing customers MAINLY because:",
+     "options": [
+      "It uses a low-cost strategy, producing tacos more cheaply than any other truck",
+      "Tacos are commodities",
+      "Its salsa is differentiated",
+      "It is a price taker"
+     ],
+     "ans": 2,
+     "exp": "A differentiated product people value gives pricing power and a competitive advantage.",
+     "why": [
+      "It charges MORE, not less.",
+      "Commodities can't command a higher price.",
+      "",
+      "Price takers can't charge more."
+     ],
+     "src": "K2"
+    },
+    {
+     "id": "MB1-6",
+     "type": "mcq",
+     "skill": "Predict",
+     "topic": "1.2 Barriers to entry",
+     "stem": "Tripling the permit fee will MOST likely:",
+     "options": [
+      "Force every existing truck to merge into one large company",
+      "Discourage new trucks from entering",
+      "Turn the market into perfect competition",
+      "Lower prices for customers"
+     ],
+     "ans": 1,
+     "exp": "A higher startup cost is a barrier to entry.",
+     "why": [
+      "Nothing pushes them to merge.",
+      "",
+      "Higher barriers move the other way.",
+      "Less entry usually doesn't lower prices."
+     ],
+     "src": "K2"
+    },
+    {
+     "id": "MB1-7",
+     "type": "mcq",
+     "skill": "Classify",
+     "topic": "1.3 PESTEL",
+     "stem": "The new state law about parking near restaurants is BEST classified as a:",
+     "options": [
+      "Political factor and an opportunity, since the council voted on it this spring",
+      "Social factor and a threat",
+      "Legal factor and an opportunity",
+      "Legal factor and a threat"
+     ],
+     "ans": 3,
+     "exp": "Specific laws a business must obey are legal factors; this one limits sales, so it's a threat.",
+     "why": [
+      "It's a specific law trucks must obey, and it limits them.",
+      "It's a law, not a social trend.",
+      "It limits where trucks can park.",
+      ""
+     ],
+     "src": "K2"
+    },
+    {
+     "id": "MB1-8",
+     "type": "mcq",
+     "skill": "Apply",
+     "topic": "1.7 Business structures",
+     "stem": "If the bakery loses the lawsuit, what can happen to the owners' homes?",
+     "options": [
+      "Nothing, because a partnership protects owners' personal property from business debts",
+      "They could be used to pay",
+      "Only the bank account can be used",
+      "The city pays instead"
+     ],
+     "ans": 1,
+     "exp": "A general partnership has unlimited liability: personal assets can pay business debts.",
+     "why": [
+      "General partners have unlimited liability.",
+      "",
+      "Owners' personal assets are also at risk.",
+      "No."
+     ],
+     "src": "K3"
+    },
+    {
+     "id": "MB1-9",
+     "type": "mcq",
+     "skill": "Recommend",
+     "topic": "1.7 Business structures",
+     "stem": "Which structure would BEST protect the owners' homes while staying simple to run?",
+     "options": [
+      "An LLC",
+      "A sole proprietorship, since one owner makes decisions faster than two partners can",
+      "A larger partnership",
+      "A C-corporation listed on the stock market"
+     ],
+     "ans": 0,
+     "exp": "An LLC limits owners' losses to what they invested, with flexible management.",
+     "why": [
+      "",
+      "Still unlimited liability.",
+      "Still unlimited liability.",
+      "Protects them but isn't simple."
+     ],
+     "src": "K3"
+    },
+    {
+     "id": "MB1-10",
+     "type": "mcq",
+     "skill": "Explain",
+     "topic": "1.6 Ethics",
+     "stem": "What BEST explains the salesperson's false delivery promises?",
+     "options": [
+      "A strong code of conduct that pushes employees to sign as many cafés as possible",
+      "A poorly designed incentive",
+      "Ethics training",
+      "Ethical leadership"
+     ],
+     "ans": 1,
+     "exp": "Rewards for each contract, with nothing for honest promises, push toward unethical choices.",
+     "why": [
+      "A code of conduct discourages this.",
+      "",
+      "Training would reduce it.",
+      "Nothing suggests leaders model it."
+     ],
+     "src": "K3"
+    },
+    {
+     "id": "MB1-11",
+     "type": "mcq",
+     "skill": "Recommend",
+     "topic": "1.6 Ethics",
+     "stem": "Which change would MOST directly reduce the false promises?",
+     "options": [
+      "Raise the bonus for each new contract so salespeople feel more motivated to perform",
+      "Hire a third salesperson",
+      "Tie bonuses to on-time deliveries",
+      "Stop selling wholesale"
+     ],
+     "ans": 2,
+     "exp": "Fixing the incentive structure removes the reason to overpromise.",
+     "why": [
+      "That strengthens the bad incentive.",
+      "Doesn't fix the incentive.",
+      "",
+      "Drastic and doesn't address the cause."
+     ],
+     "src": "K3"
+    },
+    {
+     "id": "MB1-12",
+     "type": "mcq",
+     "skill": "Identify",
+     "topic": "1.8 Supply chains",
+     "stem": "The empty shelves in 120 stores are an example of:",
+     "options": [
+      "Economies of scale, because Threadline makes so many shirts in one place",
+      "Stockouts",
+      "Vertical integration",
+      "Merchandising"
+     ],
+     "ans": 1,
+     "exp": "Running out of inventory so orders can't be filled is a stockout.",
+     "why": [
+      "Empty shelves are lost sales.",
+      "",
+      "Threadline doesn't control those stages.",
+      "That's how products are displayed."
+     ],
+     "src": "K4"
+    },
+    {
+     "id": "MB1-13",
+     "type": "mcq",
+     "skill": "Analyze",
+     "topic": "1.8 Supply chain risk",
+     "stem": "Which part of Threadline's supply chain made the strike so damaging?",
+     "options": [
+      "Hiring an outside factory, because outsourcing always slows down every shipment",
+      "Using a distributor",
+      "Designing in the U.S.",
+      "Relying on a single supplier"
+     ],
+     "ans": 3,
+     "exp": "One supplier means one disruption can stop the whole chain.",
+     "why": [
+      "The fabric never arrived; the factory isn't the cause.",
+      "The shirts were never made.",
+      "Design wasn't disrupted.",
+      ""
+     ],
+     "src": "K4"
+    },
+    {
+     "id": "MB1-14",
+     "type": "mcq",
+     "skill": "Classify",
+     "topic": "1.7 Organization",
+     "stem": "Threadline hiring a factory to sew its shirts is an example of:",
+     "options": [
+      "Vertical integration, because Threadline now controls the sewing stage",
+      "Outsourcing",
+      "Artisan production",
+      "A stockout"
+     ],
+     "ans": 1,
+     "exp": "Hiring another firm to do a task is outsourcing.",
+     "why": [
+      "Owning the stage would be integration; hiring it out isn't.",
+      "",
+      "That's handmade, small-scale work.",
+      "Unrelated."
+     ],
+     "src": "K4"
+    },
+    {
+     "id": "MB1-15",
+     "type": "mcq",
+     "skill": "Recommend",
+     "topic": "1.8 Supply chain risk",
+     "stem": "Which change would BEST reduce the risk of another empty-shelf season?",
+     "options": [
+      "Buy fabric from more than one supplier",
+      "Cut the number of stores so that each store gets more shirts per shipment",
+      "Raise shirt prices",
+      "Stop using a distributor"
+     ],
+     "ans": 0,
+     "exp": "Multiple suppliers spread supply chain risk.",
+     "why": [
+      "",
+      "Doesn't fix the single point of failure.",
+      "Doesn't fix supply.",
+      "The problem was the fabric."
+     ],
+     "src": "K4"
+    },
+    {
+     "id": "MB1-16",
+     "type": "mcq",
+     "skill": "Identify",
+     "topic": "1.4 Design thinking and the MVP",
+     "stem": "The one-page sign-up form is BEST described as:",
+     "options": [
+      "A minimum marketable product that's ready to sell to every student in the country",
+      "A prototype of the logo",
+      "A minimum viable product",
+      "A mission statement"
+     ],
+     "ans": 2,
+     "exp": "The simplest version that tests whether people want it is an MVP.",
+     "why": [
+      "It's a test, not a full product.",
+      "It's a working test of the idea.",
+      "",
+      "Not a product."
+     ],
+     "src": "K5"
+    },
+    {
+     "id": "MB1-17",
+     "type": "mcq",
+     "skill": "Evaluate",
+     "topic": "1.1 Value and fit",
+     "stem": "Using your study guide's test, does Study Buddy have product-market fit yet?",
+     "options": [
+      "Yes: 45% would be very disappointed",
+      "No, because fewer than half of the sign-ups have used it more than once so far",
+      "No: it needs 100% satisfaction",
+      "Can't tell without profits"
+     ],
+     "ans": 0,
+     "exp": "At least 40% 'very disappointed' signals product-market fit; 45% clears it.",
+     "why": [
+      "",
+      "The test is the 'very disappointed' share, at least 40%.",
+      "The bar is 40%.",
+      "The study guide's test doesn't use profit."
+     ],
+     "src": "K5"
+    },
+    {
+     "id": "MB1-18",
+     "type": "mcq",
+     "skill": "Apply",
+     "topic": "1.4 Design thinking",
+     "stem": "Launching a form, measuring how students use it, and then improving it follows which process?",
+     "options": [
+      "Build-measure-learn",
+      "Limit pricing, because the founder keeps the cost low so rivals can't enter",
+      "Vertical integration",
+      "Mass production"
+     ],
+     "ans": 0,
+     "exp": "Build a simple version, measure results, learn and iterate.",
+     "why": [
+      "",
+      "That's a pricing strategy.",
+      "No.",
+      "No."
+     ],
+     "src": "K5"
+    },
+    {
+     "id": "MB1-19",
+     "type": "mcq",
+     "skill": "Apply",
+     "topic": "1.5 Vision and mission",
+     "stem": "\"We give every student in our city a free, safe place to study after school.\" This is MOST likely the statement of a:",
+     "options": [
+      "Nonprofit's mission",
+      "For-profit company's vision for where it wants to be in twenty years",
+      "Social enterprise's slogan",
+      "Corporation's code of conduct"
+     ],
+     "ans": 0,
+     "exp": "A mission statement says what the organization does now; giving it free suggests a nonprofit.",
+     "why": [
+      "",
+      "It describes today's purpose, and it's free.",
+      "A slogan isn't a purpose statement.",
+      "That governs behavior."
+     ]
+    },
+    {
+     "id": "MB1-20",
+     "type": "mcq",
+     "skill": "Apply",
+     "topic": "1.6 Stakeholders",
+     "stem": "A grocery chain is deciding whether to close a store. Which group is an INTERNAL stakeholder?",
+     "options": [
+      "The town government, which collects property taxes from the store each year",
+      "Nearby shoppers",
+      "Suppliers",
+      "The store's employees"
+     ],
+     "ans": 3,
+     "exp": "Employees, managers and owners are internal stakeholders.",
+     "why": [
+      "External.",
+      "External.",
+      "External.",
+      ""
+     ]
+    },
+    {
+     "id": "MB1-21",
+     "type": "mcq",
+     "skill": "Evaluate",
+     "topic": "1.6 Ethics frameworks",
+     "stem": "A company recalls a slightly defective toy, even though few were harmed, mainly so news coverage won't hurt public trust. Which framework is it using?",
+     "options": [
+      "Reputation",
+      "Net benefit, because the recall creates the greatest total good for everyone involved",
+      "Strategic alignment",
+      "Price discrimination"
+     ],
+     "ans": 0,
+     "exp": "Choosing to protect public standing and trust is the reputation framework.",
+     "why": [
+      "",
+      "Its stated reason is public trust.",
+      "Not about fitting its values.",
+      "Not an ethics framework."
+     ]
+    },
+    {
+     "id": "MB1-22",
+     "type": "mcq",
+     "skill": "Apply",
+     "topic": "1.2 Barriers to entry",
+     "stem": "A large coffee chain signs contracts that stop the region's only bean roaster from selling to new cafés. This creates a barrier to entry through:",
+     "options": [
+      "Limit pricing, keeping coffee prices so low that no new café could earn a profit",
+      "A patent",
+      "Exclusive agreements",
+      "Economies of scale"
+     ],
+     "ans": 2,
+     "exp": "Contracts stopping suppliers from selling to rivals are exclusive agreements.",
+     "why": [
+      "The tool here is a supplier contract.",
+      "No invention is protected.",
+      "",
+      "Not about size."
+     ]
+    }
+   ]
   }
  ]
 }

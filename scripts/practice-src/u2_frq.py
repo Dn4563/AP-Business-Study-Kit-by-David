@@ -1,68 +1,57 @@
-"""Unit 2 FRQ practice (4 questions). Written for the kit from the Unit 2 cards (class slides and worksheets);
-every company is made up. The real AP Business midterm has 2 FRQs on Unit 2, but its format hasn't been posted,
-so these follow the class tests' style: a scenario with data, then Identify / Calculate / Explain / Recommend parts
-(VERIFY against a real FRQ). Each part has a model answer and a key-word checklist ("check": every group needs one
-of its words), so the checker marks it; I got it / I missed it and Gemini still work. npm test checks that every
-model answer passes its own checklist."""
-from lib import tsrc
+"""Unit 2 FRQ practice (4 questions), in the format of the class's Unit 2 test: a scenario with data, then lettered
+parts that ask you to identify (i) and then explain (ii); each i or ii is worth 1 point. Written for the kit from the
+Unit 2 cards (class slides, notes and the Unit 2 practice test's style); every company is made up and no test
+question is copied. The midterm has 2 FRQs on Unit 2 (VERIFY the exact format with your teacher). Each part has a
+model answer and a key-word checklist ("check": every group needs one of its words), so the checker marks it;
+I got it / I missed it and Gemini still work. npm test checks that every model answer passes its own checklist."""
+from lib import tsrc, src
 
 FRQ_TIPS = [
-    "Answer each part on its own: a part that asks you to identify needs one clear sentence; explain needs a because.",
-    "Show your math: write the formula, the numbers you used and the answer with its unit (%, $).",
-    "Use the scenario's numbers and facts. An answer that would fit any company usually misses the point.",
+    "Like the class test: (i) asks you to identify something in one clear sentence; (ii) asks you to explain, so use \"because\" and a fact from the scenario.",
+    "Show your math: the formula, the numbers you used and the answer with its unit ($, %).",
+    "Use the scenario's numbers. An answer that would fit any company usually misses the point.",
     "The checker only looks for key ideas. If you said it another way, use I got it, or grade it with Gemini.",
 ]
 
 SF = {
     "F1": tsrc(
-        "Trailhead's new water bottle",
-        "Practice scenario: pricing a new product.",
+        "Harbor Climbing Gym",
+        "Practice scenario: customers, influence, research and value.",
         [
-            "Trailhead is launching an insulated water bottle. Each bottle costs Trailhead $12 to make and ship. "
-            "Three competitors already sell similar bottles at the prices below.",
-            "Trailhead's plan is to sell the bottle for $19 for its first three months to win customers from the "
-            "competitors, then raise the price to $30.",
+            "Harbor Climbing Gym opened three years ago in a college town of 50,000 people, where two universities enroll about 25,000 students. Most members are students aged 18 to 24 who describe themselves as adventurous and social; many post videos of their climbs, and the gym is busiest on weekday evenings when friends arrive in groups.",
+            "Every new visitor gets a free first visit with shoe rental and a ten-minute safety talk. Members pay $70 a month. An optional Saturday beginner class teaches basic technique and introduces new members to each other, but only about one in five new members attends.",
+            "Last year Harbor spent $9,000 on social media ads and a booth at the universities' welcome fairs and gained 120 new members. It also spent $6,000 replacing worn climbing holds. The average member stays 15 months. A second climbing gym will open across town next fall.",
+            "Harbor asked members who cancelled why they left:",
         ],
-        [["Bottle", "Price", "Notes"], ["Competitor A", "$25", "Plain design"], ["Competitor B", "$28", "Many colors"],
-         ["Competitor C", "$40", "Famous premium brand"], ["Trailhead (planned)", "$30 after 3 months", "Costs $12 per bottle"]],
+        [["Main reason for cancelling", "Share of members"], ["Felt out of place among experienced climbers", "44%"],
+         ["Too expensive", "21%"], ["Moved away", "20%"], ["Other", "15%"]],
     ),
     "F2": tsrc(
-        "Glow Skincare's two campaigns",
-        "Practice scenario: comparing promotion results.",
+        "Glow Skincare's next $1,000",
+        "Practice scenario: promotion metrics.",
         [
-            "Glow Skincare sells face cream online. Last month it ran an Instagram ad campaign and an email campaign "
-            "to customers who had signed up for its list. The results are below.",
-            "Next month Glow has $1,000 more to spend on promotion.",
+            "Glow Skincare sells face cream online. Last month it ran an Instagram ad campaign and an email campaign to its subscriber list. The list has 20,000 subscribers, and every one of them already receives each email.",
+            "Next month Glow has $1,000 more to spend. Plan A puts it all into more emails to the same list. Plan B puts it all into Instagram ads.",
         ],
         [["Campaign", "Ad spend", "Impressions", "Clicks", "Purchases", "Revenue"],
          ["Instagram ads", "$2,000", "200,000", "4,000", "200", "$8,000"],
          ["Email to subscribers", "$500", "20,000", "1,000", "100", "$3,000"]],
     ),
     "F3": tsrc(
-        "Fresh Fold laundry pickup",
-        "Practice scenario: market research and targeting.",
+        "Maple & Moss candles",
+        "Practice scenario: pricing.",
         [
-            "Fresh Fold wants to start a laundry pickup service near a college: it collects dirty laundry and returns "
-            "it washed and folded the next day. The owner surveyed 300 students in the dorms. One survey question "
-            "was: \"How much would you love a laundry pickup service?\"",
-            "The owner also wrote down what the survey showed about the students who said they would use it.",
+            "Maple & Moss makes soy candles for $8 each. Several big brands sell similar candles for about $16, and shoppers say Maple & Moss's look and smell about the same. Last month the owners tested four prices in different weeks:",
         ],
-        [["What the survey showed", "Students who said they would use it"], ["Age", "Mostly 18 to 22"],
-         ["Where they live", "Campus dorms"], ["What matters most to them", "Convenience and saving time"],
-         ["Their week", "Busy with classes, sports and part-time jobs"]],
+        [["Price", "$14", "$16", "$20", "$24"], ["Candles sold per month", "1,100", "1,000", "550", "300"]],
     ),
-    "F4": tsrc(
-        "Peak Crunch granola bars",
-        "Practice scenario: product life cycle and channels.",
+    "F4": src(
+        "BoardCraft skateboards",
+        "Practice scenario: life cycle and channels.",
         [
-            "Peak Crunch has sold granola bars only through its own website for five years. Its yearly sales are "
-            "below. A national grocery chain with 2,000 stores has offered to carry the bars.",
+            "BoardCraft makes handmade skateboards that sell for $250, only through its own website. Sales grew fast for three years, but four rivals now sell similar boards for less, and BoardCraft's sales have leveled off.",
+            "A national sporting goods chain with 400 stores has offered to carry BoardCraft boards. The chain would pay BoardCraft $150 per board and decide where the boards go in each store.",
         ],
-        [["", "Year 1", "Year 2", "Year 3", "Year 4", "Year 5"],
-         ["Bars sold", "20,000", "60,000", "140,000", "150,000", "152,000"],
-         ["", "Own website", "Grocery chain", "", "", ""],
-         ["Peak Crunch receives per bar", "$3.00", "$1.70", "", "", ""],
-         ["Stores or sites", "1 website", "2,000 stores", "", "", ""]],
     ),
 }
 
@@ -73,97 +62,88 @@ def part(k, prompt, model, check, labels):
 
 
 QF = [
-    {"id": "FRQ-1", "src": "F1", "topic": "2.5 Price", "title": "Pricing a new bottle", "stem": "Use the Trailhead scenario.",
+    {"id": "FRQ-1", "src": "F1", "topic": "2.1-2.3 Customers, influence and research", "title": "Harbor Climbing Gym (9 points)", "stem": "Use the Harbor Climbing Gym scenario.",
      "parts": [
-         part("a", "Calculate Trailhead's markup at the $30 price. Show your work.",
-              "Markup = (price − cost) ÷ cost × 100 = ($30 − $12) ÷ $12 × 100 = 150%.",
-              [["150%", "150 %", "150 percent"]], ["Gets a 150% markup"]),
-         part("b", "Calculate Trailhead's profit margin at the $30 price. Show your work.",
-              "Profit margin = (price − cost) ÷ price × 100 = ($30 − $12) ÷ $30 × 100 = 60%.",
-              [["60%", "60 %", "60 percent"]], ["Gets a 60% margin"]),
-         part("c", "Identify the pricing strategy Trailhead plans for its first three months.",
-              "Penetration pricing: starting at a low price ($19) to win market share, then raising it later.",
-              [["penetration"]], ["Names penetration pricing"]),
-         part("d", "Explain one risk of this strategy for Trailhead.",
-              "When Trailhead raises the price from $19 to $30, customers who came for the low price may switch back "
-              "to a competitor, since similar bottles sell for $25 and $28, so Trailhead could lose the share it won.",
-              [["customer", "customers", "buyer", "buyers", "shopper", "shoppers"], ["raise", "raises", "raising", "raised", "increase", "increases", "goes up", "higher price"],
-               ["switch", "leave", "competitor", "competitors", "rival", "rivals", "substitute", "substitutes"]],
-              ["Talks about customers", "Mentions the price going up", "Says they may leave for competitors"]),
+         part("Ai", "(A)(i) Identify one demographic characteristic and one psychographic characteristic of Harbor's target customers.",
+              "Demographic: university students aged 18 to 24. Psychographic: they see themselves as adventurous and social.",
+              [["18", "student", "students", "age", "aged", "college", "university"], ["adventurous", "social", "post videos", "friends"]],
+              ["Gives a demographic trait", "Gives a psychographic trait"]),
+         part("Aii", "(A)(ii) Explain how Harbor could use a customer profile built on these traits to design ONE marketing element (advertising, pricing or branding).",
+              "Because the target is social, adventurous students who post videos, Harbor could run social media ads showing groups of friends climbing together, so the ads reach students where they are and match what they value.",
+              [["ad", "ads", "advertising", "price", "pricing", "brand", "branding"], ["social media", "students", "friends", "groups", "adventurous", "videos"]],
+              ["Names a marketing element", "Ties it to the profile"]),
+         part("B", "(B) Identify the principle of influence that the free first visit draws on, and explain why it may lead visitors to buy a membership.",
+              "Reciprocity: visitors get something of value for free (a visit and shoe rental), so they feel they should return the favor by joining.",
+              [["reciprocity"], ["free", "gift", "return the favor", "owe", "give back"]],
+              ["Names reciprocity", "Explains the feeling of owing"]),
+         part("Ci", "(C)(i) Identify a primary research method Harbor could use to test whether new members who take the beginner class stay longer.",
+              "An experiment: invite half of new members to the beginner class and compare how long they stay with the other half.",
+              [["experiment", "a/b", "track", "compare", "observation"]],
+              ["Names a primary method"]),
+         part("Cii", "(C)(ii) Explain why the method you identified fits the kind of data Harbor needs.",
+              "Harbor needs to know what members actually do, how long they stay, not just what they say, and an experiment measures real behavior and compares the two groups.",
+              [["actually do", "real behavior", "behavior", "how long", "measures", "compare"]],
+              ["Explains it measures real behavior"]),
+         part("Di", "(D)(i) Calculate Harbor's customer acquisition cost. Show your work.",
+              "CAC = marketing, advertising and sales spending ÷ new members = $9,000 ÷ 120 = $75. The $6,000 for climbing holds isn't an acquisition cost.",
+              [["$75", "75 dollars", "75 per"]], ["Gets a $75 CAC"]),
+         part("Dii", "(D)(ii) Using the table, explain how improving relationships with new members could affect Harbor's profits.",
+              "44% of members who left felt out of place among experienced climbers. If the beginner class helps new members feel welcome, more stay longer, which raises lifetime value ($70 a month for more months) and profit before the new gym opens.",
+              [["44%", "44 percent", "out of place"], ["stay longer", "lifetime value", "clv", "keep more", "retain", "fewer cancel"]],
+              ["Uses the table", "Links it to lifetime value or retention"]),
+         part("E", "(E) Explain one reason market research might fail to predict how Harbor's members will actually respond.",
+              "People may say one thing in a survey but act differently, for example saying they'd take a class and then not showing up, so stated answers don't always predict behavior.",
+              [["say", "said", "survey", "stated"], ["act differently", "not show", "don't show", "behavior", "actually"]],
+              ["Mentions what people say", "Contrasts it with what they do"]),
      ]},
-    {"id": "FRQ-2", "src": "F2", "topic": "2.7 Promotion", "title": "Two campaigns", "stem": "Use the Glow Skincare scenario.",
+    {"id": "FRQ-2", "src": "F2", "topic": "2.7 Promotion", "title": "Glow Skincare (5 points)", "stem": "Use the Glow Skincare scenario.",
      "parts": [
-         part("a", "Calculate the click-through rate (CTR) of the Instagram campaign. Show your work.",
-              "CTR = clicks ÷ impressions × 100 = 4,000 ÷ 200,000 × 100 = 2%.",
-              [["2%", "2 %", "2 percent", "0.02"]], ["Gets a 2% CTR"]),
-         part("b", "Calculate the return on ad spend (ROAS) of the email campaign, and state which campaign earned more revenue per dollar spent.",
-              "Email ROAS = revenue ÷ ad spend = $3,000 ÷ $500 = 6, so $6 of revenue per $1. Instagram's is $8,000 ÷ $2,000 = 4. "
-              "The email campaign earned more per dollar.",
-              [["= 6", "6 to 1", "6:1", "$6", "roas of 6", "6 dollars", "is 6"], ["email"]],
-              ["Gets a ROAS of 6", "Says email earned more per dollar"]),
-         part("c", "Identify which promotional tool the email campaign is, and explain one advantage of that tool.",
-              "Direct marketing. Its messages go to targeted customers who signed up, and the responses can be tracked, "
-              "so Glow knows exactly how many purchases each email produced.",
-              [["direct marketing"], ["track", "tracked", "tracking", "measure", "measured", "measurable", "target", "targeted", "tailored", "personal"]],
-              ["Names direct marketing", "Gives an advantage (targeted or trackable)"]),
-         part("d", "Recommend where Glow should spend the extra $1,000, and justify your answer with data from the table.",
-              "Spend it on email: its ROAS is 6 compared with 4 for Instagram, and 10% of its clicks became purchases "
-              "(100 of 1,000) compared with 5% for Instagram (200 of 4,000). One limit is that email only reaches people "
-              "already on the list, so Glow should also keep growing the list.",
-              [["email"], ["roas", "return", "per dollar", "conversion", "10%", "6 vs", "6 compared", "of 6"]],
-              ["Recommends a campaign", "Backs it with ROAS or conversion data"]),
+         part("A", "(A) Calculate each campaign's conversion rate (purchases ÷ clicks). Show your work.",
+              "Instagram: 200 ÷ 4,000 = 5%. Email: 100 ÷ 1,000 = 10%.",
+              [["5%", "5 percent", "0.05"], ["10%", "10 percent", "0.10", "0.1"]], ["Instagram 5%", "Email 10%"]),
+         part("B", "(B) Calculate the extra revenue Plan B would bring if Instagram's return on ad spend stays the same.",
+              "Instagram's ROAS is $8,000 ÷ $2,000 = 4, so $1,000 more could bring about $1,000 × 4 = $4,000.",
+              [["$4,000", "4,000", "4000"]], ["Gets $4,000"]),
+         part("Ci", "(C)(i) Recommend Plan A or Plan B.",
+              "Plan B, the Instagram ads.",
+              [["plan b", "instagram"]], ["Recommends Plan B"]),
+         part("Cii", "(C)(ii) Explain why the campaign with the higher ROAS may still be the worse choice for the extra money.",
+              "Email has the higher ROAS (6 vs. 4), but all 20,000 subscribers already get every email, so more email spending can't reach new buyers; Instagram can reach new people.",
+              [["20,000", "already", "every subscriber", "all subscribers", "whole list", "same list"], ["new buyers", "new people", "new customers", "reach"]],
+              ["Notes the list is fully reached", "Explains it can't reach new buyers"]),
      ]},
-    {"id": "FRQ-3", "src": "F3", "topic": "2.1 and 2.3 Customers and research", "title": "Research and target customers",
-     "stem": "Use the Fresh Fold scenario.",
+    {"id": "FRQ-3", "src": "F3", "topic": "2.5 Price", "title": "Maple & Moss (4 points)", "stem": "Use the Maple & Moss scenario.",
      "parts": [
-         part("a", "Identify whether the owner's survey is primary or secondary research, and explain why.",
-              "Primary research, because the owner collected new data himself by surveying 300 students.",
-              [["primary"], ["collect", "collected", "collects", "own", "himself", "herself", "new data", "gathered", "first-hand", "themselves"]],
-              ["Says primary research", "Explains that the owner collected it"]),
-         part("b", "Identify the problem with the question \"How much would you love a laundry pickup service?\" and explain how it could affect the results.",
-              "It is a leading question: \"love\" pushes students toward a positive answer, so the survey could overestimate "
-              "how many students would really pay for the service.",
-              [["leading"], ["push", "pushes", "positive", "overestimate", "overestimates", "bias", "biased", "favorable", "too high", "inflate", "inflates", "inflated"]],
-              ["Names a leading question", "Explains the bias it causes"]),
-         part("c", "Describe Fresh Fold's target customer using one demographic trait and one psychographic trait from the table.",
-              "Demographic: college students aged 18 to 22 who live in the campus dorms. Psychographic: they value "
-              "convenience and saving time because their weeks are busy with classes, sports and jobs.",
-              [["18", "student", "students", "dorm", "dorms", "age", "aged"], ["convenience", "convenient", "saving time", "save time", "busy", "value", "values"]],
-              ["Uses a demographic trait", "Uses a psychographic trait"]),
-         part("d", "Explain one reason Fresh Fold should also use secondary research.",
-              "Secondary research, such as the college's published enrollment and dorm numbers, already exists, so it is "
-              "cheaper and faster, and it shows how many possible customers there are beyond the 300 surveyed.",
-              [["cheap", "cheaper", "fast", "faster", "quick", "quicker", "less expensive", "already", "exists", "existing", "low cost"]],
-              ["Gives a reason (cheaper, faster or already collected)"]),
+         part("A", "(A) Calculate the markup and the profit margin at $20. Show your work.",
+              "Markup = ($20 − $8) ÷ $8 × 100 = 150%. Margin = ($20 − $8) ÷ $20 × 100 = 60%.",
+              [["150%", "150 percent"], ["60%", "60 percent"]], ["Markup 150%", "Margin 60%"]),
+         part("B", "(B) Using the data, identify whether demand is elastic or inelastic between $16 and $20, and explain what happens to monthly revenue.",
+              "Elastic: raising the price from $16 to $20 cuts sales from 1,000 to 550, so revenue falls from $16,000 to $11,000.",
+              [["elastic"], ["16,000", "11,000", "falls", "drops", "decreases", "lower revenue"]],
+              ["Says elastic", "Shows revenue falls"]),
+         part("C", "(C) Recommend one pricing strategy (cost-based, value-based, competitive or penetration) and explain why it fits Maple & Moss.",
+              "Competitive pricing near $16, because shoppers see the candles as about the same as big brands' and demand is elastic, so pricing above rivals loses many buyers.",
+              [["competitive"], ["same", "similar", "elastic", "rivals", "big brands", "lose"]],
+              ["Recommends competitive pricing", "Justifies it with the scenario"]),
      ]},
-    {"id": "FRQ-4", "src": "F4", "topic": "2.4 and 2.6 Product and place", "title": "Life cycle and a new channel",
-     "stem": "Use the Peak Crunch scenario.",
+    {"id": "FRQ-4", "src": "F4", "topic": "2.4 and 2.6 Product and place", "title": "BoardCraft (4 points)", "stem": "Use the BoardCraft scenario.",
      "parts": [
-         part("a", "Using the sales data, identify the stage of the product life cycle the bars are in during Year 5, and explain your answer.",
-              "Maturity: sales grew fast from Year 1 to Year 3, then leveled off (150,000 to 152,000 in Years 4 and 5).",
-              [["maturity", "mature"], ["leveled", "levelled", "level off", "levels off", "flat", "slow", "slowed", "barely", "stopped growing", "steady"]],
-              ["Names the maturity stage", "Uses the leveling sales as evidence"]),
-         part("b", "Explain one strategy Peak Crunch could use at this stage of the product life cycle.",
-              "Keep its share by building brand loyalty or differentiating, for example by launching new flavors, so customers "
-              "keep choosing Peak Crunch over rival bars.",
-              [["loyal", "loyalty", "differentiate", "differentiating", "differentiation", "new flavor", "new flavors", "innovate", "innovation", "lower price", "lower prices", "price cut", "discount", "discounts", "new version"]],
-              ["Gives a maturity strategy"]),
-         part("c", "Identify the type of marketing channel Peak Crunch would add by selling through the grocery chain.",
-              "An indirect channel: the grocery chain is an intermediary (a retailer) between Peak Crunch and its customers.",
-              [["indirect"]], ["Names an indirect channel"]),
-         part("d", "Explain one advantage and one drawback of adding the grocery chain, using the data.",
-              "Advantage: the bars would reach far more customers in 2,000 stores instead of one website. Drawback: Peak Crunch "
-              "receives only $1.70 per bar instead of $3.00, and it has less control over price and shelf placement.",
-              [["reach", "more customers", "2,000", "wider", "more people", "more stores"],
-               ["1.70", "less money", "per bar", "less profit", "lower profit", "control", "shelf"]],
-              ["Gives an advantage (reach)", "Gives a drawback (less per bar or less control)"]),
+         part("A", "(A) Identify the stage of the product life cycle BoardCraft's boards are in, and give one piece of evidence.",
+              "Maturity: sales have leveled off after three years of fast growth, and four rivals now sell similar boards for less.",
+              [["maturity", "mature"], ["leveled", "level off", "levelled", "rivals", "competitors", "slowed", "flat"]],
+              ["Names maturity", "Gives evidence"]),
+         part("B", "(B) Should BoardCraft add the sporting goods chain (an indirect channel)? Give one benefit and one cost.",
+              "Benefit: the boards reach far more customers in 400 stores. Cost: BoardCraft gets $150 instead of $250 per board, and the chain decides where boards go, so it loses control of display.",
+              [["reach", "400", "more customers", "more stores", "wider"], ["$150", "150", "less money", "per board", "control", "display", "shelf"]],
+              ["Gives a benefit (reach)", "Gives a cost (less money or control)"]),
+         part("C", "(C) Describe one product change that could extend this stage.",
+              "Launch new board designs or custom art options to differentiate BoardCraft from cheaper rivals and keep buyers interested.",
+              [["new", "design", "designs", "custom", "feature", "features", "differentiate", "innovat", "innovation", "version"]],
+              ["Describes a product change"]),
      ]},
 ]
 
 
 def frq_questions():
-    qs = []
-    for q in QF:
-        qs.append({"id": q["id"], "type": "frq", "topic": q["topic"], "title": q["title"], "stem": q["stem"],
-                   "src": q["src"], "data": [], "parts": q["parts"]})
-    return qs
+    return [{"id": q["id"], "type": "frq", "topic": q["topic"], "title": q["title"], "stem": q["stem"],
+             "src": q["src"], "data": [], "parts": q["parts"]} for q in QF]

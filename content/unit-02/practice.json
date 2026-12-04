@@ -528,55 +528,52 @@
    "name": "FRQ practice (Unit 2)",
    "mode": "practice",
    "tips": [
-    "Answer each part on its own: a part that asks you to identify needs one clear sentence; explain needs a because.",
-    "Show your math: write the formula, the numbers you used and the answer with its unit (%, $).",
-    "Use the scenario's numbers and facts. An answer that would fit any company usually misses the point.",
+    "Like the class test: (i) asks you to identify something in one clear sentence; (ii) asks you to explain, so use \"because\" and a fact from the scenario.",
+    "Show your math: the formula, the numbers you used and the answer with its unit ($, %).",
+    "Use the scenario's numbers. An answer that would fit any company usually misses the point.",
     "The checker only looks for key ideas. If you said it another way, use I got it, or grade it with Gemini."
    ],
    "sources": {
     "F1": {
-     "title": "Trailhead's new water bottle",
-     "attr": "Practice scenario: pricing a new product.",
+     "title": "Harbor Climbing Gym",
+     "attr": "Practice scenario: customers, influence, research and value.",
      "label": "Practice scenario written for this kit from your class materials; the company is made up.",
      "paras": [
-      "Trailhead is launching an insulated water bottle. Each bottle costs Trailhead $12 to make and ship. Three competitors already sell similar bottles at the prices below.",
-      "Trailhead's plan is to sell the bottle for $19 for its first three months to win customers from the competitors, then raise the price to $30."
+      "Harbor Climbing Gym opened three years ago in a college town of 50,000 people, where two universities enroll about 25,000 students. Most members are students aged 18 to 24 who describe themselves as adventurous and social; many post videos of their climbs, and the gym is busiest on weekday evenings when friends arrive in groups.",
+      "Every new visitor gets a free first visit with shoe rental and a ten-minute safety talk. Members pay $70 a month. An optional Saturday beginner class teaches basic technique and introduces new members to each other, but only about one in five new members attends.",
+      "Last year Harbor spent $9,000 on social media ads and a booth at the universities' welcome fairs and gained 120 new members. It also spent $6,000 replacing worn climbing holds. The average member stays 15 months. A second climbing gym will open across town next fall.",
+      "Harbor asked members who cancelled why they left:"
      ],
      "table": [
       [
-       "Bottle",
-       "Price",
-       "Notes"
+       "Main reason for cancelling",
+       "Share of members"
       ],
       [
-       "Competitor A",
-       "$25",
-       "Plain design"
+       "Felt out of place among experienced climbers",
+       "44%"
       ],
       [
-       "Competitor B",
-       "$28",
-       "Many colors"
+       "Too expensive",
+       "21%"
       ],
       [
-       "Competitor C",
-       "$40",
-       "Famous premium brand"
+       "Moved away",
+       "20%"
       ],
       [
-       "Trailhead (planned)",
-       "$30 after 3 months",
-       "Costs $12 per bottle"
+       "Other",
+       "15%"
       ]
      ]
     },
     "F2": {
-     "title": "Glow Skincare's two campaigns",
-     "attr": "Practice scenario: comparing promotion results.",
+     "title": "Glow Skincare's next $1,000",
+     "attr": "Practice scenario: promotion metrics.",
      "label": "Practice scenario written for this kit from your class materials; the company is made up.",
      "paras": [
-      "Glow Skincare sells face cream online. Last month it ran an Instagram ad campaign and an email campaign to customers who had signed up for its list. The results are below.",
-      "Next month Glow has $1,000 more to spend on promotion."
+      "Glow Skincare sells face cream online. Last month it ran an Instagram ad campaign and an email campaign to its subscriber list. The list has 20,000 subscribers, and every one of them already receives each email.",
+      "Next month Glow has $1,000 more to spend. Plan A puts it all into more emails to the same list. Plan B puts it all into Instagram ads."
      ],
      "table": [
       [
@@ -606,84 +603,36 @@
      ]
     },
     "F3": {
-     "title": "Fresh Fold laundry pickup",
-     "attr": "Practice scenario: market research and targeting.",
+     "title": "Maple & Moss candles",
+     "attr": "Practice scenario: pricing.",
      "label": "Practice scenario written for this kit from your class materials; the company is made up.",
      "paras": [
-      "Fresh Fold wants to start a laundry pickup service near a college: it collects dirty laundry and returns it washed and folded the next day. The owner surveyed 300 students in the dorms. One survey question was: \"How much would you love a laundry pickup service?\"",
-      "The owner also wrote down what the survey showed about the students who said they would use it."
+      "Maple & Moss makes soy candles for $8 each. Several big brands sell similar candles for about $16, and shoppers say Maple & Moss's look and smell about the same. Last month the owners tested four prices in different weeks:"
      ],
      "table": [
       [
-       "What the survey showed",
-       "Students who said they would use it"
+       "Price",
+       "$14",
+       "$16",
+       "$20",
+       "$24"
       ],
       [
-       "Age",
-       "Mostly 18 to 22"
-      ],
-      [
-       "Where they live",
-       "Campus dorms"
-      ],
-      [
-       "What matters most to them",
-       "Convenience and saving time"
-      ],
-      [
-       "Their week",
-       "Busy with classes, sports and part-time jobs"
+       "Candles sold per month",
+       "1,100",
+       "1,000",
+       "550",
+       "300"
       ]
      ]
     },
     "F4": {
-     "title": "Peak Crunch granola bars",
-     "attr": "Practice scenario: product life cycle and channels.",
+     "title": "BoardCraft skateboards",
+     "attr": "Practice scenario: life cycle and channels.",
      "label": "Practice scenario written for this kit from your class materials; the company is made up.",
      "paras": [
-      "Peak Crunch has sold granola bars only through its own website for five years. Its yearly sales are below. A national grocery chain with 2,000 stores has offered to carry the bars."
-     ],
-     "table": [
-      [
-       "",
-       "Year 1",
-       "Year 2",
-       "Year 3",
-       "Year 4",
-       "Year 5"
-      ],
-      [
-       "Bars sold",
-       "20,000",
-       "60,000",
-       "140,000",
-       "150,000",
-       "152,000"
-      ],
-      [
-       "",
-       "Own website",
-       "Grocery chain",
-       "",
-       "",
-       ""
-      ],
-      [
-       "Peak Crunch receives per bar",
-       "$3.00",
-       "$1.70",
-       "",
-       "",
-       ""
-      ],
-      [
-       "Stores or sites",
-       "1 website",
-       "2,000 stores",
-       "",
-       "",
-       ""
-      ]
+      "BoardCraft makes handmade skateboards that sell for $250, only through its own website. Sales grew fast for three years, but four rivals now sell similar boards for less, and BoardCraft's sales have leveled off.",
+      "A national sporting goods chain with 400 stores has offered to carry BoardCraft boards. The chain would pay BoardCraft $150 per board and decide where the boards go in each store."
      ]
     }
    },
@@ -691,93 +640,183 @@
     {
      "id": "FRQ-1",
      "type": "frq",
-     "topic": "2.5 Price",
-     "title": "Pricing a new bottle",
-     "stem": "Use the Trailhead scenario.",
+     "topic": "2.1-2.3 Customers, influence and research",
+     "title": "Harbor Climbing Gym (9 points)",
+     "stem": "Use the Harbor Climbing Gym scenario.",
      "src": "F1",
      "data": [],
      "parts": [
       {
-       "k": "a",
-       "prompt": "Calculate Trailhead's markup at the $30 price. Show your work.",
-       "model": "Markup = (price − cost) ÷ cost × 100 = ($30 − $12) ÷ $12 × 100 = 150%.",
+       "k": "Ai",
+       "prompt": "(A)(i) Identify one demographic characteristic and one psychographic characteristic of Harbor's target customers.",
+       "model": "Demographic: university students aged 18 to 24. Psychographic: they see themselves as adventurous and social.",
        "check": [
         [
-         "150%",
-         "150 %",
-         "150 percent"
-        ]
-       ],
-       "checkLabels": [
-        "Gets a 150% markup"
-       ]
-      },
-      {
-       "k": "b",
-       "prompt": "Calculate Trailhead's profit margin at the $30 price. Show your work.",
-       "model": "Profit margin = (price − cost) ÷ price × 100 = ($30 − $12) ÷ $30 × 100 = 60%.",
-       "check": [
-        [
-         "60%",
-         "60 %",
-         "60 percent"
-        ]
-       ],
-       "checkLabels": [
-        "Gets a 60% margin"
-       ]
-      },
-      {
-       "k": "c",
-       "prompt": "Identify the pricing strategy Trailhead plans for its first three months.",
-       "model": "Penetration pricing: starting at a low price ($19) to win market share, then raising it later.",
-       "check": [
-        [
-         "penetration"
-        ]
-       ],
-       "checkLabels": [
-        "Names penetration pricing"
-       ]
-      },
-      {
-       "k": "d",
-       "prompt": "Explain one risk of this strategy for Trailhead.",
-       "model": "When Trailhead raises the price from $19 to $30, customers who came for the low price may switch back to a competitor, since similar bottles sell for $25 and $28, so Trailhead could lose the share it won.",
-       "check": [
-        [
-         "customer",
-         "customers",
-         "buyer",
-         "buyers",
-         "shopper",
-         "shoppers"
+         "18",
+         "student",
+         "students",
+         "age",
+         "aged",
+         "college",
+         "university"
         ],
         [
-         "raise",
-         "raises",
-         "raising",
-         "raised",
-         "increase",
-         "increases",
-         "goes up",
-         "higher price"
-        ],
-        [
-         "switch",
-         "leave",
-         "competitor",
-         "competitors",
-         "rival",
-         "rivals",
-         "substitute",
-         "substitutes"
+         "adventurous",
+         "social",
+         "post videos",
+         "friends"
         ]
        ],
        "checkLabels": [
-        "Talks about customers",
-        "Mentions the price going up",
-        "Says they may leave for competitors"
+        "Gives a demographic trait",
+        "Gives a psychographic trait"
+       ]
+      },
+      {
+       "k": "Aii",
+       "prompt": "(A)(ii) Explain how Harbor could use a customer profile built on these traits to design ONE marketing element (advertising, pricing or branding).",
+       "model": "Because the target is social, adventurous students who post videos, Harbor could run social media ads showing groups of friends climbing together, so the ads reach students where they are and match what they value.",
+       "check": [
+        [
+         "ad",
+         "ads",
+         "advertising",
+         "price",
+         "pricing",
+         "brand",
+         "branding"
+        ],
+        [
+         "social media",
+         "students",
+         "friends",
+         "groups",
+         "adventurous",
+         "videos"
+        ]
+       ],
+       "checkLabels": [
+        "Names a marketing element",
+        "Ties it to the profile"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "(B) Identify the principle of influence that the free first visit draws on, and explain why it may lead visitors to buy a membership.",
+       "model": "Reciprocity: visitors get something of value for free (a visit and shoe rental), so they feel they should return the favor by joining.",
+       "check": [
+        [
+         "reciprocity"
+        ],
+        [
+         "free",
+         "gift",
+         "return the favor",
+         "owe",
+         "give back"
+        ]
+       ],
+       "checkLabels": [
+        "Names reciprocity",
+        "Explains the feeling of owing"
+       ]
+      },
+      {
+       "k": "Ci",
+       "prompt": "(C)(i) Identify a primary research method Harbor could use to test whether new members who take the beginner class stay longer.",
+       "model": "An experiment: invite half of new members to the beginner class and compare how long they stay with the other half.",
+       "check": [
+        [
+         "experiment",
+         "a/b",
+         "track",
+         "compare",
+         "observation"
+        ]
+       ],
+       "checkLabels": [
+        "Names a primary method"
+       ]
+      },
+      {
+       "k": "Cii",
+       "prompt": "(C)(ii) Explain why the method you identified fits the kind of data Harbor needs.",
+       "model": "Harbor needs to know what members actually do, how long they stay, not just what they say, and an experiment measures real behavior and compares the two groups.",
+       "check": [
+        [
+         "actually do",
+         "real behavior",
+         "behavior",
+         "how long",
+         "measures",
+         "compare"
+        ]
+       ],
+       "checkLabels": [
+        "Explains it measures real behavior"
+       ]
+      },
+      {
+       "k": "Di",
+       "prompt": "(D)(i) Calculate Harbor's customer acquisition cost. Show your work.",
+       "model": "CAC = marketing, advertising and sales spending ÷ new members = $9,000 ÷ 120 = $75. The $6,000 for climbing holds isn't an acquisition cost.",
+       "check": [
+        [
+         "$75",
+         "75 dollars",
+         "75 per"
+        ]
+       ],
+       "checkLabels": [
+        "Gets a $75 CAC"
+       ]
+      },
+      {
+       "k": "Dii",
+       "prompt": "(D)(ii) Using the table, explain how improving relationships with new members could affect Harbor's profits.",
+       "model": "44% of members who left felt out of place among experienced climbers. If the beginner class helps new members feel welcome, more stay longer, which raises lifetime value ($70 a month for more months) and profit before the new gym opens.",
+       "check": [
+        [
+         "44%",
+         "44 percent",
+         "out of place"
+        ],
+        [
+         "stay longer",
+         "lifetime value",
+         "clv",
+         "keep more",
+         "retain",
+         "fewer cancel"
+        ]
+       ],
+       "checkLabels": [
+        "Uses the table",
+        "Links it to lifetime value or retention"
+       ]
+      },
+      {
+       "k": "E",
+       "prompt": "(E) Explain one reason market research might fail to predict how Harbor's members will actually respond.",
+       "model": "People may say one thing in a survey but act differently, for example saying they'd take a class and then not showing up, so stated answers don't always predict behavior.",
+       "check": [
+        [
+         "say",
+         "said",
+         "survey",
+         "stated"
+        ],
+        [
+         "act differently",
+         "not show",
+         "don't show",
+         "behavior",
+         "actually"
+        ]
+       ],
+       "checkLabels": [
+        "Mentions what people say",
+        "Contrasts it with what they do"
        ]
       }
      ]
@@ -786,98 +825,85 @@
      "id": "FRQ-2",
      "type": "frq",
      "topic": "2.7 Promotion",
-     "title": "Two campaigns",
+     "title": "Glow Skincare (5 points)",
      "stem": "Use the Glow Skincare scenario.",
      "src": "F2",
      "data": [],
      "parts": [
       {
-       "k": "a",
-       "prompt": "Calculate the click-through rate (CTR) of the Instagram campaign. Show your work.",
-       "model": "CTR = clicks ÷ impressions × 100 = 4,000 ÷ 200,000 × 100 = 2%.",
+       "k": "A",
+       "prompt": "(A) Calculate each campaign's conversion rate (purchases ÷ clicks). Show your work.",
+       "model": "Instagram: 200 ÷ 4,000 = 5%. Email: 100 ÷ 1,000 = 10%.",
        "check": [
         [
-         "2%",
-         "2 %",
-         "2 percent",
-         "0.02"
-        ]
-       ],
-       "checkLabels": [
-        "Gets a 2% CTR"
-       ]
-      },
-      {
-       "k": "b",
-       "prompt": "Calculate the return on ad spend (ROAS) of the email campaign, and state which campaign earned more revenue per dollar spent.",
-       "model": "Email ROAS = revenue ÷ ad spend = $3,000 ÷ $500 = 6, so $6 of revenue per $1. Instagram's is $8,000 ÷ $2,000 = 4. The email campaign earned more per dollar.",
-       "check": [
-        [
-         "= 6",
-         "6 to 1",
-         "6:1",
-         "$6",
-         "roas of 6",
-         "6 dollars",
-         "is 6"
+         "5%",
+         "5 percent",
+         "0.05"
         ],
         [
-         "email"
-        ]
-       ],
-       "checkLabels": [
-        "Gets a ROAS of 6",
-        "Says email earned more per dollar"
-       ]
-      },
-      {
-       "k": "c",
-       "prompt": "Identify which promotional tool the email campaign is, and explain one advantage of that tool.",
-       "model": "Direct marketing. Its messages go to targeted customers who signed up, and the responses can be tracked, so Glow knows exactly how many purchases each email produced.",
-       "check": [
-        [
-         "direct marketing"
-        ],
-        [
-         "track",
-         "tracked",
-         "tracking",
-         "measure",
-         "measured",
-         "measurable",
-         "target",
-         "targeted",
-         "tailored",
-         "personal"
-        ]
-       ],
-       "checkLabels": [
-        "Names direct marketing",
-        "Gives an advantage (targeted or trackable)"
-       ]
-      },
-      {
-       "k": "d",
-       "prompt": "Recommend where Glow should spend the extra $1,000, and justify your answer with data from the table.",
-       "model": "Spend it on email: its ROAS is 6 compared with 4 for Instagram, and 10% of its clicks became purchases (100 of 1,000) compared with 5% for Instagram (200 of 4,000). One limit is that email only reaches people already on the list, so Glow should also keep growing the list.",
-       "check": [
-        [
-         "email"
-        ],
-        [
-         "roas",
-         "return",
-         "per dollar",
-         "conversion",
          "10%",
-         "6 vs",
-         "6 compared",
-         "of 6"
+         "10 percent",
+         "0.10",
+         "0.1"
         ]
        ],
        "checkLabels": [
-        "Recommends a campaign",
-        "Backs it with ROAS or conversion data"
+        "Instagram 5%",
+        "Email 10%"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "(B) Calculate the extra revenue Plan B would bring if Instagram's return on ad spend stays the same.",
+       "model": "Instagram's ROAS is $8,000 ÷ $2,000 = 4, so $1,000 more could bring about $1,000 × 4 = $4,000.",
+       "check": [
+        [
+         "$4,000",
+         "4,000",
+         "4000"
+        ]
+       ],
+       "checkLabels": [
+        "Gets $4,000"
+       ]
+      },
+      {
+       "k": "Ci",
+       "prompt": "(C)(i) Recommend Plan A or Plan B.",
+       "model": "Plan B, the Instagram ads.",
+       "check": [
+        [
+         "plan b",
+         "instagram"
+        ]
+       ],
+       "checkLabels": [
+        "Recommends Plan B"
+       ]
+      },
+      {
+       "k": "Cii",
+       "prompt": "(C)(ii) Explain why the campaign with the higher ROAS may still be the worse choice for the extra money.",
+       "model": "Email has the higher ROAS (6 vs. 4), but all 20,000 subscribers already get every email, so more email spending can't reach new buyers; Instagram can reach new people.",
+       "check": [
+        [
+         "20,000",
+         "already",
+         "every subscriber",
+         "all subscribers",
+         "whole list",
+         "same list"
+        ],
+        [
+         "new buyers",
+         "new people",
+         "new customers",
+         "reach"
+        ]
+       ],
+       "checkLabels": [
+        "Notes the list is fully reached",
+        "Explains it can't reach new buyers"
        ]
       }
      ]
@@ -885,116 +911,73 @@
     {
      "id": "FRQ-3",
      "type": "frq",
-     "topic": "2.1 and 2.3 Customers and research",
-     "title": "Research and target customers",
-     "stem": "Use the Fresh Fold scenario.",
+     "topic": "2.5 Price",
+     "title": "Maple & Moss (4 points)",
+     "stem": "Use the Maple & Moss scenario.",
      "src": "F3",
      "data": [],
      "parts": [
       {
-       "k": "a",
-       "prompt": "Identify whether the owner's survey is primary or secondary research, and explain why.",
-       "model": "Primary research, because the owner collected new data himself by surveying 300 students.",
+       "k": "A",
+       "prompt": "(A) Calculate the markup and the profit margin at $20. Show your work.",
+       "model": "Markup = ($20 − $8) ÷ $8 × 100 = 150%. Margin = ($20 − $8) ÷ $20 × 100 = 60%.",
        "check": [
         [
-         "primary"
+         "150%",
+         "150 percent"
         ],
         [
-         "collect",
-         "collected",
-         "collects",
-         "own",
-         "himself",
-         "herself",
-         "new data",
-         "gathered",
-         "first-hand",
-         "themselves"
+         "60%",
+         "60 percent"
         ]
        ],
        "checkLabels": [
-        "Says primary research",
-        "Explains that the owner collected it"
+        "Markup 150%",
+        "Margin 60%"
        ]
       },
       {
-       "k": "b",
-       "prompt": "Identify the problem with the question \"How much would you love a laundry pickup service?\" and explain how it could affect the results.",
-       "model": "It is a leading question: \"love\" pushes students toward a positive answer, so the survey could overestimate how many students would really pay for the service.",
+       "k": "B",
+       "prompt": "(B) Using the data, identify whether demand is elastic or inelastic between $16 and $20, and explain what happens to monthly revenue.",
+       "model": "Elastic: raising the price from $16 to $20 cuts sales from 1,000 to 550, so revenue falls from $16,000 to $11,000.",
        "check": [
         [
-         "leading"
+         "elastic"
         ],
         [
-         "push",
-         "pushes",
-         "positive",
-         "overestimate",
-         "overestimates",
-         "bias",
-         "biased",
-         "favorable",
-         "too high",
-         "inflate",
-         "inflates",
-         "inflated"
+         "16,000",
+         "11,000",
+         "falls",
+         "drops",
+         "decreases",
+         "lower revenue"
         ]
        ],
        "checkLabels": [
-        "Names a leading question",
-        "Explains the bias it causes"
+        "Says elastic",
+        "Shows revenue falls"
        ]
       },
       {
-       "k": "c",
-       "prompt": "Describe Fresh Fold's target customer using one demographic trait and one psychographic trait from the table.",
-       "model": "Demographic: college students aged 18 to 22 who live in the campus dorms. Psychographic: they value convenience and saving time because their weeks are busy with classes, sports and jobs.",
+       "k": "C",
+       "prompt": "(C) Recommend one pricing strategy (cost-based, value-based, competitive or penetration) and explain why it fits Maple & Moss.",
+       "model": "Competitive pricing near $16, because shoppers see the candles as about the same as big brands' and demand is elastic, so pricing above rivals loses many buyers.",
        "check": [
         [
-         "18",
-         "student",
-         "students",
-         "dorm",
-         "dorms",
-         "age",
-         "aged"
+         "competitive"
         ],
         [
-         "convenience",
-         "convenient",
-         "saving time",
-         "save time",
-         "busy",
-         "value",
-         "values"
+         "same",
+         "similar",
+         "elastic",
+         "rivals",
+         "big brands",
+         "lose"
         ]
        ],
        "checkLabels": [
-        "Uses a demographic trait",
-        "Uses a psychographic trait"
-       ]
-      },
-      {
-       "k": "d",
-       "prompt": "Explain one reason Fresh Fold should also use secondary research.",
-       "model": "Secondary research, such as the college's published enrollment and dorm numbers, already exists, so it is cheaper and faster, and it shows how many possible customers there are beyond the 300 surveyed.",
-       "check": [
-        [
-         "cheap",
-         "cheaper",
-         "fast",
-         "faster",
-         "quick",
-         "quicker",
-         "less expensive",
-         "already",
-         "exists",
-         "existing",
-         "low cost"
-        ]
-       ],
-       "checkLabels": [
-        "Gives a reason (cheaper, faster or already collected)"
+        "Recommends competitive pricing",
+        "Justifies it with the scenario"
        ]
       }
      ]
@@ -1003,15 +986,15 @@
      "id": "FRQ-4",
      "type": "frq",
      "topic": "2.4 and 2.6 Product and place",
-     "title": "Life cycle and a new channel",
-     "stem": "Use the Peak Crunch scenario.",
+     "title": "BoardCraft (4 points)",
+     "stem": "Use the BoardCraft scenario.",
      "src": "F4",
      "data": [],
      "parts": [
       {
-       "k": "a",
-       "prompt": "Using the sales data, identify the stage of the product life cycle the bars are in during Year 5, and explain your answer.",
-       "model": "Maturity: sales grew fast from Year 1 to Year 3, then leveled off (150,000 to 152,000 in Years 4 and 5).",
+       "k": "A",
+       "prompt": "(A) Identify the stage of the product life cycle BoardCraft's boards are in, and give one piece of evidence.",
+       "model": "Maturity: sales have leveled off after three years of fast growth, and four rivals now sell similar boards for less.",
        "check": [
         [
          "maturity",
@@ -1019,88 +1002,66 @@
         ],
         [
          "leveled",
-         "levelled",
          "level off",
-         "levels off",
-         "flat",
-         "slow",
+         "levelled",
+         "rivals",
+         "competitors",
          "slowed",
-         "barely",
-         "stopped growing",
-         "steady"
+         "flat"
         ]
        ],
        "checkLabels": [
-        "Names the maturity stage",
-        "Uses the leveling sales as evidence"
+        "Names maturity",
+        "Gives evidence"
        ]
       },
       {
-       "k": "b",
-       "prompt": "Explain one strategy Peak Crunch could use at this stage of the product life cycle.",
-       "model": "Keep its share by building brand loyalty or differentiating, for example by launching new flavors, so customers keep choosing Peak Crunch over rival bars.",
-       "check": [
-        [
-         "loyal",
-         "loyalty",
-         "differentiate",
-         "differentiating",
-         "differentiation",
-         "new flavor",
-         "new flavors",
-         "innovate",
-         "innovation",
-         "lower price",
-         "lower prices",
-         "price cut",
-         "discount",
-         "discounts",
-         "new version"
-        ]
-       ],
-       "checkLabels": [
-        "Gives a maturity strategy"
-       ]
-      },
-      {
-       "k": "c",
-       "prompt": "Identify the type of marketing channel Peak Crunch would add by selling through the grocery chain.",
-       "model": "An indirect channel: the grocery chain is an intermediary (a retailer) between Peak Crunch and its customers.",
-       "check": [
-        [
-         "indirect"
-        ]
-       ],
-       "checkLabels": [
-        "Names an indirect channel"
-       ]
-      },
-      {
-       "k": "d",
-       "prompt": "Explain one advantage and one drawback of adding the grocery chain, using the data.",
-       "model": "Advantage: the bars would reach far more customers in 2,000 stores instead of one website. Drawback: Peak Crunch receives only $1.70 per bar instead of $3.00, and it has less control over price and shelf placement.",
+       "k": "B",
+       "prompt": "(B) Should BoardCraft add the sporting goods chain (an indirect channel)? Give one benefit and one cost.",
+       "model": "Benefit: the boards reach far more customers in 400 stores. Cost: BoardCraft gets $150 instead of $250 per board, and the chain decides where boards go, so it loses control of display.",
        "check": [
         [
          "reach",
+         "400",
          "more customers",
-         "2,000",
-         "wider",
-         "more people",
-         "more stores"
+         "more stores",
+         "wider"
         ],
         [
-         "1.70",
+         "$150",
+         "150",
          "less money",
-         "per bar",
-         "less profit",
-         "lower profit",
+         "per board",
          "control",
+         "display",
          "shelf"
         ]
        ],
        "checkLabels": [
-        "Gives an advantage (reach)",
-        "Gives a drawback (less per bar or less control)"
+        "Gives a benefit (reach)",
+        "Gives a cost (less money or control)"
+       ]
+      },
+      {
+       "k": "C",
+       "prompt": "(C) Describe one product change that could extend this stage.",
+       "model": "Launch new board designs or custom art options to differentiate BoardCraft from cheaper rivals and keep buyers interested.",
+       "check": [
+        [
+         "new",
+         "design",
+         "designs",
+         "custom",
+         "feature",
+         "features",
+         "differentiate",
+         "innovat",
+         "innovation",
+         "version"
+        ]
+       ],
+       "checkLabels": [
+        "Describes a product change"
        ]
       }
      ]
@@ -2247,6 +2208,720 @@
     "Built like your Unit 1 test: 40 multiple-choice questions, one scenario per page, 5 questions each. Your Unit 2 test format isn't known yet.",
     "Turn the Timer on and leave Shuffle off. About one minute per question.",
     "Many questions have two good answers: choose the one the scenario supports best."
+   ]
+  },
+  {
+   "name": "Midterm bank",
+   "mode": "bank",
+   "tips": [],
+   "sources": {
+    "M1": {
+     "title": "Harbor Climbing Gym",
+     "attr": "Practice scenario: customer value.",
+     "label": "Practice scenario written for this kit from your class materials; the company is made up.",
+     "paras": [
+      "Harbor Climbing Gym charges members $70 a month; the average member stays 15 months. Last year Harbor spent $9,000 on ads and a booth at the college fair and gained 120 new members.",
+      "Harbor's owner is deciding whether to spend $4,000 on a free beginner class for new members, which she thinks would keep members longer."
+     ],
+     "table": [
+      [
+       "Item",
+       "Amount"
+      ],
+      [
+       "Monthly fee",
+       "$70"
+      ],
+      [
+       "Average membership",
+       "15 months"
+      ],
+      [
+       "Marketing, ads and sales last year",
+       "$9,000"
+      ],
+      [
+       "New members last year",
+       "120"
+      ]
+     ]
+    },
+    "M2": {
+     "title": "Northstar Bikes' marketing",
+     "attr": "Practice scenario: influence and buying decisions.",
+     "label": "Practice scenario written for this kit from your class materials; the company is made up.",
+     "paras": [
+      "Northstar sells $2,200 electric bikes for commuters. Its marketing team is running four tactics:",
+      "Tactic 1: A free one-week test ride for any adult. Tactic 2: Ads featuring an emergency-room doctor on the health benefits of biking to work. Tactic 3: A banner reading \"Only 40 bikes left at this price.\" Tactic 4: A members-only riders' club that votes on next year's colors.",
+      "Meanwhile, the city announced that gas-powered scooters will be banned from bike lanes next year."
+     ]
+    },
+    "M3": {
+     "title": "Maple & Moss candles",
+     "attr": "Practice scenario: pricing.",
+     "label": "Practice scenario written for this kit from your class materials; the company is made up.",
+     "paras": [
+      "Maple & Moss makes soy candles for $8 each, including materials and labor. Several large brands sell similar candles for about $16. Maple & Moss's candles are hand-poured, but shoppers say they look and smell about the same as the big brands'."
+     ],
+     "table": [
+      [
+       "Price",
+       "$14",
+       "$16",
+       "$20",
+       "$24"
+      ],
+      [
+       "Candles sold per month",
+       "1,100",
+       "1,000",
+       "550",
+       "300"
+      ]
+     ]
+    },
+    "M4": {
+     "title": "Peakside Granola: research",
+     "attr": "Practice scenario: market research.",
+     "label": "Practice scenario written for this kit from your class materials; the company is made up.",
+     "paras": [
+      "Peakside wants to launch a protein granola for teenage athletes. The team gathered the information below."
+     ],
+     "table": [
+      [
+       "Research",
+       "What Peakside did"
+      ],
+      [
+       "1",
+       "Read an industry report: protein snack sales grew 9% a year for five years"
+      ],
+      [
+       "2",
+       "Asked 15 of its own employees' children, \"Wouldn't you love a granola that makes you stronger?\""
+      ],
+      [
+       "3",
+       "Sold two package designs in different stores for a month and compared sales"
+      ],
+      [
+       "4",
+       "Interviewed 10 high school coaches about what athletes eat before practice"
+      ]
+     ]
+    },
+    "M5": {
+     "title": "Glow Skincare's two campaigns",
+     "attr": "Practice scenario: promotion metrics.",
+     "label": "Practice scenario written for this kit from your class materials; the company is made up.",
+     "paras": [
+      "Glow Skincare sells face cream online. Last month it ran an Instagram ad campaign and an email campaign to its subscriber list (20,000 subscribers, all of whom received every email)."
+     ],
+     "table": [
+      [
+       "Campaign",
+       "Ad spend",
+       "Impressions",
+       "Clicks",
+       "Purchases",
+       "Revenue"
+      ],
+      [
+       "Instagram ads",
+       "$2,000",
+       "200,000",
+       "4,000",
+       "200",
+       "$8,000"
+      ],
+      [
+       "Email to subscribers",
+       "$500",
+       "20,000",
+       "1,000",
+       "100",
+       "$3,000"
+      ]
+     ]
+    },
+    "M6": {
+     "title": "BoardCraft skateboards",
+     "attr": "Practice scenario: product, place and promotion.",
+     "label": "Practice scenario written for this kit from your class materials; the company is made up.",
+     "paras": [
+      "BoardCraft makes handmade skateboards that sell for $250 each, only through its own website. It launched five years ago; sales grew quickly for three years, but now four rivals sell similar boards for less and BoardCraft's sales have leveled off.",
+      "A national sporting goods chain with 400 stores has offered to carry BoardCraft boards, paying BoardCraft $150 per board."
+     ]
+    }
+   },
+   "questions": [
+    {
+     "id": "MB2-1",
+     "type": "mcq",
+     "skill": "Calculate",
+     "topic": "2.1 Customer value",
+     "stem": "What is Harbor's customer acquisition cost (CAC)?",
+     "options": [
+      "$70, because each new member pays one month's fee when they first join",
+      "$75",
+      "$1,050",
+      "$9,000"
+     ],
+     "ans": 1,
+     "exp": "$9,000 ÷ 120 = $75 per new member.",
+     "why": [
+      "CAC is marketing spending ÷ new members.",
+      "",
+      "That's CLV.",
+      "That's total spending."
+     ],
+     "src": "M1"
+    },
+    {
+     "id": "MB2-2",
+     "type": "mcq",
+     "skill": "Calculate",
+     "topic": "2.1 Customer value",
+     "stem": "What is the estimated lifetime value (CLV) of an average member?",
+     "options": [
+      "$75, since that's what Harbor spent to win each member in the first place",
+      "$1,050",
+      "$70",
+      "$1,125"
+     ],
+     "ans": 1,
+     "exp": "$70 × 15 months = $1,050.",
+     "why": [
+      "That's CAC.",
+      "",
+      "That's one month.",
+      "That's 15 × $75."
+     ],
+     "src": "M1"
+    },
+    {
+     "id": "MB2-3",
+     "type": "mcq",
+     "skill": "Evaluate",
+     "topic": "2.1 Customer relationships",
+     "stem": "If the beginner class keeps the average member 3 months longer, which BEST describes the effect?",
+     "options": [
+      "CLV rises by $210 a member",
+      "CAC falls by $210 a member, because the class is cheaper than the ads were",
+      "CLV falls, since the class costs $4,000",
+      "Nothing changes"
+     ],
+     "ans": 0,
+     "exp": "3 extra months × $70 = $210 more per member.",
+     "why": [
+      "",
+      "Longer membership raises CLV; CAC is about winning members.",
+      "The class cost is separate from CLV.",
+      "Members stay longer."
+     ],
+     "src": "M1"
+    },
+    {
+     "id": "MB2-4",
+     "type": "mcq",
+     "skill": "Identify",
+     "topic": "2.2 Cialdini",
+     "stem": "Tactic 1, the free one-week test ride, draws MOST directly on which principle?",
+     "options": [
+      "Consistency, because riders commit to the bike once they've used it for a week",
+      "Scarcity",
+      "Reciprocity",
+      "Authority"
+     ],
+     "ans": 2,
+     "exp": "Receiving something of value makes people feel they should return the favor.",
+     "why": [
+      "The free gift creates a feeling of owing back.",
+      "Nothing is limited.",
+      "",
+      "No expert is involved."
+     ],
+     "src": "M2"
+    },
+    {
+     "id": "MB2-5",
+     "type": "mcq",
+     "skill": "Identify",
+     "topic": "2.2 Cialdini",
+     "stem": "Which TWO tactics use authority and scarcity?",
+     "options": [
+      "Tactics 2 and 3",
+      "Tactics 1 and 4, since a free ride and a club both feel exclusive to buyers",
+      "Tactics 3 and 4",
+      "Tactics 1 and 2"
+     ],
+     "ans": 0,
+     "exp": "The doctor (2) is authority; \"only 40 left\" (3) is scarcity.",
+     "why": [
+      "",
+      "Those are reciprocity and unity.",
+      "4 is unity.",
+      "1 is reciprocity."
+     ],
+     "src": "M2"
+    },
+    {
+     "id": "MB2-6",
+     "type": "mcq",
+     "skill": "Explain",
+     "topic": "2.2 Consumer behavior",
+     "stem": "Given the price, how will a typical Northstar buyer MOST likely decide?",
+     "options": [
+      "Rationally, comparing options",
+      "On impulse, because the banner says only 40 bikes are left at this price",
+      "By habit",
+      "Routinely"
+     ],
+     "ans": 0,
+     "exp": "Expensive, consequential purchases are usually researched and compared.",
+     "why": [
+      "",
+      "A $2,200 purchase is a big, planned decision.",
+      "It isn't a repeat purchase.",
+      "Not an everyday buy."
+     ],
+     "src": "M2"
+    },
+    {
+     "id": "MB2-7",
+     "type": "mcq",
+     "skill": "Analyze",
+     "topic": "1.3 / 2.2 Influences on buying",
+     "stem": "The scooter ban is MOST likely to affect bike sales because:",
+     "options": [
+      "A legal change pushes riders to substitutes",
+      "It's a psychological factor that makes commuters feel differently about every bicycle",
+      "It will lower demand for e-bikes",
+      "It only affects in-store purchases"
+     ],
+     "ans": 0,
+     "exp": "Scooter riders need another way to commute, and e-bikes meet the same need.",
+     "why": [
+      "",
+      "It's a law, an outside factor.",
+      "It should raise it.",
+      "Not situational."
+     ],
+     "src": "M2"
+    },
+    {
+     "id": "MB2-8",
+     "type": "mcq",
+     "skill": "Calculate",
+     "topic": "2.5 Markup and margin",
+     "stem": "At a $20 price, what is Maple & Moss's markup?",
+     "options": [
+      "60%, which is the share of the $20 price that's left after the cost",
+      "12%",
+      "150%",
+      "250%"
+     ],
+     "ans": 2,
+     "exp": "($20 − $8) ÷ $8 × 100 = 150%.",
+     "why": [
+      "That's the profit margin.",
+      "Not a formula here.",
+      "",
+      "That's price ÷ cost × 100."
+     ],
+     "src": "M3"
+    },
+    {
+     "id": "MB2-9",
+     "type": "mcq",
+     "skill": "Calculate",
+     "topic": "2.5 Markup and margin",
+     "stem": "At a $20 price, what is the profit margin?",
+     "options": [
+      "150%, since that's how much more the price is than the cost of each candle",
+      "40%",
+      "12%",
+      "60%"
+     ],
+     "ans": 3,
+     "exp": "($20 − $8) ÷ $20 × 100 = 60%.",
+     "why": [
+      "That's markup.",
+      "That's cost ÷ price.",
+      "Not the formula.",
+      ""
+     ],
+     "src": "M3"
+    },
+    {
+     "id": "MB2-10",
+     "type": "mcq",
+     "skill": "Analyze data",
+     "topic": "2.5 Elasticity",
+     "stem": "Moving from $16 to $20 cuts sales from 1,000 to 550. What does this show?",
+     "options": [
+      "Demand is inelastic, so the higher price brings in more total revenue each month",
+      "Demand is elastic, and revenue rises",
+      "Demand is elastic, and revenue falls",
+      "Nothing; revenue stays the same"
+     ],
+     "ans": 2,
+     "exp": "Revenue: $16 × 1,000 = $16,000 vs. $20 × 550 = $11,000. Buyers react strongly: elastic.",
+     "why": [
+      "Revenue drops from $16,000 to $11,000.",
+      "Revenue falls.",
+      "",
+      "$16,000 vs. $11,000."
+     ],
+     "src": "M3"
+    },
+    {
+     "id": "MB2-11",
+     "type": "mcq",
+     "skill": "Recommend",
+     "topic": "2.5 Pricing strategy",
+     "stem": "Given the shoppers' comments and the data, which pricing strategy fits Maple & Moss BEST?",
+     "options": [
+      "Competitive pricing near $16",
+      "Premium pricing at $24, because hand-poured candles always signal higher quality",
+      "Value-based pricing at $20",
+      "Cost-based pricing at $8"
+     ],
+     "ans": 0,
+     "exp": "With similar products and elastic demand, matching rivals' prices protects sales.",
+     "why": [
+      "",
+      "Shoppers see them as the same, and sales collapse at $24.",
+      "Shoppers don't value them more than rivals'.",
+      "That leaves no profit."
+     ],
+     "src": "M3"
+    },
+    {
+     "id": "MB2-12",
+     "type": "mcq",
+     "skill": "Identify",
+     "topic": "2.3 Research",
+     "stem": "Which research activity is secondary research?",
+     "options": [
+      "Research 4, because the coaches already know what athletes eat before practice",
+      "Research 3",
+      "Research 2",
+      "Research 1"
+     ],
+     "ans": 3,
+     "exp": "Reading data someone else gathered (an industry report) is secondary research.",
+     "why": [
+      "Peakside gathered that itself: primary.",
+      "Peakside ran it: primary.",
+      "Peakside asked: primary.",
+      ""
+     ],
+     "src": "M4"
+    },
+    {
+     "id": "MB2-13",
+     "type": "mcq",
+     "skill": "Evaluate",
+     "topic": "2.3 Bias",
+     "stem": "What are the TWO problems with Research 2?",
+     "options": [
+      "It's secondary data and only measures what people actually do, not what they say",
+      "A leading question and a biased sample",
+      "It's too large a sample",
+      "It's an A/B test"
+     ],
+     "ans": 1,
+     "exp": "\"Wouldn't you love…\" leads, and employees' children aren't representative.",
+     "why": [
+      "Peakside collected it, and it's a stated opinion.",
+      "",
+      "15 people is small.",
+      "It's a survey."
+     ],
+     "src": "M4"
+    },
+    {
+     "id": "MB2-14",
+     "type": "mcq",
+     "skill": "Identify",
+     "topic": "2.3 Research",
+     "stem": "Research 3 is BEST described as:",
+     "options": [
+      "A focus group, because two groups of shoppers gave their opinions on the designs",
+      "Secondary research",
+      "An A/B test",
+      "An interview"
+     ],
+     "ans": 2,
+     "exp": "Showing real customers two versions and keeping the one that performs better is an A/B test.",
+     "why": [
+      "Real sales were compared.",
+      "Peakside ran it.",
+      "",
+      "No questions were asked."
+     ],
+     "src": "M4"
+    },
+    {
+     "id": "MB2-15",
+     "type": "mcq",
+     "skill": "Recommend",
+     "topic": "2.3 Research",
+     "stem": "Peakside wants to understand WHY athletes choose certain snacks. Which method fits BEST?",
+     "options": [
+      "A much larger survey that asks athletes to rate the granola from 1 to 5 stars",
+      "Another A/B test",
+      "A government report",
+      "In-depth interviews with athletes"
+     ],
+     "ans": 3,
+     "exp": "Interviews and focus groups produce qualitative reasons.",
+     "why": [
+      "Ratings are quantitative; they don't explain why.",
+      "Shows what, not why.",
+      "Not about their reasons.",
+      ""
+     ],
+     "src": "M4"
+    },
+    {
+     "id": "MB2-16",
+     "type": "mcq",
+     "skill": "Calculate",
+     "topic": "2.7 Metrics",
+     "stem": "What is the email campaign's conversion rate (purchases ÷ clicks)?",
+     "options": [
+      "0.5%, since only 100 of the 20,000 subscribers ended up buying the cream",
+      "5%",
+      "10%",
+      "2%"
+     ],
+     "ans": 2,
+     "exp": "100 ÷ 1,000 = 10%.",
+     "why": [
+      "Conversion here is purchases ÷ clicks.",
+      "That's Instagram's.",
+      "",
+      "That's Instagram's CTR."
+     ],
+     "src": "M5"
+    },
+    {
+     "id": "MB2-17",
+     "type": "mcq",
+     "skill": "Calculate",
+     "topic": "2.7 Metrics",
+     "stem": "Which campaign has the higher return on ad spend (ROAS), and what is it?",
+     "options": [
+      "Email, 6",
+      "Instagram, 4, because it brought in more total revenue than the email did",
+      "Instagram, 8",
+      "Email, 3"
+     ],
+     "ans": 0,
+     "exp": "Email: $3,000 ÷ $500 = 6. Instagram: $8,000 ÷ $2,000 = 4.",
+     "why": [
+      "",
+      "More revenue isn't higher ROAS.",
+      "$8,000 ÷ $2,000 = 4.",
+      "$3,000 ÷ $500 = 6."
+     ],
+     "src": "M5"
+    },
+    {
+     "id": "MB2-18",
+     "type": "mcq",
+     "skill": "Evaluate",
+     "topic": "2.7 Promotion",
+     "stem": "Glow has $1,000 more. Why might it be WRONG to put it all into email, despite email's higher ROAS?",
+     "options": [
+      "Email isn't a form of direct marketing, so its results can't be tracked accurately",
+      "Every subscriber already gets each email",
+      "Email's conversion rate is lower",
+      "Instagram's ROAS is higher"
+     ],
+     "ans": 1,
+     "exp": "More spending can't reach new people on a list that's already fully reached.",
+     "why": [
+      "Email is direct marketing and is trackable.",
+      "",
+      "It's higher, 10% vs. 5%.",
+      "It's lower."
+     ],
+     "src": "M5"
+    },
+    {
+     "id": "MB2-19",
+     "type": "mcq",
+     "skill": "Identify",
+     "topic": "2.4 Product life cycle",
+     "stem": "Which stage of the product life cycle are BoardCraft's boards in?",
+     "options": [
+      "Growth, because the company sold more boards in each of its first three years",
+      "Maturity",
+      "Decline",
+      "Introduction"
+     ],
+     "ans": 1,
+     "exp": "Leveled-off sales with several rivals = maturity.",
+     "why": [
+      "Sales have now leveled off.",
+      "",
+      "Sales haven't fallen.",
+      "It's five years old."
+     ],
+     "src": "M6"
+    },
+    {
+     "id": "MB2-20",
+     "type": "mcq",
+     "skill": "Evaluate",
+     "topic": "2.6 Channels",
+     "stem": "Which is the BEST evaluation of the sporting goods chain's offer?",
+     "options": [
+      "More reach, but $100 less per board",
+      "More money per board, because the chain pays BoardCraft more than its website does",
+      "No change in control",
+      "A direct channel"
+     ],
+     "ans": 0,
+     "exp": "An indirect channel brings 400 stores of reach but less money per unit and less control.",
+     "why": [
+      "",
+      "$150 vs. $250 means less per board.",
+      "BoardCraft loses control of display and price.",
+      "The chain is an intermediary."
+     ],
+     "src": "M6"
+    },
+    {
+     "id": "MB2-21",
+     "type": "mcq",
+     "skill": "Recommend",
+     "topic": "2.7 Promotion",
+     "stem": "Each board is customized and costs $250. Which promotional tool is MOST likely to persuade a hesitant buyer?",
+     "options": [
+      "A 10%-off coupon, which drives quick decisions and builds long-term loyalty",
+      "Personal selling",
+      "A roadside billboard",
+      "Publicity"
+     ],
+     "ans": 1,
+     "exp": "Consequential, custom purchases benefit from one-on-one explanation.",
+     "why": [
+      "Promotions drive quick sales, not loyalty.",
+      "",
+      "Builds awareness, not a custom sale.",
+      "Not controlled persuasion."
+     ],
+     "src": "M6"
+    },
+    {
+     "id": "MB2-22",
+     "type": "mcq",
+     "skill": "Apply",
+     "topic": "2.1 Customer data",
+     "stem": "Which item in a customer report is psychographic?",
+     "options": [
+      "They are 25 to 34 years old and live in apartments in large cities",
+      "They spend $40 a month",
+      "They make up 30% of buyers",
+      "They value eco-friendly brands"
+     ],
+     "ans": 3,
+     "exp": "Psychographics describe values, interests and lifestyles.",
+     "why": [
+      "Age and housing are demographics.",
+      "A spending figure.",
+      "A share, not a value.",
+      ""
+     ]
+    },
+    {
+     "id": "MB2-23",
+     "type": "mcq",
+     "skill": "Apply",
+     "topic": "2.5 Legal limits",
+     "stem": "After a hurricane, a store triples the price of bottled water. This is:",
+     "options": [
+      "Dynamic pricing, a normal and always-legal strategy for any kind of product",
+      "Price gouging",
+      "Penetration pricing",
+      "A loss leader"
+     ],
+     "ans": 1,
+     "exp": "Sharp increases during an emergency are price gouging.",
+     "why": [
+      "Extreme emergency increases can be illegal.",
+      "",
+      "That starts low.",
+      "That's selling cheaply."
+     ]
+    },
+    {
+     "id": "MB2-24",
+     "type": "mcq",
+     "skill": "Apply",
+     "topic": "2.6 Legal limits",
+     "stem": "A drug company can sell its medicine only through licensed pharmacies. This is an example of:",
+     "options": [
+      "Exclusive distribution, chosen freely by the company so it can raise prices",
+      "Multichannel distribution",
+      "Price discrimination",
+      "A channel restriction"
+     ],
+     "ans": 3,
+     "exp": "Laws can require some products to reach customers only through specific routes.",
+     "why": [
+      "The law, not the company, picks the channel.",
+      "Only one channel is allowed.",
+      "About price, not channel.",
+      ""
+     ]
+    },
+    {
+     "id": "MB2-25",
+     "type": "mcq",
+     "skill": "Analyze",
+     "topic": "2.4 Product development",
+     "stem": "A team builds a rough model to test how a new backpack's straps fit before deciding on the final design. This is a:",
+     "options": [
+      "Minimum viable product sold to the public to test whether people will pay for it",
+      "Positioning strategy",
+      "Generic product",
+      "Prototype"
+     ],
+     "ans": 3,
+     "exp": "A prototype tests design and function; an MVP tests demand.",
+     "why": [
+      "An MVP tests demand with real customers.",
+      "That's about messaging.",
+      "That's unbranded.",
+      ""
+     ]
+    },
+    {
+     "id": "MB2-26",
+     "type": "mcq",
+     "skill": "Analyze",
+     "topic": "2.5 Pricing power",
+     "stem": "Which business MOST likely has the most pricing power?",
+     "options": [
+      "A gas station on a street lined with five other gas stations",
+      "A wheat farmer among thousands",
+      "The only pharmacy in a remote town",
+      "A T-shirt shop in a busy mall"
+     ],
+     "ans": 2,
+     "exp": "Few substitutes means buyers can't easily switch, so the seller can raise prices.",
+     "why": [
+      "Many substitutes nearby.",
+      "A price taker.",
+      "",
+      "Many similar stores."
+     ]
+    }
    ]
   }
  ]
