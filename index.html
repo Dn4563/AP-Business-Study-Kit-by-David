@@ -745,7 +745,7 @@ const ICON = {
 };
 
 /* Midterm review (course.json "midterm": { "date": "YYYY-MM-DD", "time": "8–10 A.M.", "extraTime": "...", "mins": 120,
-   "format": "50 multiple choice + 1 AAQ", "mc": 50, "aaq": 1, "frq": { "n": 2, "units": ["u2"] }, "units": [...] }):
+   "format": "50 multiple choice + 1 AAQ", "mc": 50, "aaq": 1, "frq": { "n": 2, "units": ["u2"] }, "saq": 2, "laq": 1, "units": [...], "note": "shown after the format" }):
    a page at #mid built from the course's units, for courses with 2 or more units that have cards. */
 const MIDCFG = COURSE.midterm || null;
 const midUnits = () =>
@@ -898,6 +898,23 @@ function midData() {
         written.push(c);
       });
   }
+  /* AP World: short answers (SAQ) then a long essay (LAQ) from the picked units' practice, as the real exam orders them.
+     An LAQ is an "saq" with "laq": true. */
+  [["saq", false], ["laq", true]].forEach(([k, laq]) => {
+    if (!MIDCFG || !MIDCFG[k]) return;
+    const pool = [];
+    pick.forEach((u) => ((UNITDATA[u.id].practice || {}).sections || []).forEach((s) => s.questions.forEach((q) => q.type === "saq" && !!q.laq === laq && pool.push({ q: q, s: s, u: u }))));
+    mix(pool)
+      .slice(0, MIDCFG[k])
+      .forEach((x) => {
+        const c = Object.assign({}, x.q, { id: x.u.id + ":" + x.q.id, topic: x.u.label + ": " + (laq ? "LAQ" : "SAQ"), unit: x.u.id });
+        if (x.q.src) {
+          c.src = x.u.id + ":" + x.q.src;
+          sources[c.src] = (x.s.sources || {})[x.q.src];
+        }
+        written.push(c);
+      });
+  });
   const all = qs.concat(written);
   const fmt = MIDCFG && MIDCFG.format;
   if (all.length)
@@ -4947,7 +4964,9 @@ function midInfoHTML() {
     (s ? "<b>" + esc((mdDay(s) + (MIDCFG.time ? ", " + MIDCFG.time : "")).replace(/\.$/, "")) + ".</b> " + (MIDCFG.extraTime ? esc(MIDCFG.extraTime) + ". " : "") : "") +
     "<b>Format:</b> " +
     esc(MIDCFG.format || "not posted yet") +
-    ".</p>"
+    "." +
+    (MIDCFG.note ? " " + esc(MIDCFG.note) : "") +
+    "</p>"
   );
 }
 
@@ -6140,12 +6159,25 @@ function writtenHTML(q, s, nav, topic, sec) {
     h += '<label class="part"><span class="pl">Answer box <small>Final answers, labeled a, b, c.</small></span><textarea rows="4" data-ans="abox">' + esc(s.abox) + "</textarea></label>";
   } else
     q.parts.forEach((p) => {
-      h += '<label class="part"><span class="pl">(' + esc(p.k) + ") " + esc(p.prompt) + '</span><textarea rows="4" data-ans="' + esc(p.k) + '" placeholder="Complete sentences: topic sentence, evidence, analysis.">' + esc(s.ans[p.k] || "") + "</textarea></label>";
+      h +=
+        '<label class="part"><span class="pl">(' +
+        esc(p.k) +
+        ") " +
+        esc(p.prompt) +
+        '</span><textarea rows="' +
+        (q.laq ? 5 : 4) +
+        '" data-ans="' +
+        esc(p.k) +
+        '" placeholder="' +
+        esc(p.ph || "Complete sentences: topic sentence, evidence, analysis.") +
+        '">' +
+        esc(s.ans[p.k] || "") +
+        "</textarea></label>";
     });
   h += '<div class="qnav"><button class="btn" data-act="ptcheck"' + (s.revealed ? " disabled" : "") + ">Check Answer</button>" + nav + "</div>";
   if (!isTyped(q) && typeof gemAskHTML === "function") h += gemAskHTML();
   if (!s.revealed) return h;
-  h += '<div class="model"><h4>' + (q.type === "saq" ? "Model answers" : "Worked solution") + "</h4>";
+  h += '<div class="model"><h4>' + (q.laq ? "Model essay, part by part" : q.type === "saq" ? "Model answers" : "Worked solution") + "</h4>";
   q.parts.forEach((p) => {
     h += '<div class="mpart"><p class="mk-q"><b>(' + esc(p.k) + ")</b> " + esc(p.prompt) + (p.skill ? ' <span class="skill">' + esc(p.skill) + "</span>" : "") + "</p>";
     if (p.tea)
@@ -6241,7 +6273,7 @@ function ptSectionHTML() {
       )
       .join("") +
     "</div>";
-  h += '<p class="qtitle">Question ' + (hd.cur + 1) + " of " + ids.length + ", " + TYPE_NAME[q.type] + "</p>";
+  h += '<p class="qtitle">Question ' + (hd.cur + 1) + " of " + ids.length + ", " + (q.laq ? "Long essay" : TYPE_NAME[q.type]) + "</p>";
   h += srcHTML(q.src ? sec.sources[q.src] : null);
   const nav =
     '<button class="btn sec" data-act="ptprev"' +
@@ -7419,6 +7451,7 @@ async function gemGradeWritten(q, s) {
   const extra = q.type === "saq" ? "" : "\n\nSTUDENT'S WORK AREA AND ANSWER BOX (answers for all parts may be here):\n" + [s.work || "", s.abox || ""].join("\n").trim();
   const prompt =
     "You are grading a high school student's written answer for practice, fairly like a teacher would. Each part is worth 1 point. Give the point when the answer is correct and specific, even if it's worded differently from the model answer. Ignore spelling. Don't give the point for vague, wrong or missing answers." +
+    (q.laq ? "\n\nThis is an AP World History long essay question (LAQ), split into its six rubric points: thesis, context, two evidence points, reasoning and complexity. Grade each part against its own rubric point." : "") +
     (q.stem ? "\n\nQUESTION: " + q.stem : "") +
     (q.lead ? "\n" + q.lead : "") +
     (q.data && q.data.length ? "\nDATA: " + q.data.join(" | ") : "") +
@@ -8192,7 +8225,7 @@ function resHTML(group) {
       qn++;
       ok += f;
       if (f0 !== null) done++;
-      const T = (byType[TYPE_NAME[q.type]] = byType[TYPE_NAME[q.type]] || { ok: 0, tot: 0, n: 0, q: 0 });
+      const T = (byType[(q.laq ? "Long essay" : TYPE_NAME[q.type])] = byType[(q.laq ? "Long essay" : TYPE_NAME[q.type])] || { ok: 0, tot: 0, n: 0, q: 0 });
       T.tot += w;
       T.q++;
       T.ok += f;
@@ -8286,7 +8319,7 @@ function resHTML(group) {
       "</b> " +
       esc(r.x.sec.name) +
       ", " +
-      esc(TYPE_NAME[r.q.type]) +
+      esc((r.q.laq ? "Long essay" : TYPE_NAME[r.q.type])) +
       ' <span class="skill">' +
       esc(topicOf(r.q)) +
       "</span><br>" +
