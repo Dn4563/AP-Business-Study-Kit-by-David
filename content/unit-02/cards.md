@@ -38,8 +38,10 @@
 | Customer acquisition cost (CAC) | The average spending needed to win one new buyer: marketing, advertising and sales spending ÷ the number of new buyers gained. | Cost per new customer. |
 | Customer lifetime value (CLV) | The estimated total one buyer will spend with a business over time; also called LTV. | What a loyal customer is worth. |
 | Relationship payoff | Strong, lasting ties with buyers lower acquisition cost (through referrals) and raise lifetime value (through repeat purchases). | CAC down, CLV up. |
+| LTV to CAC ratio | A healthy business earns at least 3 times as much from a customer over time as it spent to win that customer (3:1 or better). | Worth 3x what they cost. |
 | Data privacy risk | Collecting or using customer information in ways customers don't know about or understand. | They didn't know you had it. |
 | Data breach | Poor security that exposes customer information, leading to fraud, identity theft and a damaged reputation. | Unencrypted card numbers. |
+| Data transparency | Telling customers plainly what information is collected about them and how it will be used. | No hidden data. |
 
 # Deck 2: Consumer Behavior (2.2)
 
@@ -118,6 +120,8 @@
 | Primary research | New data a business collects itself, through surveys, interviews, focus groups, experiments, observations or A/B tests. | You collect it. |
 | Secondary research | Data someone else already gathered, such as government reports, census data, industry studies and commercial databases; cheaper and faster, but may not fit exactly. | Someone else collected it. |
 | Survey | The same questions asked of a large group, producing numbers you can count. | Many people, same questions. |
+| Random sampling | Choosing people so that everyone in the target population has the same chance of being picked. | Equal odds for all. |
+| Quota sampling | Choosing people so the sample's shares (by age, gender and so on) match the known shares of the population. | Same mix as the population. |
 | Focus group | A guided discussion with a handful of engaged or potential customers, producing in-depth reasons. | Small group, deep "why." |
 | Interview | In-depth questions asked of individual customers to learn their reasons. | One at a time, in depth. |
 | Experiment | A controlled test that measures what people actually do, not what they say. | Change one thing, measure. |
@@ -210,6 +214,7 @@
 | Cost-based pricing | Adding a set markup to what each unit takes to make; predictable profit, but it ignores what customers will pay. | Cost + markup. |
 | Competitive pricing | Setting the amount by rivals' prices, common with many sellers of similar products. | Southwest matching fares. |
 | Penetration pricing | Starting low, sometimes below cost, to win market share and recognition, then raising it later. | Disney+ at launch. |
+| Price skimming | Launching at a high amount to recover development spending, usually lowering it later as rivals arrive. | Start high, come down. |
 
 ## Markup and margin
 
@@ -242,6 +247,7 @@
 | Term | Definition | Hook |
 |---|---|---|
 | Pricing power | The ability to raise prices without losing customers; unique, differentiated products have more. | Raise it and they stay. |
+| Pricing power and competition | The more rivals sell similar products, the less a business can raise its price; the two move in opposite directions. | More rivals, less power. |
 | Price elasticity of demand | A measure of how much buying changes when the amount charged changes. | How much they react. |
 | Elastic demand | Buyers react strongly to a price change, which limits price increases. | Stretchy: they leave. |
 | Inelastic demand | Buyers barely react to a price change, which allows price increases. | Stiff: they stay. |
@@ -317,6 +323,8 @@
 | Term | Definition | Hook |
 |---|---|---|
 | Media advertising | Mass communication through TV, radio, print, billboards, websites or online platforms, reaching many people at once; best for awareness. | Reach many at once. |
+| Targeted advertising | Data-driven ads shown to chosen customers, such as search engine optimization (SEO) and social media ads, instead of one message to everyone. | Aimed, not broadcast. |
+| Search engine optimization (SEO) | Making a business's website show up higher when people search online for what it sells. | Found when they search. |
 | Social media | Platforms where users create, share and interact with content, such as Instagram and YouTube. | Users make the content. |
 | Personal selling | A salesperson working with a customer one-on-one to explain, answer questions and demonstrate. | Car dealership. |
 | Sales pitch | A short presentation of the value proposition meant to persuade. | Why buy it, fast. |

@@ -818,17 +818,17 @@
      "topic": "3.1 Protecting savings",
      "stem": "What is the MAIN risk of keeping her money in the payment app?",
      "options": [
+      "It isn't federally insured",
       "It charges an early withdrawal penalty",
       "It pays too much interest",
-      "It isn't federally insured",
       "It's a secured loan"
      ],
-     "ans": 2,
+     "ans": 0,
      "exp": "Mobile payment accounts usually aren't covered by FDIC/NCUA insurance.",
      "why": [
+      "",
       "That's a CD rule.",
       "It pays none.",
-      "",
       "It's not a loan."
      ],
      "src": "S1"
@@ -840,18 +840,18 @@
      "topic": "3.1 Inflation",
      "stem": "If inflation is 3%, what is the real return on the high-yield account?",
      "options": [
-      "1%",
       "7%",
       "4%",
-      "-1%"
+      "-1%",
+      "1%"
      ],
-     "ans": 0,
+     "ans": 3,
      "exp": "4% − 3% = 1%.",
      "why": [
-      "",
       "Subtract inflation.",
       "That's nominal.",
-      "Backwards."
+      "Backwards.",
+      ""
      ],
      "src": "S1"
     },
@@ -862,18 +862,18 @@
      "topic": "3.2 Managing debt",
      "stem": "Using the high-rate method, which debt should Marco pay extra on first?",
      "options": [
+      "The store card",
       "The car loan",
       "The credit card",
-      "All three equally",
-      "The store card"
+      "All three equally"
      ],
-     "ans": 3,
+     "ans": 0,
      "exp": "The highest APR (29%) costs the most per dollar.",
      "why": [
+      "",
       "Rate, not size, decides.",
       "21% is lower than 29%.",
-      "Doesn't target the costliest.",
-      ""
+      "Doesn't target the costliest."
      ],
      "src": "S2"
     },
@@ -952,16 +952,16 @@
      "options": [
       "Loan 1, by $80 a month",
       "Loan 2, by $80",
-      "They cost the same",
-      "Loan 2, by $2,880"
+      "Loan 2, by $2,880",
+      "They cost the same"
      ],
-     "ans": 3,
+     "ans": 2,
      "exp": "$320 × 36 = $11,520; $240 × 60 = $14,400; difference $2,880.",
      "why": [
       "Compare totals: $11,520 vs. $14,400.",
       "That's the monthly gap.",
-      "They don't.",
-      ""
+      "",
+      "They don't."
      ]
     },
     {
@@ -971,16 +971,16 @@
      "topic": "3.1 Incentives",
      "stem": "An employee at a nonprofit hospital wants to save for retirement AND for her toddler's college. Which pair fits?",
      "options": [
-      "403(b) and 529 plan",
       "401(k) and FSA plans",
+      "403(b) and 529 plan",
       "Roth IRA and HSA",
       "403(b) and FSA"
      ],
-     "ans": 0,
+     "ans": 1,
      "exp": "Nonprofit retirement = 403(b); education = 529.",
      "why": [
-      "",
       "401(k) is for-profit; FSA is for health.",
+      "",
       "HSA is for health.",
       "FSA is for health."
      ]
@@ -993,17 +993,17 @@
      "stem": "Without a bank account, Ken pays a 3% fee to cash each $900 paycheck, 26 times a year. What does this cost him yearly, and what idea does it show?",
      "options": [
       "$27, lifestyle inflation",
-      "$702, the poverty tax",
       "$702, an employer match",
-      "$270, real return"
+      "$270, real return",
+      "$702, the poverty tax"
      ],
-     "ans": 1,
+     "ans": 3,
      "exp": "$900 × 3% = $27 × 26 = $702: not having a bank account makes life more expensive.",
      "why": [
       "It's charged every paycheck, and it's a fee for being unbanked.",
-      "",
       "That's free money, not a cost.",
-      "Wrong math and idea."
+      "Wrong math and idea.",
+      ""
      ]
     },
     {
@@ -1025,6 +1025,48 @@
       "A costly loan for a want.",
       "Very expensive for a want.",
       "Small debts pile up."
+     ]
+    },
+    {
+     "id": "MB3-13",
+     "type": "mcq",
+     "skill": "Calculate",
+     "topic": "3.2 Loans",
+     "stem": "Sam took a $200,000 mortgage and has repaid $35,000 of principal. Interest is 6% a year. About how much interest builds up over the next year (before payments)?",
+     "options": [
+      "$12,000",
+      "$9,900",
+      "$2,100",
+      "$6,000"
+     ],
+     "ans": 1,
+     "exp": "Interest is charged on the principal still owed: 6% of $165,000 = $9,900.",
+     "why": [
+      "That's 6% of the original $200,000, not the balance.",
+      "",
+      "That's 6% of what he already repaid.",
+      "Not 6% of any balance here."
+     ]
+    },
+    {
+     "id": "MB3-14",
+     "type": "mcq",
+     "skill": "Evaluate",
+     "topic": "3.2 Mortgages",
+     "stem": "Rates are low now, but Ana's income is fixed and she plans to stay 20 years. Which choice is BEST?",
+     "options": [
+      "A fixed-rate mortgage",
+      "An ARM, for today's low rate",
+      "Rent forever",
+      "A payday loan for the down payment"
+     ],
+     "ans": 0,
+     "exp": "A fixed rate keeps payments predictable; the course advises against ARMs.",
+     "why": [
+      "",
+      "The ARM's rate can rise later, and her income can't.",
+      "Not a mortgage choice.",
+      "Very high cost."
      ]
     }
    ]

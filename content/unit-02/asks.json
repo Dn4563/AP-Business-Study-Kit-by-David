@@ -5598,5 +5598,325 @@
    ],
    "exp": "Higher ROAS = more revenue per ad dollar."
   }
+ ],
+ "LTV to CAC ratio": [
+  {
+   "q": "A meal-kit company spends $90 to win each new customer, and the average customer spends $180 with it before leaving. Using the course's rule of thumb, what should the company conclude?",
+   "right": "It is below the healthy 3:1 ratio",
+   "wrong": [
+    [
+     "It is healthy, because each customer brings in more money than the company spent to win them",
+     "2:1 is profitable but below the 3:1 benchmark."
+    ],
+    [
+     "It should stop marketing completely",
+     "Too extreme; it can lower CAC or raise LTV."
+    ],
+    [
+     "The ratio is 3:1",
+     "$180 / $90 = 2, so 2:1."
+    ]
+   ],
+   "exp": "Healthy is LTV at least 3 times CAC; $180 / $90 is only 2:1."
+  },
+  {
+   "q": "A gym's customer acquisition cost is $50. Under the 3:1 rule, what is the LOWEST lifetime value per member that would count as healthy?",
+   "right": "$150",
+   "wrong": [
+    [
+     "$53, since the gym only needs to earn a little more than it spent on each new member",
+     "That's barely above CAC, not 3 times it."
+    ],
+    [
+     "$100",
+     "That's only 2:1."
+    ],
+    [
+     "$16.67",
+     "That divides instead of multiplying."
+    ]
+   ],
+   "exp": "3 x $50 = $150."
+  }
+ ],
+ "Data transparency": [
+  {
+   "q": "A shopping app adds a short screen at sign-up: \"We save what you buy so we can suggest products. We never sell it.\" Which ethical data practice is this?",
+   "right": "Transparency",
+   "wrong": [
+    [
+     "Data security, because the app is making sure that hackers can never steal customer information",
+     "Security is protection; this is telling customers what's collected."
+    ],
+    [
+     "Price discrimination",
+     "Nothing about prices."
+    ],
+    [
+     "A data breach",
+     "A breach is exposure, not disclosure."
+    ]
+   ],
+   "exp": "Transparency means telling customers what data you collect and how you use it."
+  },
+  {
+   "q": "Customers are angry after learning that a fitness app shared their location data with advertisers. The app was never hacked. Which practice did it fail at?",
+   "right": "Being open about data use",
+   "wrong": [
+    [
+     "Keeping its servers secure, since sharing information with advertisers is the same as a data breach",
+     "No breach happened; customers weren't told."
+    ],
+    [
+     "Penetration pricing",
+     "Unrelated."
+    ],
+    [
+     "Quota sampling",
+     "Unrelated."
+    ]
+   ],
+   "exp": "The problem is hidden data use, a transparency failure."
+  }
+ ],
+ "Random sampling": [
+  {
+   "q": "A college wants students' views on dining. It puts every student's ID in a computer and picks 300 IDs at random. What is the main strength?",
+   "right": "Every student had an equal chance",
+   "wrong": [
+    [
+     "Only the students who care the most about dining get to answer, so the results are more detailed",
+     "That's a self-selected sample, which adds bias."
+    ],
+    [
+     "The answers will be qualitative",
+     "A survey gives numbers."
+    ],
+    [
+     "It costs nothing to run",
+     "Not the point."
+    ]
+   ],
+   "exp": "Random sampling gives every member of the population the same chance of being picked."
+  },
+  {
+   "q": "A coffee shop surveys the first 50 customers who walk in on a Monday morning and calls it a random sample. What's wrong?",
+   "right": "Not everyone had the same chance",
+   "wrong": [
+    [
+     "Nothing is wrong, because the shop did not choose any of the customers on purpose",
+     "Monday-morning customers can differ from others."
+    ],
+    [
+     "50 people is always too many",
+     "Size isn't the issue here."
+    ],
+    [
+     "It should have used a focus group",
+     "Doesn't fix who was picked."
+    ]
+   ],
+   "exp": "Weekend and afternoon customers had no chance, so it isn't random."
+  }
+ ],
+ "Quota sampling": [
+  {
+   "q": "A town is 60% adults and 40% teens. A store surveys 100 people: 60 adults and 40 teens. Which method is this?",
+   "right": "Quota sampling",
+   "wrong": [
+    [
+     "Random sampling, because the store did not know any of the people it asked before the survey",
+     "Picking set numbers per group is a quota."
+    ],
+    [
+     "A/B testing",
+     "That compares two versions."
+    ],
+    [
+     "Secondary research",
+     "The store collected it."
+    ]
+   ],
+   "exp": "Quota sampling matches the sample's shares to the population's."
+  },
+  {
+   "q": "A clothing brand's customers are 70% women. Its survey of 200 customers was 50% women. What should it change?",
+   "right": "Survey about 140 women and 60 men",
+   "wrong": [
+    [
+     "Survey only women, since they make up most of the brand's customers and buy the most clothing",
+     "That drops the 30% who are men."
+    ],
+    [
+     "Survey 400 people with the same mix",
+     "Bigger, but still the wrong mix."
+    ],
+    [
+     "Use a pie chart",
+     "A chart doesn't fix the sample."
+    ]
+   ],
+   "exp": "70% of 200 = 140 women, matching the customer base."
+  }
+ ],
+ "Price skimming": [
+  {
+   "q": "A company launches a new game console at $699, planning to cut the price once rivals release similar consoles. Which strategy?",
+   "right": "Price skimming",
+   "wrong": [
+    [
+     "Penetration pricing, because the company plans to change the console's price after the launch",
+     "Penetration starts low; this starts high."
+    ],
+    [
+     "Competitive pricing",
+     "No rivals yet to match."
+    ],
+    [
+     "Price gouging",
+     "Not an emergency."
+    ]
+   ],
+   "exp": "Skimming starts high to recover development costs, then lowers the price."
+  },
+  {
+   "q": "When does price skimming work BEST?",
+   "right": "A new product with few rivals",
+   "wrong": [
+    [
+     "A product that many competitors already sell at about the same price to the same customers",
+     "Rivals would undercut a high price."
+    ],
+    [
+     "During a natural disaster",
+     "That would be gouging."
+    ],
+    [
+     "When the goal is fast market share",
+     "That calls for penetration."
+    ]
+   ],
+   "exp": "Skimming needs early buyers willing to pay more before competition arrives."
+  }
+ ],
+ "Pricing power and competition": [
+  {
+   "q": "Five new bakeries open near Rosa's, all selling similar bread. What most likely happens to Rosa's pricing power?",
+   "right": "It falls",
+   "wrong": [
+    [
+     "It rises, because more bakeries in the area make bread more popular with everyone nearby",
+     "More similar rivals mean less power to raise prices."
+    ],
+    [
+     "It doesn't change",
+     "Competition affects it."
+    ],
+    [
+     "It becomes illegal",
+     "No."
+    ]
+   ],
+   "exp": "Pricing power moves opposite to competition."
+  },
+  {
+   "q": "Which business has the MOST pricing power?",
+   "right": "A drug maker with a patent",
+   "wrong": [
+    [
+     "A gas station on a corner with three other gas stations that sell the same fuel at similar prices",
+     "Many similar rivals, little power."
+    ],
+    [
+     "One of 40 phone-case sellers online",
+     "Lots of competition."
+    ],
+    [
+     "A farmer selling ordinary wheat",
+     "Identical products."
+    ]
+   ],
+   "exp": "A patent blocks rivals, so competition is low and pricing power is high."
+  }
+ ],
+ "Targeted advertising": [
+  {
+   "q": "A shoe brand pays to show its running-shoe ads only to people who recently searched for marathon training. Which promotion tool is this?",
+   "right": "Targeted advertising",
+   "wrong": [
+    [
+     "Mass-media advertising, because the ad is shown online where millions of people can see it every day",
+     "It reaches only chosen people, using data."
+    ],
+    [
+     "Public relations",
+     "It's paid, not earned."
+    ],
+    [
+     "Personal selling",
+     "No salesperson."
+    ]
+   ],
+   "exp": "Targeted advertising uses data to reach chosen customers."
+  },
+  {
+   "q": "A small local bakery has a tiny ad budget. Why might targeted ads beat a TV commercial?",
+   "right": "They reach likely buyers for less",
+   "wrong": [
+    [
+     "They reach far more people than TV does, since everyone in the country uses social media",
+     "TV has wider reach; targeting is about who, not how many."
+    ],
+    [
+     "They are always free",
+     "They cost money."
+    ],
+    [
+     "They need no data",
+     "They depend on data."
+    ]
+   ],
+   "exp": "Targeting spends money only on people likely to buy."
+  }
+ ],
+ "Search engine optimization (SEO)": [
+  {
+   "q": "BoardCraft sells skateboards only on its website, and its customers search online for boards. Which promotion method fits best?",
+   "right": "SEO",
+   "wrong": [
+    [
+     "A billboard on a highway, because many drivers pass by it and some of them might want to skate",
+     "Not aimed at people searching online."
+    ],
+    [
+     "Personal selling",
+     "No stores or reps."
+    ],
+    [
+     "A coupon in a newspaper",
+     "Wrong place for these buyers."
+    ]
+   ],
+   "exp": "SEO puts the site in front of people already searching (Unit 2 test key)."
+  },
+  {
+   "q": "After a bakery improves its website's SEO, what result would show it worked?",
+   "right": "It shows up higher in searches",
+   "wrong": [
+    [
+     "It gets a front-page newspaper story written by a reporter who visited the bakery last week",
+     "That's public relations."
+    ],
+    [
+     "Its prices go up",
+     "SEO doesn't set prices."
+    ],
+    [
+     "Its costs fall to zero",
+     "No."
+    ]
+   ],
+   "exp": "SEO's goal is ranking higher when people search."
+  }
  ]
 }

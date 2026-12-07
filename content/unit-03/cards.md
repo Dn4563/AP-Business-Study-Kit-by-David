@@ -133,6 +133,8 @@
 | Collateral | An asset a borrower pledges to back a loan, such as a house for a mortgage or a car for an auto loan. | What the lender can take. |
 | Secured loan | A loan backed by collateral that the lender may take if you don't repay, such as an auto loan or mortgage; usually lower interest. | Backed by an asset. |
 | Unsecured loan | A loan with no collateral, such as a credit card or most student loans; usually higher interest. | Backed by nothing but your word. |
+| Principal | The amount still owed on a loan, which is what interest is charged on. | The balance that earns interest. |
+| Fixed vs. adjustable-rate mortgage | A fixed rate never changes, so payments are predictable; an adjustable rate (ARM) can rise later, and the course advises against it. | Predictable vs. can rise. |
 | Why secured loans cost less | Collateral reduces the lender's risk, so the lender can charge a lower interest rate. | Less risk, lower rate. |
 | Down payment | Money paid up front toward a big purchase such as a car or home; a larger one means a smaller loan, less total interest and usually better terms. | Pay some now, borrow less. |
 | Loan terms | The interest rate or APR, fees, penalties, monthly payment and repayment period. | Read the fine print. |

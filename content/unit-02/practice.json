@@ -2385,16 +2385,16 @@
      "stem": "What is the estimated lifetime value (CLV) of an average member?",
      "options": [
       "$75 per member",
-      "$1,050",
       "$70",
+      "$1,050",
       "$1,125"
      ],
-     "ans": 1,
+     "ans": 2,
      "exp": "$70 × 15 months = $1,050.",
      "why": [
       "That's CAC.",
-      "",
       "That's one month.",
+      "",
       "That's 15 × $75."
      ],
      "src": "M1"
@@ -2406,16 +2406,16 @@
      "topic": "2.1 Customer relationships",
      "stem": "If the beginner class keeps the average member 3 months longer, which BEST describes the effect?",
      "options": [
-      "CLV rises by $210 a member",
       "CAC falls by $210 a member",
+      "CLV rises by $210 a member",
       "CLV falls, since the class costs $4,000",
       "Nothing changes"
      ],
-     "ans": 0,
+     "ans": 1,
      "exp": "3 extra months × $70 = $210 more per member.",
      "why": [
-      "",
       "Longer membership raises CLV; CAC is about winning members.",
+      "",
       "The class cost is separate from CLV.",
       "Members stay longer."
      ],
@@ -2450,17 +2450,17 @@
      "topic": "2.2 Cialdini",
      "stem": "Which TWO tactics use authority and scarcity?",
      "options": [
-      "Tactics 2 and 3",
       "Tactics 1, 3 and 4",
       "Tactics 3 and 4",
+      "Tactics 2 and 3",
       "Tactics 1 and 2"
      ],
-     "ans": 0,
+     "ans": 2,
      "exp": "The doctor (2) is authority; \"only 40 left\" (3) is scarcity.",
      "why": [
-      "",
       "Those are reciprocity and unity.",
       "4 is unity.",
+      "",
       "1 is reciprocity."
      ],
      "src": "M2"
@@ -2472,17 +2472,17 @@
      "topic": "2.2 Consumer behavior",
      "stem": "Given the price, how will a typical Northstar buyer MOST likely decide?",
      "options": [
-      "Rationally, comparing options",
       "On impulse, driven by scarcity",
       "By habit",
+      "Rationally, comparing options",
       "Routinely"
      ],
-     "ans": 0,
+     "ans": 2,
      "exp": "Expensive, consequential purchases are usually researched and compared.",
      "why": [
-      "",
       "A $2,200 purchase is a big, planned decision.",
       "It isn't a repeat purchase.",
+      "",
       "Not an everyday buy."
      ],
      "src": "M2"
@@ -2516,17 +2516,17 @@
      "topic": "2.5 Markup and margin",
      "stem": "At a $20 price, what is Maple & Moss's markup?",
      "options": [
+      "150%",
       "60% of the price",
       "12%",
-      "150%",
       "250%"
      ],
-     "ans": 2,
+     "ans": 0,
      "exp": "($20 − $8) ÷ $8 × 100 = 150%.",
      "why": [
+      "",
       "That's the profit margin.",
       "Not a formula here.",
-      "",
       "That's price ÷ cost × 100."
      ],
      "src": "M3"
@@ -2560,17 +2560,17 @@
      "topic": "2.5 Elasticity",
      "stem": "Moving from $16 to $20 cuts sales from 1,000 to 550. What does this show?",
      "options": [
+      "Demand is elastic, and revenue falls",
       "Demand is inelastic, and revenue rises",
       "Demand is elastic, and revenue rises",
-      "Demand is elastic, and revenue falls",
       "Nothing; revenue stays the same"
      ],
-     "ans": 2,
+     "ans": 0,
      "exp": "Revenue: $16 × 1,000 = $16,000 vs. $20 × 550 = $11,000. Buyers react strongly: elastic.",
      "why": [
+      "",
       "Revenue drops from $16,000 to $11,000.",
       "Revenue falls.",
-      "",
       "$16,000 vs. $11,000."
      ],
      "src": "M3"
@@ -2582,18 +2582,18 @@
      "topic": "2.5 Pricing strategy",
      "stem": "Given the shoppers' comments and the data, which pricing strategy fits Maple & Moss BEST?",
      "options": [
-      "Competitive pricing near $16",
       "Premium pricing at $24 a candle",
       "Value-based pricing at $20",
-      "Cost-based pricing at $8"
+      "Cost-based pricing at $8",
+      "Competitive pricing near $16"
      ],
-     "ans": 0,
+     "ans": 3,
      "exp": "With similar products and elastic demand, matching rivals' prices protects sales.",
      "why": [
-      "",
       "Shoppers see them as the same, and sales collapse at $24.",
       "Shoppers don't value them more than rivals'.",
-      "That leaves no profit."
+      "That leaves no profit.",
+      ""
      ],
      "src": "M3"
     },
@@ -2605,17 +2605,17 @@
      "stem": "Which research activity is secondary research?",
      "options": [
       "Research 4 only",
+      "Research 1",
       "Research 3",
-      "Research 2",
-      "Research 1"
+      "Research 2"
      ],
-     "ans": 3,
+     "ans": 1,
      "exp": "Reading data someone else gathered (an industry report) is secondary research.",
      "why": [
       "Peakside gathered that itself: primary.",
+      "",
       "Peakside ran it: primary.",
-      "Peakside asked: primary.",
-      ""
+      "Peakside asked: primary."
      ],
      "src": "M4"
     },
@@ -2626,16 +2626,16 @@
      "topic": "2.3 Bias",
      "stem": "What are the TWO problems with Research 2?",
      "options": [
-      "It's secondary data about what people actually do",
       "A leading question and a biased sample",
+      "It's secondary data about what people actually do",
       "It's too large a sample",
       "It's an A/B test"
      ],
-     "ans": 1,
+     "ans": 0,
      "exp": "\"Wouldn't you love…\" leads, and employees' children aren't representative.",
      "why": [
-      "Peakside collected it, and it's a stated opinion.",
       "",
+      "Peakside collected it, and it's a stated opinion.",
       "15 people is small.",
       "It's a survey."
      ],
@@ -2650,16 +2650,16 @@
      "options": [
       "A focus group",
       "Secondary research",
-      "An A/B test",
-      "An interview"
+      "An interview",
+      "An A/B test"
      ],
-     "ans": 2,
+     "ans": 3,
      "exp": "Showing real customers two versions and keeping the one that performs better is an A/B test.",
      "why": [
       "Real sales were compared.",
       "Peakside ran it.",
-      "",
-      "No questions were asked."
+      "No questions were asked.",
+      ""
      ],
      "src": "M4"
     },
@@ -2672,16 +2672,16 @@
      "options": [
       "A much larger survey with 1-to-5 star ratings",
       "Another A/B test",
-      "A government report",
-      "In-depth interviews with athletes"
+      "In-depth interviews with athletes",
+      "A government report"
      ],
-     "ans": 3,
+     "ans": 2,
      "exp": "Interviews and focus groups produce qualitative reasons.",
      "why": [
       "Ratings are quantitative; they don't explain why.",
       "Shows what, not why.",
-      "Not about their reasons.",
-      ""
+      "",
+      "Not about their reasons."
      ],
      "src": "M4"
     },
@@ -2692,17 +2692,17 @@
      "topic": "2.7 Metrics",
      "stem": "What is the email campaign's conversion rate (purchases ÷ clicks)?",
      "options": [
+      "10%",
       "0.5%",
       "5%",
-      "10%",
       "2%"
      ],
-     "ans": 2,
+     "ans": 0,
      "exp": "100 ÷ 1,000 = 10%.",
      "why": [
+      "",
       "Conversion here is purchases ÷ clicks.",
       "That's Instagram's.",
-      "",
       "That's Instagram's CTR."
      ],
      "src": "M5"
@@ -2714,18 +2714,18 @@
      "topic": "2.7 Metrics",
      "stem": "Which campaign has the higher return on ad spend (ROAS), and what is it?",
      "options": [
-      "Email, 6",
       "Instagram, 4",
       "Instagram, 8",
-      "Email, 3"
+      "Email, 3",
+      "Email, 6"
      ],
-     "ans": 0,
+     "ans": 3,
      "exp": "Email: $3,000 ÷ $500 = 6. Instagram: $8,000 ÷ $2,000 = 4.",
      "why": [
-      "",
       "More revenue isn't higher ROAS.",
       "$8,000 ÷ $2,000 = 4.",
-      "$3,000 ÷ $500 = 6."
+      "$3,000 ÷ $500 = 6.",
+      ""
      ],
      "src": "M5"
     },
@@ -2737,16 +2737,16 @@
      "stem": "Glow has $1,000 more. Why might it be WRONG to put it all into email, despite email's higher ROAS?",
      "options": [
       "Email isn't a kind of direct marketing at all",
-      "Every subscriber already gets each email",
       "Email's conversion rate is lower",
+      "Every subscriber already gets each email",
       "Instagram's ROAS is higher"
      ],
-     "ans": 1,
+     "ans": 2,
      "exp": "More spending can't reach new people on a list that's already fully reached.",
      "why": [
       "Email is direct marketing and is trackable.",
-      "",
       "It's higher, 10% vs. 5%.",
+      "",
       "It's lower."
      ],
      "src": "M5"
@@ -2758,16 +2758,16 @@
      "topic": "2.4 Product life cycle",
      "stem": "Which stage of the product life cycle are BoardCraft's boards in?",
      "options": [
-      "Growth",
       "Maturity",
+      "Growth",
       "Decline",
       "Introduction"
      ],
-     "ans": 1,
+     "ans": 0,
      "exp": "Leveled-off sales with several rivals = maturity.",
      "why": [
-      "Sales have now leveled off.",
       "",
+      "Sales have now leveled off.",
       "Sales haven't fallen.",
       "It's five years old."
      ],
@@ -2825,17 +2825,17 @@
      "stem": "Which item in a customer report is psychographic?",
      "options": [
       "They are 25 to 34 and live in cities",
+      "They value eco-friendly brands",
       "They spend $40 a month",
-      "They make up 30% of buyers",
-      "They value eco-friendly brands"
+      "They make up 30% of buyers"
      ],
-     "ans": 3,
+     "ans": 1,
      "exp": "Psychographics describe values, interests and lifestyles.",
      "why": [
       "Age and housing are demographics.",
+      "",
       "A spending figure.",
-      "A share, not a value.",
-      ""
+      "A share, not a value."
      ]
     },
     {
@@ -2845,16 +2845,16 @@
      "topic": "2.5 Legal limits",
      "stem": "After a hurricane, a store triples the price of bottled water. This is:",
      "options": [
-      "Dynamic pricing",
       "Price gouging",
+      "Dynamic pricing",
       "Penetration pricing",
       "A loss leader"
      ],
-     "ans": 1,
+     "ans": 0,
      "exp": "Sharp increases during an emergency are price gouging.",
      "why": [
-      "Extreme emergency increases can be illegal.",
       "",
+      "Extreme emergency increases can be illegal.",
       "That starts low.",
       "That's selling cheaply."
      ]
@@ -2867,17 +2867,17 @@
      "stem": "A drug company can sell its medicine only through licensed pharmacies. This is an example of:",
      "options": [
       "Exclusive distribution",
+      "A channel restriction",
       "Multichannel distribution",
-      "Price discrimination",
-      "A channel restriction"
+      "Price discrimination"
      ],
-     "ans": 3,
+     "ans": 1,
      "exp": "Laws can require some products to reach customers only through specific routes.",
      "why": [
       "The law, not the company, picks the channel.",
+      "",
       "Only one channel is allowed.",
-      "About price, not channel.",
-      ""
+      "About price, not channel."
      ]
     },
     {
@@ -2889,16 +2889,16 @@
      "options": [
       "Minimum viable product",
       "Positioning strategy",
-      "Generic product",
-      "Prototype"
+      "Prototype",
+      "Generic product"
      ],
-     "ans": 3,
+     "ans": 2,
      "exp": "A prototype tests design and function; an MVP tests demand.",
      "why": [
       "An MVP tests demand with real customers.",
       "That's about messaging.",
-      "That's unbranded.",
-      ""
+      "",
+      "That's unbranded."
      ]
     },
     {
@@ -2910,16 +2910,121 @@
      "options": [
       "A gas station on a street with five others",
       "A wheat farmer among thousands",
-      "The only pharmacy in a remote town",
-      "A T-shirt shop in a busy mall"
+      "A T-shirt shop in a busy mall",
+      "The only pharmacy in a remote town"
      ],
-     "ans": 2,
+     "ans": 3,
      "exp": "Few substitutes means buyers can't easily switch, so the seller can raise prices.",
      "why": [
       "Many substitutes nearby.",
       "A price taker.",
+      "Many similar stores.",
+      ""
+     ]
+    },
+    {
+     "id": "MB2-27",
+     "type": "mcq",
+     "skill": "Analyze",
+     "topic": "2.4 Life cycle and pricing",
+     "stem": "A tech firm spent $40 million developing a new kind of headset and has no direct rivals for at least a year. Which launch price strategy BEST fits?",
+     "options": [
+      "Penetration, then raise it once fans are loyal",
+      "Skimming, then lower it as rivals come",
+      "Competitive pricing at rivals' level",
+      "Cost-based with a small markup"
+     ],
+     "ans": 1,
+     "exp": "Skimming recovers development costs while there is no competition, then the price comes down.",
+     "why": [
+      "With no rivals and costs to recover, starting low gives up profit.",
       "",
-      "Many similar stores."
+      "There are no rivals to match.",
+      "Ignores what early buyers will pay."
+     ]
+    },
+    {
+     "id": "MB2-28",
+     "type": "mcq",
+     "skill": "Evaluate",
+     "topic": "2.1 Customer value",
+     "stem": "Two plans each win 500 customers. Plan X: CAC $40, LTV $100. Plan Y: CAC $80, LTV $280. Using the 3:1 benchmark, which is BEST?",
+     "options": [
+      "Plan X: its CAC is half of Y's",
+      "Both are healthy",
+      "Neither reaches 3:1",
+      "Plan Y, at 3.5 to 1"
+     ],
+     "ans": 3,
+     "exp": "X = 100/40 = 2.5:1 (below 3:1); Y = 280/80 = 3.5:1 (healthy).",
+     "why": [
+      "A low CAC alone isn't the test; X is only 2.5:1.",
+      "X is below 3:1.",
+      "Y is $280 / $80 = 3.5:1.",
+      ""
+     ]
+    },
+    {
+     "id": "MB2-29",
+     "type": "mcq",
+     "skill": "Evaluate",
+     "topic": "2.3 Sampling",
+     "stem": "A school is 25% seniors. A club surveys 100 students: 60 seniors and 40 others, picked from friends. Which change BEST fixes the sample?",
+     "options": [
+      "Survey 600 students with the same mix",
+      "Switch to a focus group of seniors",
+      "Ask only seniors",
+      "Survey 25 seniors and 75 others"
+     ],
+     "ans": 3,
+     "exp": "Quota sampling matches the school's 25/75 mix.",
+     "why": [
+      "Bigger, but still the wrong mix and still friends.",
+      "Smaller and even less representative.",
+      "Leaves out 75% of the school.",
+      ""
+     ]
+    },
+    {
+     "id": "MB2-30",
+     "type": "mcq",
+     "skill": "Analyze",
+     "topic": "2.7 Promotion",
+     "stem": "An online-only shop with a small budget wants buyers who are already searching for its product. Which tool is the BEST fit?",
+     "options": [
+      "A 30-second TV commercial",
+      "SEO for its website",
+      "Personal selling",
+      "A newspaper coupon"
+     ],
+     "ans": 1,
+     "exp": "SEO puts the shop in front of people searching online, at low cost.",
+     "why": [
+      "Expensive and not aimed at people searching.",
+      "",
+      "No stores or sales reps.",
+      "Reaches print readers, not online searchers."
+     ]
+    },
+    {
+     "id": "MB2-31",
+     "type": "mcq",
+     "skill": "Evaluate",
+     "topic": "2.1 Ethical data",
+     "stem": "An app was never hacked, but users learn it sold their location data in fine print. Which principle did it MOST clearly fail?",
+     "options": [
+      "Security",
+      "Reciprocity",
+      "Transparency",
+      "Quota sampling"
+     ],
+     "ans": 2,
+     "exp": "Transparency means telling customers plainly what's collected and how it's used.",
+     "why": [
+      "No breach happened; the data use was hidden.",
+      "A Cialdini principle, not a data practice.",
+      "",
+      "A research method."
      ]
     }
    ]
