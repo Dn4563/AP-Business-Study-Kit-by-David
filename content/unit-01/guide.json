@@ -242,80 +242,117 @@
  ],
  "cheat": [
   {
-   "title": "Formulas",
+   "title": "Big ideas",
    "kind": "list",
    "items": [
-    "Profit = revenue − total costs (negative = a loss).",
-    "Value captured per unit = price − cost to make it.",
-    "Market share = a firm's sales ÷ total market sales."
+    "A business creates value (solves a customer's problem) and captures value (charges more than it costs to make).",
+    "Ideas start from a customer problem, get tested as a cheap MVP, and improve through build-measure-learn.",
+    "Competitive advantage is why buyers pick you; barriers to entry keep rivals from copying it.",
+    "PESTEL factors are OUTSIDE forces; each is an opportunity or a threat.",
+    "Ethics depends on incentives: bad incentives push people to cheat; codes, training, accountability and leaders push back.",
+    "Business form decides liability, control and taxes; the supply chain decides cost and quality."
    ]
   },
   {
-   "title": "Pairs people mix up",
-   "kind": "table",
+   "title": "Must-know terms",
+   "kind": "list",
+   "items": [
+    "Customer vs. consumer: the buyer vs. the end user (can be different people).",
+    "Problem-solution fit: the product answers a specific customer problem.",
+    "Product-market fit: 40%+ of surveyed users would be \"very disappointed\" without it.",
+    "MVP: simplest version with only the core features; MMP: grown past the MVP, ready for a bigger segment.",
+    "MVP order: functional, reliable, usable, engaging.",
+    "Equilibrium price: where sellers wanting more meets buyers wanting less.",
+    "Barriers to entry: IP (patents, trademarks, copyrights), regulation, exclusive suppliers, high startup costs, limit pricing.",
+    "Vertical integration: owning several stages of making and selling (Apple).",
+    "Monopoly: one seller, no close substitutes.",
+    "Entrepreneur: takes on the risk of bringing a new product to market.",
+    "Outsourcing: paying an outside firm when you lack the setup to do it yourself."
+   ]
+  },
+  {
+   "title": "Comparisons",
    "rows": [
     [
      "This",
      "vs. this"
     ],
     [
-     "Customer: pays and decides",
-     "Consumer: uses it"
-    ],
-    [
      "Value creation: benefit to the customer",
      "Value capture: money the business keeps"
     ],
     [
-     "Problem-solution fit: it solves the problem",
-     "Product-market fit: enough demand to be viable"
+     "Vision: WHERE we're going and WHY",
+     "Mission: WHAT we do and HOW"
     ],
     [
      "Core values: what we believe",
-     "Core competencies: what we're best at"
+     "Core competencies: what we do better than rivals"
     ],
     [
-     "Vision: where and why",
-     "Mission: what and how"
+     "For-profit: profits go to owners",
+     "Non-profit: surplus reinvested by law"
     ],
     [
-     "Political: policy choices",
-     "Legal: specific laws"
+     "Internal stakeholders: employees, managers",
+     "External: customers, community, investors, suppliers"
     ],
     [
-     "Shortage: price rises",
-     "Surplus: price falls"
+     "Sole proprietorship / partnership: personal liability",
+     "LLC / corporation: owners protected"
+    ],
+    [
+     "C-corp: double taxation, most capital",
+     "S-corp: pass-through tax, 100 or fewer shareholders"
+    ],
+    [
+     "Artisan: skilled, small batches, unique",
+     "Mass production: fast, high volume, consistent"
+    ],
+    [
+     "Low-price leadership: scale, efficiency",
+     "High-quality differentiation: premium inputs, precision"
     ],
     [
      "Accounting: records the money",
-     "Finance: plans the money"
+     "Finance: plans and allocates it"
     ],
     [
-     "Artisan: handmade, unique",
-     "Mass production: many, cheap per unit"
+     "Political: policy (tariffs, subsidies)",
+     "Legal: specific laws (labeling, data protection)"
     ]
    ]
   },
   {
-   "title": "Test-taking reminders",
+   "title": "Cause and effect",
    "kind": "list",
    "items": [
-    "A company's own invention or hire is NOT a PESTEL factor.",
-    "Look for the BEST answer: several choices can sound true; pick the one the scenario supports.",
-    "Watch for answers that are too extreme (\"always,\" \"guarantees,\" \"eliminates all\").",
-    "Liability is the most tested idea in 1.7: unlimited (sole proprietorship, partnership) vs. limited (LLC, corporation)."
+    "Shortage → price rises; surplus → price falls.",
+    "Unpolished prototype → honest feedback → cheaper fixes before scaling (embrace friction).",
+    "Poor incentive structure (pay for results only) → pressure to falsify or hide data.",
+    "Exclusive agreements / restrictive distribution → rivals can't get supplies or shelf space → barrier to entry.",
+    "Supply chain risk (disaster, trade war, shortage) → higher costs or empty shelves.",
+    "Ethical choice frameworks: net benefit (most good overall), strategic alignment (fits our values), reputation."
    ]
   },
   {
-   "title": "Business Canvas lenses",
+   "title": "Formulas",
    "kind": "list",
    "items": [
-    "Customer: who we serve.",
-    "Product: what we sell and its value.",
-    "Market: rivals and alternatives.",
-    "Finance: revenue and costs.",
-    "Operations: making and delivering.",
-    "Organization: people and roles."
+    "Profit = revenue − total costs (negative = a loss).",
+    "Value captured per unit = price − cost to make it.",
+    "Market share = a firm's sales ÷ total market sales.",
+    "Supply chain: sourcing → manufacturing → warehousing → logistics → consumption."
+   ]
+  },
+  {
+   "title": "Common traps",
+   "kind": "list",
+   "items": [
+    "A company's own invention or hire is NOT a PESTEL factor (PESTEL is outside the firm).",
+    "Liability is the most-tested idea in 1.7: unlimited (sole prop., partnership) vs. limited (LLC, corporation).",
+    "Pick the BEST answer the scenario supports; watch for extremes (\"always\", \"guarantees\").",
+    "The customer who pays isn't always the consumer (parents buy, kids use)."
    ]
   }
  ]

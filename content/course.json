@@ -11,20 +11,19 @@
     "time": "8–10 A.M.",
     "extraTime": "Extended time: until 11 A.M. (+50%) or 12 P.M. (+100%)",
     "mins": 120,
-    "format": "50 multiple choice + 2 FRQs (the FRQs on Unit 2)",
-    "mc": 50,
-    "frq": {
-      "n": 2,
-      "units": [
-        "u2"
-      ]
+    "format": "90 multiple choice, no FRQ",
+    "mc": 90,
+    "pool": "all",
+    "mcPer": {
+      "u2": 60,
+      "u3": 30
     },
     "units": [
-      "u1",
       "u2",
       "u3"
     ],
-    "verify": "Date and time: school schedule. Format and units from David (Dec 4): Units 1, 2 and topics 3.1-3.2 (Unit 3 Part 1). The practice FRQs follow the Unit 2 test's Section II (a long scenario question worth 1 point per part, plus short 3-point questions); how the 2 midterm FRQs are scored is VERIFY."
+    "scope": "All of Unit 2 (2.1-2.7) and only Unit 3 topics 3.1 (Saving) and 3.2 (Borrowing, Credit and Debt). Unit 1 is not on it.",
+    "verify": "Date and time: school schedule. Scope (all of Unit 2 + 3.1-3.2) from the teacher's Dec 7 Classroom post. Format from David (Dec 8): 90 multiple choice, no FRQ, 2 hours; this is newer than the Dec 7 post, which said 2 FRQs from Unit 2."
   },
   "units": [
     {

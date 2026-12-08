@@ -422,82 +422,180 @@
  ],
  "cheat": [
   {
-   "title": "Formulas",
+   "title": "Big ideas",
    "kind": "list",
    "items": [
-    "CAC = marketing, advertising and sales costs ÷ number of new customers.",
-    "Markup = (price − cost) ÷ cost × 100.",
-    "Profit margin = (price − cost) ÷ price × 100.",
-    "Selling price from a markup = cost × (1 + markup). Example: $24 × 1.25 = $30.",
-    "CTR = clicks ÷ impressions × 100.",
-    "Conversion rate = conversions ÷ visitors × 100.",
-    "ROAS = ad revenue ÷ ad cost."
+    "Marketing mix = the 4 Ps: product, price, place, promotion.",
+    "Segment the market, pick a target, then build a customer profile of a typical buyer.",
+    "Buyers decide rationally (big purchases) or by routine (small ones); personal, psychological, social and situational factors push them.",
+    "Market research: decide what data you need (numbers or reasons), who collects it, and how you sample.",
+    "Products move through a life cycle; price strategy and promotion change with each stage.",
+    "Pricing power falls as competition rises; channels trade control for reach."
    ]
   },
   {
-   "title": "Pairs people mix up",
-   "kind": "table",
+   "title": "Must-know terms",
+   "kind": "list",
+   "items": [
+    "Demographics: measurable traits (age, income, household size).",
+    "Psychographics: interests, values, lifestyle.",
+    "CAC: cost of winning one new customer.",
+    "LTV (CLV): revenue a customer brings over the whole relationship.",
+    "Value proposition: WHO it serves, WHAT problem, HOW it's better.",
+    "Branding: name, logo, trademarks that set you apart and build loyalty.",
+    "Product development: ideation → validation → design → value proposition → production → launch.",
+    "Desirability, feasibility, viability: the three tests for a new product.",
+    "Random sampling: everyone has an equal chance; quota sampling: groups match the population's mix.",
+    "A/B test: compare two working versions; focus group: small, moderated, in-depth reasons.",
+    "Collusion: rivals secretly fix prices (illegal); price gouging: big hikes in a crisis; price discrimination: different prices, same product.",
+    "Specific channels: required by law (prescription drugs, alcohol, hazardous waste, medical devices)."
+   ]
+  },
+  {
+   "title": "Cialdini's 7 principles",
+   "rows": [
+    [
+     "Principle",
+     "Looks like"
+    ],
+    [
+     "Scarcity",
+     "\"Only 4 left\""
+    ],
+    [
+     "Authority",
+     "Dermatologist endorsement"
+    ],
+    [
+     "Consensus (social proof)",
+     "\"94% of customers…\""
+    ],
+    [
+     "Liking",
+     "Relatable people, About Us page"
+    ],
+    [
+     "Reciprocity",
+     "Free samples → urge to return the favor"
+    ],
+    [
+     "Consistency",
+     "Small yes leads to a bigger yes"
+    ],
+    [
+     "Unity",
+     "\"One of us\" groups (Harley-Davidson)"
+    ]
+   ]
+  },
+  {
+   "title": "Comparisons",
    "rows": [
     [
      "This",
      "vs. this"
     ],
     [
-     "Demographics: who (age, income)",
-     "Psychographics: why (values, lifestyle)"
+     "Quantitative: how many / how much",
+     "Qualitative: why / how"
     ],
     [
-     "Segmentation: slicing the pie",
-     "Targeting: picking a slice"
+     "Primary: you collect it (survey, A/B test)",
+     "Secondary: someone else's data (cheap, early)"
     ],
     [
-     "Quantitative: what, numbers",
-     "Qualitative: why, words"
+     "Skimming: high launch price",
+     "Penetration: low launch price for share"
     ],
     [
-     "Primary: you collect it",
-     "Secondary: someone else did"
+     "Value-based: perceived worth (Rolex)",
+     "Cost-based: cost + margin (contractors)"
     ],
     [
-     "Prototype: tests the product",
-     "MVP: tests the market"
+     "Competitive: match or beat rivals",
+     "Value-based: price on what buyers think it's worth"
     ],
     [
-     "Tagline: whole brand, long-term",
-     "Slogan: one campaign, can change"
+     "Direct: own site/stores, control + data",
+     "Indirect: retailers/wholesalers, reach + lower cost"
+    ],
+    [
+     "B2B: sells to businesses",
+     "B2C: sells to consumers"
+    ],
+    [
+     "Mass-media ad: paid, one-to-many",
+     "Targeted ad: data-driven (SEO, social)"
+    ],
+    [
+     "PR: earned media, goodwill",
+     "Sales promotion: short-term push (BOGO, coupons)"
+    ],
+    [
+     "Personal selling: face to face",
+     "Direct marketing: messages to a list (email, mail, text)"
     ],
     [
      "Markup: ÷ cost",
      "Margin: ÷ price"
-    ],
-    [
-     "Elastic: buyers react a lot",
-     "Inelastic: buyers barely react"
-    ],
-    [
-     "Direct: no middleman",
-     "Indirect: through intermediaries"
-    ],
-    [
-     "Sales promotion: act now",
-     "Public relations: goodwill, no sale asked"
-    ],
-    [
-     "Liking: someone you like",
-     "Unity: someone who is 'one of us'"
     ]
    ]
   },
   {
-   "title": "Test reminders",
+   "title": "Product life cycle",
+   "rows": [
+    [
+     "Stage",
+     "Sales and what to do"
+    ],
+    [
+     "Introduction",
+     "Launch; skim or penetrate"
+    ],
+    [
+     "Growth",
+     "Sales and profits rise; rivals enter"
+    ],
+    [
+     "Maturity",
+     "Flat, saturated; differentiate, build loyalty"
+    ],
+    [
+     "Decline",
+     "Falling; redesign, cut costs, or drop it"
+    ]
+   ]
+  },
+  {
+   "title": "Formulas",
+   "kind": "list",
+   "items": [
+    "LTV : CAC should be at least 3 : 1.",
+    "CAC = marketing, advertising and sales costs ÷ number of new customers.",
+    "Markup = (price − cost) ÷ cost × 100; selling price = cost × (1 + markup).",
+    "Profit margin = (price − cost) ÷ price × 100.",
+    "CTR = clicks ÷ impressions × 100; conversion rate = conversions ÷ visitors × 100.",
+    "ROAS = ad revenue ÷ ad cost."
+   ]
+  },
+  {
+   "title": "Charts and bad data",
+   "kind": "list",
+   "items": [
+    "Bar: compare items; stacked bar: totals + parts over time; line: trends over time; pie: parts of a whole.",
+    "Skewed data: sample too small, wrong audience, leading questions."
+   ]
+  },
+  {
+   "title": "Common traps",
    "kind": "list",
    "items": [
     "Classify a channel by the FINAL customer: cereal → grocery store → shoppers is B2C.",
-    "Value-based pricing usually means HIGH prices, not cheap ones.",
+    "Value-based pricing usually means HIGH prices.",
     "More substitutes → more elastic → less pricing power.",
-    "Maturity isn't dying: flat sales, defend share with innovation.",
+    "Maturity isn't dying: flat sales, defend share.",
     "Tools overlap: an emailed coupon is direct marketing AND a sales promotion.",
-    "A company's price below per-unit cost earns no profit."
+    "Customer data needs privacy, transparency and security (ethical data management)."
    ]
   }
  ]
