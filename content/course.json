@@ -23,7 +23,39 @@
       "u3"
     ],
     "scope": "All of Unit 2 (2.1-2.7) and only Unit 3 topics 3.1 (Saving) and 3.2 (Borrowing, Credit and Debt). Unit 1 is not on it.",
-    "verify": "Date and time: school schedule. Scope (all of Unit 2 + 3.1-3.2) from the teacher's Dec 7 Classroom post. Format from David (Dec 8): 90 multiple choice, no FRQ, 2 hours; this is newer than the Dec 7 post, which said 2 FRQs from Unit 2."
+    "verify": "Date and time: school schedule. Scope (all of Unit 2 + 3.1-3.2) from the teacher's Dec 7 Classroom post. Format from David (Dec 8): 90 multiple choice, no FRQ, 2 hours; this is newer than the Dec 7 post, which said 2 FRQs from Unit 2.",
+    "links": {
+      "title": "Kahoot practice",
+      "note": "Five Kahoots made for this midterm. Start with Math Practice; each one opens in a new tab.",
+      "items": [
+        {
+          "title": "Math Practice",
+          "detail": "20 questions plus 7 teaching slides",
+          "url": "https://create.kahoot.it/details/96ec4725-2d43-4886-93e4-278aed75b12e",
+          "start": true
+        },
+        {
+          "title": "Customers and Research",
+          "detail": "Topics 2.1–2.3, 20 questions",
+          "url": "https://create.kahoot.it/details/60adc6ec-d6f5-406a-9519-e50b0fe21969"
+        },
+        {
+          "title": "The 4 Ps",
+          "detail": "Topics 2.4–2.7, 20 questions",
+          "url": "https://create.kahoot.it/details/391b5c39-c486-42a6-a521-f751473c19d4"
+        },
+        {
+          "title": "Saving and Borrowing",
+          "detail": "Topics 3.1–3.2, 20 questions",
+          "url": "https://create.kahoot.it/details/05b6ec46-52bf-4e18-a7a9-6e74b455262f"
+        },
+        {
+          "title": "Full mixed review",
+          "detail": "All midterm topics, 40 questions",
+          "url": "https://create.kahoot.it/details/296ee6c8-ac3f-48c5-a68c-fc4efe02b3dd"
+        }
+      ]
+    }
   },
   "units": [
     {
