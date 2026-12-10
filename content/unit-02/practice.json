@@ -2352,6 +2352,121 @@
       "BoardCraft makes handmade skateboards that sell for $250 each, only through its own website. It launched five years ago; sales grew quickly for three years, but now four rivals sell similar boards for less and BoardCraft's sales have leveled off.",
       "A national sporting goods chain with 400 stores has offered to carry BoardCraft boards, paying BoardCraft $150 per board."
      ]
+    },
+    "M7": {
+     "title": "Trailhead Coffee: three ad channels",
+     "attr": "Practice scenario: CAC, LTV and channel contribution.",
+     "label": "Practice scenario written for this kit from your class materials; the company is made up.",
+     "paras": [
+      "Trailhead Coffee sells bean subscriptions online. Last quarter it tried three ad channels. The table shows what each cost and what the customers it brought in are worth."
+     ],
+     "table": [
+      [
+       "Channel",
+       "Marketing spend",
+       "New customers",
+       "Avg. spend per month",
+       "Avg. months subscribed"
+      ],
+      [
+       "Social ads",
+       "$6,000",
+       "200",
+       "$20",
+       "6"
+      ],
+      [
+       "Search ads",
+       "$4,000",
+       "50",
+       "$25",
+       "10"
+      ],
+      [
+       "Influencer posts",
+       "$9,000",
+       "150",
+       "$15",
+       "4"
+      ]
+     ]
+    },
+    "M8": {
+     "title": "Lumen Lamps: an A/B test",
+     "attr": "Practice scenario: conversion after refunds.",
+     "label": "Practice scenario written for this kit from your class materials; the company is made up.",
+     "paras": [
+      "Lumen Lamps tested two product pages for its desk lamp, each shown to 4,000 visitors. Page A promised \"ships tomorrow\"; Page B showed real customer photos. Some buyers later returned the lamp for a refund."
+     ],
+     "table": [
+      [
+       "Page",
+       "Visitors",
+       "Orders",
+       "Refunded orders"
+      ],
+      [
+       "A",
+       "4,000",
+       "240",
+       "60"
+      ],
+      [
+       "B",
+       "4,000",
+       "200",
+       "10"
+      ]
+     ]
+    },
+    "M9": {
+     "title": "Ridgeline Bottles: a price test",
+     "attr": "Practice scenario: profit at each price.",
+     "label": "Practice scenario written for this kit from your class materials; the company is made up.",
+     "paras": [
+      "Ridgeline makes insulated water bottles. Each bottle costs $6 to make (variable cost), and rent, salaries and equipment cost $8,000 a month no matter how many it sells (fixed costs). It tested four prices for a month each."
+     ],
+     "table": [
+      [
+       "Price",
+       "$12",
+       "$15",
+       "$18",
+       "$22"
+      ],
+      [
+       "Bottles sold per month",
+       "2,000",
+       "1,500",
+       "1,000",
+       "500"
+      ]
+     ]
+    },
+    "M10": {
+     "title": "Pathway Planners: a survey",
+     "attr": "Practice scenario: sampling and research.",
+     "label": "Practice scenario written for this kit from your class materials; the company is made up.",
+     "paras": [
+      "Pathway Planners wants to sell a $30 paper planner to high school students. It surveyed two groups and asked, \"Would you buy this planner?\""
+     ],
+     "table": [
+      [
+       "Who was asked",
+       "Number asked",
+       "Said yes"
+      ],
+      [
+       "Pathway's email newsletter subscribers",
+       "400",
+       "88%"
+      ],
+      [
+       "Students stopped outside two high schools",
+       "100",
+       "34%"
+      ]
+     ]
     }
    },
    "questions": [
@@ -2363,16 +2478,16 @@
      "stem": "What is Harbor's customer acquisition cost (CAC)?",
      "options": [
       "$70",
-      "$75",
       "$1,050",
+      "$75",
       "$9,000"
      ],
-     "ans": 1,
+     "ans": 2,
      "exp": "$9,000 ÷ 120 = $75 per new member.",
      "why": [
       "CAC is marketing spending ÷ new members.",
-      "",
       "That's CLV.",
+      "",
       "That's total spending."
      ],
      "src": "M1"
@@ -2407,17 +2522,17 @@
      "stem": "If the beginner class keeps the average member 3 months longer, which BEST describes the effect?",
      "options": [
       "CAC falls by $210 a member",
-      "CLV rises by $210 a member",
       "CLV falls, since the class costs $4,000",
-      "Nothing changes"
+      "Nothing changes",
+      "CLV rises by $210 a member"
      ],
-     "ans": 1,
+     "ans": 3,
      "exp": "3 extra months × $70 = $210 more per member.",
      "why": [
       "Longer membership raises CLV; CAC is about winning members.",
-      "",
       "The class cost is separate from CLV.",
-      "Members stay longer."
+      "Members stay longer.",
+      ""
      ],
      "src": "M1"
     },
@@ -2452,16 +2567,16 @@
      "options": [
       "Tactics 1, 3 and 4",
       "Tactics 3 and 4",
-      "Tactics 2 and 3",
-      "Tactics 1 and 2"
+      "Tactics 1 and 2",
+      "Tactics 2 and 3"
      ],
-     "ans": 2,
+     "ans": 3,
      "exp": "The doctor (2) is authority; \"only 40 left\" (3) is scarcity.",
      "why": [
       "Those are reciprocity and unity.",
       "4 is unity.",
-      "",
-      "1 is reciprocity."
+      "1 is reciprocity.",
+      ""
      ],
      "src": "M2"
     },
@@ -2474,16 +2589,16 @@
      "options": [
       "On impulse, driven by scarcity",
       "By habit",
-      "Rationally, comparing options",
-      "Routinely"
+      "Routinely",
+      "Rationally, comparing options"
      ],
-     "ans": 2,
+     "ans": 3,
      "exp": "Expensive, consequential purchases are usually researched and compared.",
      "why": [
       "A $2,200 purchase is a big, planned decision.",
       "It isn't a repeat purchase.",
-      "",
-      "Not an everyday buy."
+      "Not an everyday buy.",
+      ""
      ],
      "src": "M2"
     },
@@ -2494,18 +2609,18 @@
      "topic": "1.3 / 2.2 Influences on buying",
      "stem": "The scooter ban is MOST likely to affect bike sales because:",
      "options": [
-      "A legal change pushes riders to substitutes",
       "It's a psychological factor that changes commuters' feelings",
       "It will lower demand for e-bikes",
-      "It only affects in-store purchases"
+      "It only affects in-store purchases",
+      "A legal change pushes riders to substitutes"
      ],
-     "ans": 0,
+     "ans": 3,
      "exp": "Scooter riders need another way to commute, and e-bikes meet the same need.",
      "why": [
-      "",
       "It's a law, an outside factor.",
       "It should raise it.",
-      "Not situational."
+      "Not situational.",
+      ""
      ],
      "src": "M2"
     },
@@ -2516,16 +2631,16 @@
      "topic": "2.5 Markup and margin",
      "stem": "At a $20 price, what is Maple & Moss's markup?",
      "options": [
-      "150%",
       "60% of the price",
+      "150%",
       "12%",
       "250%"
      ],
-     "ans": 0,
+     "ans": 1,
      "exp": "($20 − $8) ÷ $8 × 100 = 150%.",
      "why": [
-      "",
       "That's the profit margin.",
+      "",
       "Not a formula here.",
       "That's price ÷ cost × 100."
      ],
@@ -2539,17 +2654,17 @@
      "stem": "At a $20 price, what is the profit margin?",
      "options": [
       "150%",
+      "60%",
       "40%",
-      "12%",
-      "60%"
+      "12%"
      ],
-     "ans": 3,
+     "ans": 1,
      "exp": "($20 − $8) ÷ $20 × 100 = 60%.",
      "why": [
       "That's markup.",
+      "",
       "That's cost ÷ price.",
-      "Not the formula.",
-      ""
+      "Not the formula."
      ],
      "src": "M3"
     },
@@ -2582,18 +2697,18 @@
      "topic": "2.5 Pricing strategy",
      "stem": "Given the shoppers' comments and the data, which pricing strategy fits Maple & Moss BEST?",
      "options": [
+      "Competitive pricing near $16",
       "Premium pricing at $24 a candle",
       "Value-based pricing at $20",
-      "Cost-based pricing at $8",
-      "Competitive pricing near $16"
+      "Cost-based pricing at $8"
      ],
-     "ans": 3,
+     "ans": 0,
      "exp": "With similar products and elastic demand, matching rivals' prices protects sales.",
      "why": [
+      "",
       "Shoppers see them as the same, and sales collapse at $24.",
       "Shoppers don't value them more than rivals'.",
-      "That leaves no profit.",
-      ""
+      "That leaves no profit."
      ],
      "src": "M3"
     },
@@ -2626,18 +2741,18 @@
      "topic": "2.3 Bias",
      "stem": "What are the TWO problems with Research 2?",
      "options": [
-      "A leading question and a biased sample",
       "It's secondary data about what people actually do",
       "It's too large a sample",
-      "It's an A/B test"
+      "It's an A/B test",
+      "A leading question and a biased sample"
      ],
-     "ans": 0,
+     "ans": 3,
      "exp": "\"Wouldn't you love…\" leads, and employees' children aren't representative.",
      "why": [
-      "",
       "Peakside collected it, and it's a stated opinion.",
       "15 people is small.",
-      "It's a survey."
+      "It's a survey.",
+      ""
      ],
      "src": "M4"
     },
@@ -2649,17 +2764,17 @@
      "stem": "Research 3 is BEST described as:",
      "options": [
       "A focus group",
+      "An A/B test",
       "Secondary research",
-      "An interview",
-      "An A/B test"
+      "An interview"
      ],
-     "ans": 3,
+     "ans": 1,
      "exp": "Showing real customers two versions and keeping the one that performs better is an A/B test.",
      "why": [
       "Real sales were compared.",
+      "",
       "Peakside ran it.",
-      "No questions were asked.",
-      ""
+      "No questions were asked."
      ],
      "src": "M4"
     },
@@ -2671,16 +2786,16 @@
      "stem": "Peakside wants to understand WHY athletes choose certain snacks. Which method fits BEST?",
      "options": [
       "A much larger survey with 1-to-5 star ratings",
-      "Another A/B test",
       "In-depth interviews with athletes",
+      "Another A/B test",
       "A government report"
      ],
-     "ans": 2,
+     "ans": 1,
      "exp": "Interviews and focus groups produce qualitative reasons.",
      "why": [
       "Ratings are quantitative; they don't explain why.",
-      "Shows what, not why.",
       "",
+      "Shows what, not why.",
       "Not about their reasons."
      ],
      "src": "M4"
@@ -2714,18 +2829,18 @@
      "topic": "2.7 Metrics",
      "stem": "Which campaign has the higher return on ad spend (ROAS), and what is it?",
      "options": [
+      "Email, 6",
       "Instagram, 4",
       "Instagram, 8",
-      "Email, 3",
-      "Email, 6"
+      "Email, 3"
      ],
-     "ans": 3,
+     "ans": 0,
      "exp": "Email: $3,000 ÷ $500 = 6. Instagram: $8,000 ÷ $2,000 = 4.",
      "why": [
+      "",
       "More revenue isn't higher ROAS.",
       "$8,000 ÷ $2,000 = 4.",
-      "$3,000 ÷ $500 = 6.",
-      ""
+      "$3,000 ÷ $500 = 6."
      ],
      "src": "M5"
     },
@@ -2737,16 +2852,16 @@
      "stem": "Glow has $1,000 more. Why might it be WRONG to put it all into email, despite email's higher ROAS?",
      "options": [
       "Email isn't a kind of direct marketing at all",
-      "Email's conversion rate is lower",
       "Every subscriber already gets each email",
+      "Email's conversion rate is lower",
       "Instagram's ROAS is higher"
      ],
-     "ans": 2,
+     "ans": 1,
      "exp": "More spending can't reach new people on a list that's already fully reached.",
      "why": [
       "Email is direct marketing and is trackable.",
-      "It's higher, 10% vs. 5%.",
       "",
+      "It's higher, 10% vs. 5%.",
       "It's lower."
      ],
      "src": "M5"
@@ -2758,17 +2873,17 @@
      "topic": "2.4 Product life cycle",
      "stem": "Which stage of the product life cycle are BoardCraft's boards in?",
      "options": [
-      "Maturity",
       "Growth",
       "Decline",
+      "Maturity",
       "Introduction"
      ],
-     "ans": 0,
+     "ans": 2,
      "exp": "Leveled-off sales with several rivals = maturity.",
      "why": [
-      "",
       "Sales have now leveled off.",
       "Sales haven't fallen.",
+      "",
       "It's five years old."
      ],
      "src": "M6"
@@ -2780,17 +2895,17 @@
      "topic": "2.6 Channels",
      "stem": "Which is the BEST evaluation of the sporting goods chain's offer?",
      "options": [
-      "More reach, but $100 less per board",
       "More money per board, since the chain pays more",
       "No change in control",
+      "More reach, but $100 less per board",
       "A direct channel"
      ],
-     "ans": 0,
+     "ans": 2,
      "exp": "An indirect channel brings 400 stores of reach but less money per unit and less control.",
      "why": [
-      "",
       "$150 vs. $250 means less per board.",
       "BoardCraft loses control of display and price.",
+      "",
       "The chain is an intermediary."
      ],
      "src": "M6"
@@ -2802,16 +2917,16 @@
      "topic": "2.7 Promotion",
      "stem": "Each board is customized and costs $250. Which promotional tool is MOST likely to persuade a hesitant buyer?",
      "options": [
-      "A 10%-off coupon",
       "Personal selling",
+      "A 10%-off coupon",
       "A roadside billboard",
       "Publicity"
      ],
-     "ans": 1,
+     "ans": 0,
      "exp": "Consequential, custom purchases benefit from one-on-one explanation.",
      "why": [
-      "Promotions drive quick sales, not loyalty.",
       "",
+      "Promotions drive quick sales, not loyalty.",
       "Builds awareness, not a custom sale.",
       "Not controlled persuasion."
      ],
@@ -2825,16 +2940,16 @@
      "stem": "Which item in a customer report is psychographic?",
      "options": [
       "They are 25 to 34 and live in cities",
-      "They value eco-friendly brands",
       "They spend $40 a month",
+      "They value eco-friendly brands",
       "They make up 30% of buyers"
      ],
-     "ans": 1,
+     "ans": 2,
      "exp": "Psychographics describe values, interests and lifestyles.",
      "why": [
       "Age and housing are demographics.",
-      "",
       "A spending figure.",
+      "",
       "A share, not a value."
      ]
     },
@@ -2867,16 +2982,16 @@
      "stem": "A drug company can sell its medicine only through licensed pharmacies. This is an example of:",
      "options": [
       "Exclusive distribution",
-      "A channel restriction",
       "Multichannel distribution",
+      "A channel restriction",
       "Price discrimination"
      ],
-     "ans": 1,
+     "ans": 2,
      "exp": "Laws can require some products to reach customers only through specific routes.",
      "why": [
       "The law, not the company, picks the channel.",
-      "",
       "Only one channel is allowed.",
+      "",
       "About price, not channel."
      ]
     },
@@ -2889,16 +3004,16 @@
      "options": [
       "Minimum viable product",
       "Positioning strategy",
-      "Prototype",
-      "Generic product"
+      "Generic product",
+      "Prototype"
      ],
-     "ans": 2,
+     "ans": 3,
      "exp": "A prototype tests design and function; an MVP tests demand.",
      "why": [
       "An MVP tests demand with real customers.",
       "That's about messaging.",
-      "",
-      "That's unbranded."
+      "That's unbranded.",
+      ""
      ]
     },
     {
@@ -2908,18 +3023,18 @@
      "topic": "2.5 Pricing power",
      "stem": "Which business MOST likely has the most pricing power?",
      "options": [
+      "The only pharmacy in a remote town",
       "A gas station on a street with five others",
       "A wheat farmer among thousands",
-      "A T-shirt shop in a busy mall",
-      "The only pharmacy in a remote town"
+      "A T-shirt shop in a busy mall"
      ],
-     "ans": 3,
+     "ans": 0,
      "exp": "Few substitutes means buyers can't easily switch, so the seller can raise prices.",
      "why": [
+      "",
       "Many substitutes nearby.",
       "A price taker.",
-      "Many similar stores.",
-      ""
+      "Many similar stores."
      ]
     },
     {
@@ -3013,19 +3128,305 @@
      "topic": "2.1 Ethical data",
      "stem": "An app was never hacked, but users learn it sold their location data in fine print. Which principle did it MOST clearly fail?",
      "options": [
+      "Transparency",
       "Security",
       "Reciprocity",
-      "Transparency",
       "Quota sampling"
      ],
-     "ans": 2,
+     "ans": 0,
      "exp": "Transparency means telling customers plainly what's collected and how it's used.",
      "why": [
+      "",
       "No breach happened; the data use was hidden.",
       "A Cialdini principle, not a data practice.",
-      "",
       "A research method."
      ]
+    },
+    {
+     "id": "MB2-32",
+     "type": "mcq",
+     "skill": "Calculate",
+     "topic": "2.1 Customer value",
+     "stem": "What is the customer acquisition cost (CAC) for search ads?",
+     "options": [
+      "$250 (its LTV)",
+      "$80",
+      "$20",
+      "$4,000"
+     ],
+     "ans": 1,
+     "exp": "CAC = marketing spend ÷ new customers = $4,000 ÷ 50 = $80.",
+     "why": [
+      "That's LTV: $25 × 10.",
+      "",
+      "That's 200 ÷ 10 mixed up; CAC = $4,000 ÷ 50.",
+      "That's the total spend, not per customer."
+     ],
+     "src": "M7"
+    },
+    {
+     "id": "MB2-33",
+     "type": "mcq",
+     "skill": "Calculate",
+     "topic": "2.1 Customer value",
+     "stem": "What is the LTV : CAC ratio for social ads?",
+     "options": [
+      "6.7 : 1",
+      "4 : 1",
+      "1 : 4",
+      "2 : 1"
+     ],
+     "ans": 1,
+     "exp": "LTV = $20 × 6 = $120; CAC = $6,000 ÷ 200 = $30; $120 ÷ $30 = 4 : 1.",
+     "why": [
+      "Mixes up count and value; LTV $120 ÷ CAC $30.",
+      "",
+      "Upside down: LTV is on the left.",
+      "LTV is $20 × 6 = $120, not $60."
+     ],
+     "src": "M7"
+    },
+    {
+     "id": "MB2-34",
+     "type": "mcq",
+     "skill": "Evaluate",
+     "topic": "2.1 Customer value",
+     "stem": "Using the 3 : 1 rule, which channel should Trailhead cut or fix first?",
+     "options": [
+      "Influencer posts",
+      "Search ads, fewest customers",
+      "Social ads",
+      "None; all three beat 3 : 1"
+     ],
+     "ans": 0,
+     "exp": "Influencer LTV = $15 × 4 = $60 and CAC = $9,000 ÷ 150 = $60: 1 : 1, far below 3 : 1.",
+     "why": [
+      "",
+      "Few, but each is worth $250 for $80: about 3 : 1.",
+      "It has the best ratio, 4 : 1.",
+      "Influencer is only $60 : $60, 1 : 1."
+     ],
+     "src": "M7"
+    },
+    {
+     "id": "MB2-35",
+     "type": "mcq",
+     "skill": "Analyze data",
+     "topic": "2.7 Metrics",
+     "stem": "Subtracting each channel's spend from the total value of its customers (customers × LTV), which channel contributed the MOST?",
+     "options": [
+      "Influencer posts, $9,000",
+      "Search ads, $8,500",
+      "Social ads, $18,000",
+      "Social ads, $24,000"
+     ],
+     "ans": 2,
+     "exp": "Social: 200 × $120 − $6,000 = $18,000; search: 50 × $250 − $4,000 = $8,500; influencer: $0.",
+     "why": [
+      "150 × $60 − $9,000 = $0.",
+      "Correct math, but social is higher.",
+      "",
+      "Forgot to subtract the $6,000 spend."
+     ],
+     "src": "M7"
+    },
+    {
+     "id": "MB2-36",
+     "type": "mcq",
+     "skill": "Calculate",
+     "topic": "2.7 Metrics",
+     "stem": "What is Page A's conversion rate before refunds?",
+     "options": [
+      "4.5%",
+      "6%",
+      "25%",
+      "60%"
+     ],
+     "ans": 1,
+     "exp": "Conversion rate = orders ÷ visitors = 240 ÷ 4,000 = 6%.",
+     "why": [
+      "That's the net rate; before refunds it's 240 ÷ 4,000.",
+      "",
+      "That's refunds ÷ orders.",
+      "Mixes up refunds and visitors."
+     ],
+     "src": "M8"
+    },
+    {
+     "id": "MB2-37",
+     "type": "mcq",
+     "skill": "Evaluate",
+     "topic": "2.7 Metrics",
+     "stem": "Counting only orders that were NOT refunded, which page should Lumen keep?",
+     "options": [
+      "Page B: 4.75% vs. 4.5%",
+      "Page A: 6% vs. 5% orders",
+      "Page A: 180 vs. 190",
+      "Neither; the test was too small"
+     ],
+     "ans": 0,
+     "exp": "Net orders: A 240 − 60 = 180 (4.5%); B 200 − 10 = 190 (4.75%). B wins after refunds.",
+     "why": [
+      "",
+      "Gross rates ignore the 60 returns.",
+      "190 kept orders is more than 180.",
+      "4,000 visitors each is plenty here."
+     ],
+     "src": "M8"
+    },
+    {
+     "id": "MB2-38",
+     "type": "mcq",
+     "skill": "Apply",
+     "topic": "2.3 Data visualization",
+     "stem": "Lumen wants one chart showing each page's orders split into kept and refunded. Which chart fits BEST?",
+     "options": [
+      "A line graph over time",
+      "A pie chart",
+      "A single bar chart of visitors",
+      "A stacked bar chart"
+     ],
+     "ans": 3,
+     "exp": "A stacked bar compares items (pages) and the parts inside each (kept vs. refunded).",
+     "why": [
+      "Line graphs show trends over time.",
+      "A pie shows one whole, not two pages side by side.",
+      "Visitors are equal; it hides the split.",
+      ""
+     ],
+     "src": "M8"
+    },
+    {
+     "id": "MB2-39",
+     "type": "mcq",
+     "skill": "Calculate",
+     "topic": "2.5 Pricing strategy",
+     "stem": "Profit = (price − variable cost) × bottles sold − fixed costs. Which price earns the MOST profit?",
+     "options": [
+      "$12, for $24,000",
+      "$18, for $12,000",
+      "$22, for $8,000",
+      "$15, for $5,500"
+     ],
+     "ans": 3,
+     "exp": "$12: $4,000; $15: $9 × 1,500 − $8,000 = $5,500; $18: $4,000; $22: $0.",
+     "why": [
+      "Most revenue, but only $4,000 profit.",
+      "That skips the $8,000 fixed costs.",
+      "$16 × 500 − $8,000 = $0.",
+      ""
+     ],
+     "src": "M9"
+    },
+    {
+     "id": "MB2-40",
+     "type": "mcq",
+     "skill": "Calculate",
+     "topic": "2.5 Pricing strategy",
+     "stem": "What is Ridgeline's profit at $22?",
+     "options": [
+      "$11,000 from 500 bottles",
+      "$8,000",
+      "$0, it just breaks even",
+      "A $3,000 loss"
+     ],
+     "ans": 2,
+     "exp": "($22 − $6) × 500 = $8,000; $8,000 − $8,000 fixed = $0.",
+     "why": [
+      "Revenue isn't profit; subtract all costs.",
+      "That's (22 − 6) × 500, before fixed costs.",
+      "",
+      "$8,000 − $8,000 = $0."
+     ],
+     "src": "M9"
+    },
+    {
+     "id": "MB2-41",
+     "type": "mcq",
+     "skill": "Evaluate",
+     "topic": "2.5 Legal limits",
+     "stem": "Ridgeline's two biggest rivals suggest that all three companies agree to charge $22. What is the BEST response?",
+     "options": [
+      "Agree: it's just competitive pricing",
+      "Agree only if it's in writing",
+      "Refuse: it's illegal price fixing",
+      "Refuse: it's price gouging"
+     ],
+     "ans": 2,
+     "exp": "Competitors agreeing on prices is price fixing (collusion), which is illegal.",
+     "why": [
+      "Matching on your own is legal; agreeing together is not.",
+      "A written deal is still price fixing.",
+      "",
+      "Gouging is a spike during an emergency."
+     ],
+     "src": "M9"
+    },
+    {
+     "id": "MB2-42",
+     "type": "mcq",
+     "skill": "Analyze",
+     "topic": "2.3 Bias",
+     "stem": "Why is the 88% \"yes\" from newsletter subscribers MOST likely too high?",
+     "options": [
+      "A leading question in the survey",
+      "The sample is too small",
+      "It's secondary data",
+      "Sampling bias toward fans"
+     ],
+     "ans": 3,
+     "exp": "Subscribers already like the brand, so they over-count likely buyers; the student intercept shows 34%.",
+     "why": [
+      "\"Would you buy this planner?\" is neutral wording.",
+      "400 is the larger group.",
+      "Pathway collected it itself.",
+      ""
+     ],
+     "src": "M10"
+    },
+    {
+     "id": "MB2-43",
+     "type": "mcq",
+     "skill": "Recommend",
+     "topic": "2.3 Research",
+     "stem": "Pathway wants to learn WHY so many students said no. What should it do next?",
+     "options": [
+      "Survey 1,000 more newsletter subscribers",
+      "Buy an industry sales report",
+      "Interview a few students who said no",
+      "Cut the price to $15 first"
+     ],
+     "ans": 2,
+     "exp": "Qualitative interviews explain why; a bigger yes/no survey only counts.",
+     "why": [
+      "More of the biased group, and still no reasons.",
+      "Secondary data won't explain these students.",
+      "",
+      "Acts before learning the reason."
+     ],
+     "src": "M10"
+    },
+    {
+     "id": "MB2-44",
+     "type": "mcq",
+     "skill": "Apply",
+     "topic": "2.1 Customer data",
+     "stem": "From the interviews, the team writes \"Jordan, 16, plans everything on a phone, buys paper only for school.\" What is this?",
+     "options": [
+      "A customer persona",
+      "A random sample of students",
+      "A value proposition",
+      "Psychographic segmentation"
+     ],
+     "ans": 0,
+     "exp": "A persona is a named, typical buyer built from research, used to guide product and marketing.",
+     "why": [
+      "",
+      "A sample is who you ask; Jordan is a made-up buyer.",
+      "That states the problem and how you solve it.",
+      "Segmentation splits a market; Jordan describes one buyer."
+     ],
+     "src": "M10"
     }
    ]
   }

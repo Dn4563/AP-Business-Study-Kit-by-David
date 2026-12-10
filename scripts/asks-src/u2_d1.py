@@ -216,3 +216,12 @@ A = [
   ("More impressions", "No.")],
  "Breaches damage trust and reputation."),
 ]
+
+A += [
+("Customer persona", "After interviewing 12 renters, a furniture startup writes up \"Maya, 26, moves every year, has no car, wants pieces that fold flat.\" The team checks every new design against Maya. What did the team build?",
+ "A customer persona",
+ [("A random sample, since twelve renters were picked to stand in for all buyers", "A sample is who you survey; Maya is the made-up buyer built from the results."),
+  ("A focus group", "A focus group is a moderated discussion, not a written buyer."),
+  ("A value proposition", "That states what problem you solve and how; Maya is the buyer it is for.")],
+ "A persona turns research into one named, typical buyer the team designs and markets for."),
+]

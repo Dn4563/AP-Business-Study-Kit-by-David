@@ -24,6 +24,7 @@
 | Targeting | Choosing which customer group to focus on. | Picking which slice to eat. |
 | Target customers | The buyers most likely to purchase, chosen so marketing money isn't wasted. | Aim where the buyers are. |
 | Customer profile | A made-up description of one sample buyer that combines demographics, psychographics, wants, needs and preferences. | "Eco-Explorer Erika." |
+| Customer persona | A named, made-up buyer built from real research such as interviews, used by the team to decide what to build and how to market it. | The practice test's word for a customer profile. |
 | Digital data collection | Gathering information through online accounts, subscriber lists, click-tracking, cookies, purchase history and social media monitoring. | Data you collect from clicks. |
 | Traditional data collection | Gathering information by asking people directly through surveys, interviews and focus groups. | Data you collect by asking. |
 | Third-party data | Information about buyers purchased from outside firms that sell it. | Bought, not collected. |
@@ -136,6 +137,7 @@
 |---|---|---|
 | Leading question | Wording that pushes people toward an answer, such as "How much do you love…" instead of "Rate your satisfaction." | Neutral wording only. |
 | Unrepresentative sample | Surveying people who don't match the customers you're studying, such as asking only friends. | Asking the wrong people. |
+| Sampling bias | An error in how people are picked for research, so some customer groups are left out or over-counted and the results lean one way. | Surveying only newsletter fans. |
 | Bar chart | A graphic that compares separate items or categories, such as revenue from three products. | Compare items. |
 | Stacked bar chart | A graphic that compares items and the subcategories inside each, such as quarterly sales of three products. | Compare items and their parts. |
 | Line graph | A chart that shows a trend over time, such as sales from 2018 to 2023. | Over time. |
@@ -261,6 +263,7 @@
 |---|---|---|
 | Price gouging | Charging sharply more during an emergency when demand spikes; extreme increases can be illegal. | Tripling water after a hurricane. |
 | Price discrimination | Charging different groups different amounts for the same product; illegal when based on protected traits such as race, nationality or sex. | Some legal, some not. |
+| Price fixing | Competing sellers agreeing with each other on what to charge instead of setting prices on their own; it is illegal. | Rivals shake hands on $9.99. |
 
 # Deck 6: Place and Channels (2.6)
 

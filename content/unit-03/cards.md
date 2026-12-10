@@ -86,6 +86,11 @@
 |---|---|---|
 | Savings plan checklist | Set a specific goal, figure out how much you need and by when, decide how much you can save, name your barriers, consider inflation and the economy, choose a savings vehicle, and review the plan as life changes. | Goal, amount, time, vehicle, review. |
 | Emergency fund | Savings kept where you can reach them quickly, such as a high-yield savings or money market account, for unexpected costs. | Liquid money for surprises. |
+| Opportunity cost | The value of the next-best choice you give up when you decide how to use your money or time. | What the other choice would have paid. |
+| Simple interest | Interest figured only on the original amount: amount × rate × years. | No interest on interest. |
+| Interest after fees | What savings really earn once account fees are subtracted from the interest paid. | Fees eat the interest. |
+| Overdraft | Spending more than the balance in a checking account; the bank may cover it and charge a fee. | Below zero costs extra. |
+| Overdraft buffer | A cushion of extra money kept in checking (or moved in from savings) so a surprise bill doesn't push the balance below zero. | A cushion above zero. |
 
 # Deck 2: Borrowing, Credit and Debt (3.2)
 
@@ -155,6 +160,7 @@
 | Fair Credit Reporting Act | A law that controls who may see your credit report and why: lenders, landlords, employers, insurers and the government. | Who gets to look. |
 | Character (5 Cs) | A borrower's track record of paying on time. | Do you pay on time? |
 | Capacity (5 Cs) | A borrower's ability to repay, based on income and existing debt. | Can you afford it? |
+| Debt-to-income ratio (DTI) | Monthly debt payments divided by monthly income, as a percentage; lenders use it to judge whether a borrower can take on more debt. | Payments ÷ income. |
 | Capital (5 Cs) | The borrower's own money in the deal, such as a down payment. | Your own stake. |
 | Collateral (5 Cs) | An asset pledged to secure the loan. | What backs it. |
 | Conditions (5 Cs) | The broader economy and the purpose and terms of the loan. | The world around the loan. |

@@ -306,3 +306,12 @@ A = [
   ("Approval lowers his score", "Not the reason.")],
  "Being approved doesn't mean you can afford it; check total cost and payments first."),
 ]
+
+A += [
+("Debt-to-income ratio (DTI)", "A lender approves loans only if total monthly debt payments stay at or under 35% of monthly income. Rosa earns $3,000 a month and already pays $900 on debts. What is the most her new car payment can be?",
+ "$150",
+ [("$1,050, because 35% of her $3,000 income can go to the new payment alone", "The 35% covers ALL debt payments, including the $900."),
+  ("$900", "That's what she already pays."),
+  ("$315", "That's 35% of the $900.")],
+ "35% × $3,000 = $1,050 limit; $1,050 − $900 = $150 left for a new payment."),
+]

@@ -279,7 +279,10 @@
     "APR: yearly cost of borrowing; grace period: 20+ days with no interest if last balance paid in full.",
     "Credit score: 300–850; bureaus Equifax, TransUnion, Experian.",
     "Fair Credit Reporting Act: only lenders, landlords, employers, insurers and government (with a permissible purpose) may see your report.",
-    "Principal: the loan balance interest is charged on."
+    "Principal: the loan balance interest is charged on.",
+    "Opportunity cost: the value of the next-best choice you give up.",
+    "Overdraft: spending below zero in checking (fee); keep a buffer or move money from savings first.",
+    "Debt-to-income (DTI): monthly debt payments ÷ monthly income; it measures capacity."
    ]
   },
   {
@@ -348,7 +351,11 @@
     "Real wage change = wage change − inflation.",
     "Payday loan: $15 per $100 for 2 weeks ≈ 390% a year.",
     "Total loan cost = monthly payment × number of months.",
-    "Bigger down payment → smaller loan → less total interest."
+    "Bigger down payment → smaller loan → less total interest.",
+    "Emergency fund goal = months × fixed bills; still needed = goal − savings; months to get there = still needed ÷ monthly surplus.",
+    "Simple interest = amount × rate × years; real earnings = interest − fees.",
+    "DTI = all monthly debt payments ÷ monthly income; most new payment = limit % × income − current payments.",
+    "Cost of financing = monthly payment × months − cash price."
    ]
   },
   {

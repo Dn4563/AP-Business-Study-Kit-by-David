@@ -252,3 +252,12 @@ A = [
   ("Sales are rising", "A pie shows no trend.")],
  "75% held by two firms means a concentrated market."),
 ]
+
+A += [
+("Sampling bias", "A meal-kit company asks only people who already follow it on Instagram whether they'd pay more for organic kits; 82% say yes. What is the biggest problem with this result?",
+ "Sampling bias toward fans",
+ [("A leading question, because asking about organic food always pushes answers up", "The wording is neutral; the problem is who was asked."),
+  ("The sample is qualitative", "A yes/no percentage is quantitative data."),
+  ("It is secondary research", "The company collected it itself, so it is primary.")],
+ "Picking only followers over-counts the people who already like the brand, so the 82% leans high."),
+]

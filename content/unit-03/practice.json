@@ -764,6 +764,63 @@
        "Yes, by the car"
       ]
      ]
+    },
+    "S3": {
+     "title": "Jalen's budget",
+     "attr": "Practice scenario: emergency fund, overdrafts and fees.",
+     "label": "Practice scenario written for this kit from your class materials; the company is made up.",
+     "paras": [
+      "Jalen, 23, drives for a delivery app, so his pay changes each month. His fixed bills (rent, phone, car insurance, loan) are $1,500 a month, and he spends about $300 a month on food and gas. He has $1,200 saved and wants an emergency fund of 3 months of fixed bills."
+     ],
+     "table": [
+      [
+       "Month",
+       "Income"
+      ],
+      [
+       "January",
+       "$2,400"
+      ],
+      [
+       "February",
+       "$1,800"
+      ],
+      [
+       "March",
+       "$2,100"
+      ]
+     ]
+    },
+    "S4": {
+     "title": "Taylor's car decision",
+     "attr": "Practice scenario: debt-to-income and the cost of financing.",
+     "label": "Practice scenario written for this kit from your class materials; the company is made up.",
+     "paras": [
+      "Taylor earns $4,000 a month before taxes. She already pays $350 a month on a student loan and $150 on a credit card. Her credit union approves car loans only if ALL monthly debt payments stay at or under 35% of income.",
+      "She can finance a $12,800 used car now at $400 a month for 36 months, or wait 6 months, save up and pay $12,800 cash. While she waits she'll spend about $90 a month on rides."
+     ],
+     "table": [
+      [
+       "Item",
+       "Amount"
+      ],
+      [
+       "Monthly income",
+       "$4,000"
+      ],
+      [
+       "Student loan payment",
+       "$350"
+      ],
+      [
+       "Credit card payment",
+       "$150"
+      ],
+      [
+       "Lender's limit on all debt payments",
+       "35% of income"
+      ]
+     ]
     }
    },
    "questions": [
@@ -774,17 +831,17 @@
      "topic": "3.1 Saving",
      "stem": "What should Dani do FIRST with her paycheck savings to get the most from her employer?",
      "options": [
+      "Contribute 6% to get the full match",
       "Put everything into the 3-year CD instead",
       "Keep saving in the payment app",
-      "Contribute 6% to get the full match",
       "Skip the 401(k) until she's older"
      ],
-     "ans": 2,
+     "ans": 0,
      "exp": "An employer match is free money: 50 cents per dollar up to 6% of pay.",
      "why": [
+      "",
       "The match is an instant 50% return.",
       "It pays nothing and isn't insured.",
-      "",
       "She'd lose free money."
      ],
      "src": "S1"
@@ -818,16 +875,16 @@
      "topic": "3.1 Protecting savings",
      "stem": "What is the MAIN risk of keeping her money in the payment app?",
      "options": [
-      "It isn't federally insured",
       "It charges an early withdrawal penalty",
+      "It isn't federally insured",
       "It pays too much interest",
       "It's a secured loan"
      ],
-     "ans": 0,
+     "ans": 1,
      "exp": "Mobile payment accounts usually aren't covered by FDIC/NCUA insurance.",
      "why": [
-      "",
       "That's a CD rule.",
+      "",
       "It pays none.",
       "It's not a loan."
      ],
@@ -862,17 +919,17 @@
      "topic": "3.2 Managing debt",
      "stem": "Using the high-rate method, which debt should Marco pay extra on first?",
      "options": [
-      "The store card",
       "The car loan",
       "The credit card",
+      "The store card",
       "All three equally"
      ],
-     "ans": 0,
+     "ans": 2,
      "exp": "The highest APR (29%) costs the most per dollar.",
      "why": [
-      "",
       "Rate, not size, decides.",
       "21% is lower than 29%.",
+      "",
       "Doesn't target the costliest."
      ],
      "src": "S2"
@@ -885,17 +942,17 @@
      "stem": "Why does the car loan have the lowest APR?",
      "options": [
       "It has federal deposit insurance",
-      "The car is collateral",
       "It has the smallest balance",
-      "He pays it late"
+      "He pays it late",
+      "The car is collateral"
      ],
-     "ans": 1,
+     "ans": 3,
      "exp": "Collateral lowers the lender's risk, so secured loans charge less.",
      "why": [
       "Insurance covers deposits, not loans.",
-      "",
       "It has the largest.",
-      "That would raise rates."
+      "That would raise rates.",
+      ""
      ],
      "src": "S2"
     },
@@ -906,18 +963,18 @@
      "topic": "3.2 Creditworthiness",
      "stem": "Marco's two late payments mainly hurt which of the 5 Cs?",
      "options": [
+      "Character",
       "Capacity",
       "Capital",
-      "Collateral",
-      "Character"
+      "Collateral"
      ],
-     "ans": 3,
+     "ans": 0,
      "exp": "Character is the track record of paying on time.",
      "why": [
+      "",
       "Capacity is about income versus debt.",
       "That's his own money in a deal.",
-      "That's an asset.",
-      ""
+      "That's an asset."
      ],
      "src": "S2"
     },
@@ -928,17 +985,17 @@
      "topic": "3.2 Managing debt",
      "stem": "Marco moves his $4,000 card balance to a card with 0% APR for 12 months. What is the BEST evaluation?",
      "options": [
+      "It cuts interest if he pays it down",
       "It erases the debt like bankruptcy",
       "It raises his APR",
-      "It cuts interest if he pays it down",
       "It turns the debt into a secured loan"
      ],
-     "ans": 2,
+     "ans": 0,
      "exp": "A balance transfer lowers interest while he pays; the debt remains.",
      "why": [
+      "",
       "The debt still exists.",
       "It lowers it for a year.",
-      "",
       "Still unsecured."
      ],
      "src": "S2"
@@ -950,17 +1007,17 @@
      "topic": "3.2 Loan terms",
      "stem": "Loan 1: $320 a month for 36 months. Loan 2: $240 a month for 60 months. Which costs more in total, and by how much?",
      "options": [
+      "Loan 2, by $2,880",
       "Loan 1, by $80 a month",
       "Loan 2, by $80",
-      "Loan 2, by $2,880",
       "They cost the same"
      ],
-     "ans": 2,
+     "ans": 0,
      "exp": "$320 × 36 = $11,520; $240 × 60 = $14,400; difference $2,880.",
      "why": [
+      "",
       "Compare totals: $11,520 vs. $14,400.",
       "That's the monthly gap.",
-      "",
       "They don't."
      ]
     },
@@ -972,16 +1029,16 @@
      "stem": "An employee at a nonprofit hospital wants to save for retirement AND for her toddler's college. Which pair fits?",
      "options": [
       "401(k) and FSA plans",
-      "403(b) and 529 plan",
       "Roth IRA and HSA",
+      "403(b) and 529 plan",
       "403(b) and FSA"
      ],
-     "ans": 1,
+     "ans": 2,
      "exp": "Nonprofit retirement = 403(b); education = 529.",
      "why": [
       "401(k) is for-profit; FSA is for health.",
-      "",
       "HSA is for health.",
+      "",
       "FSA is for health."
      ]
     },
@@ -993,17 +1050,17 @@
      "stem": "Without a bank account, Ken pays a 3% fee to cash each $900 paycheck, 26 times a year. What does this cost him yearly, and what idea does it show?",
      "options": [
       "$27, lifestyle inflation",
+      "$702, the poverty tax",
       "$702, an employer match",
-      "$270, real return",
-      "$702, the poverty tax"
+      "$270, real return"
      ],
-     "ans": 3,
+     "ans": 1,
      "exp": "$900 × 3% = $27 × 26 = $702: not having a bank account makes life more expensive.",
      "why": [
       "It's charged every paycheck, and it's a fee for being unbanked.",
+      "",
       "That's free money, not a cost.",
-      "Wrong math and idea.",
-      ""
+      "Wrong math and idea."
      ]
     },
     {
@@ -1013,17 +1070,17 @@
      "topic": "3.2 Borrowing",
      "stem": "Which situation makes borrowing MOST reasonable, according to your slides?",
      "options": [
-      "A car needed to get to a new job",
       "A vacation on a 25% credit card",
       "A payday loan for concert tickets",
+      "A car needed to get to a new job",
       "Six buy-now-pay-later orders of clothes"
      ],
-     "ans": 0,
+     "ans": 2,
      "exp": "Borrowing helps with big needs that exceed income and savings, like a car for work.",
      "why": [
-      "",
       "A costly loan for a want.",
       "Very expensive for a want.",
+      "",
       "Small debts pile up."
      ]
     },
@@ -1035,17 +1092,17 @@
      "stem": "Sam took a $200,000 mortgage and has repaid $35,000 of principal. Interest is 6% a year. About how much interest builds up over the next year (before payments)?",
      "options": [
       "$12,000",
-      "$9,900",
       "$2,100",
-      "$6,000"
+      "$6,000",
+      "$9,900"
      ],
-     "ans": 1,
+     "ans": 3,
      "exp": "Interest is charged on the principal still owed: 6% of $165,000 = $9,900.",
      "why": [
       "That's 6% of the original $200,000, not the balance.",
-      "",
       "That's 6% of what he already repaid.",
-      "Not 6% of any balance here."
+      "Not 6% of any balance here.",
+      ""
      ]
     },
     {
@@ -1055,19 +1112,195 @@
      "topic": "3.2 Mortgages",
      "stem": "Rates are low now, but Ana's income is fixed and she plans to stay 20 years. Which choice is BEST?",
      "options": [
-      "A fixed-rate mortgage",
       "An ARM, for today's low rate",
+      "A fixed-rate mortgage",
       "Rent forever",
       "A payday loan for the down payment"
      ],
-     "ans": 0,
+     "ans": 1,
      "exp": "A fixed rate keeps payments predictable; the course advises against ARMs.",
      "why": [
-      "",
       "The ARM's rate can rise later, and her income can't.",
+      "",
       "Not a mortgage choice.",
       "Very high cost."
      ]
+    },
+    {
+     "id": "MB3-15",
+     "type": "mcq",
+     "skill": "Calculate",
+     "topic": "3.1 Saving",
+     "stem": "How much more does Jalen need to save to reach his emergency fund goal?",
+     "options": [
+      "$4,500, the full goal",
+      "$5,700",
+      "$3,300",
+      "$600"
+     ],
+     "ans": 2,
+     "exp": "Goal: 3 × $1,500 = $4,500; $4,500 − $1,200 = $3,300.",
+     "why": [
+      "He already has $1,200 saved.",
+      "Added the $1,200 instead of subtracting it.",
+      "",
+      "Used 3 × $300 instead of fixed bills."
+     ],
+     "src": "S3"
+    },
+    {
+     "id": "MB3-16",
+     "type": "mcq",
+     "skill": "Calculate",
+     "topic": "3.1 Saving",
+     "stem": "If Jalen saves whatever is left after bills and spending in an average month, about how long will it take to close the gap?",
+     "options": [
+      "About 5.5 months",
+      "11 months",
+      "2.2 months",
+      "8 months"
+     ],
+     "ans": 1,
+     "exp": "Average income $2,100 − $1,500 − $300 = $300 a month; $3,300 ÷ $300 = 11 months.",
+     "why": [
+      "January was his best month; use the average.",
+      "",
+      "Divided by $1,500 bills instead of the surplus.",
+      "Forgot the $300 spending."
+     ],
+     "src": "S3"
+    },
+    {
+     "id": "MB3-17",
+     "type": "mcq",
+     "skill": "Recommend",
+     "topic": "3.1 Saving",
+     "stem": "In February, Jalen's income just covered his costs and his checking balance hit $12. What is the BEST protection against overdraft fees in months like that?",
+     "options": [
+      "Put his savings in a 3-year CD instead",
+      "Pay bills with a payday loan",
+      "Keep a buffer of cash in checking",
+      "Turn off his low-balance alerts"
+     ],
+     "ans": 2,
+     "exp": "With uneven income, a buffer (or a planned transfer from savings) keeps checking above zero.",
+     "why": [
+      "Locked money can't cover a short month.",
+      "Very costly borrowing.",
+      "",
+      "That hides the problem."
+     ],
+     "src": "S3"
+    },
+    {
+     "id": "MB3-18",
+     "type": "mcq",
+     "skill": "Calculate",
+     "topic": "3.1 Where to keep savings",
+     "stem": "For his $3,000, Bank X pays 4% a year but charges $10 a month; Bank Y pays 3% with no fee. Which earns more in a year, after fees?",
+     "options": [
+      "Bank X, $120 a year",
+      "Bank Y, $90",
+      "Bank X, $110",
+      "They tie"
+     ],
+     "ans": 1,
+     "exp": "X: $3,000 × 4% = $120 − 12 × $10 = $0. Y: $3,000 × 3% = $90.",
+     "why": [
+      "$120 − $120 in fees = $0.",
+      "",
+      "Subtracted one month's fee, not twelve.",
+      "$0 vs. $90."
+     ],
+     "src": "S3"
+    },
+    {
+     "id": "MB3-19",
+     "type": "mcq",
+     "skill": "Calculate",
+     "topic": "3.2 Creditworthiness",
+     "stem": "Under the 35% rule, what is the largest car payment Taylor can be approved for?",
+     "options": [
+      "$1,400",
+      "$1,900",
+      "$400",
+      "$900"
+     ],
+     "ans": 3,
+     "exp": "35% × $4,000 = $1,400; $1,400 − $350 − $150 = $900.",
+     "why": [
+      "The 35% must also cover the $500 she already pays.",
+      "Added the debts instead of subtracting.",
+      "That's the payment offered, not the limit.",
+      ""
+     ],
+     "src": "S4"
+    },
+    {
+     "id": "MB3-20",
+     "type": "mcq",
+     "skill": "Calculate",
+     "topic": "3.2 Loan terms",
+     "stem": "How much more does financing the car cost than paying cash?",
+     "options": [
+      "$1,600",
+      "$400 a month",
+      "$14,400",
+      "$12,800"
+     ],
+     "ans": 0,
+     "exp": "$400 × 36 = $14,400; $14,400 − $12,800 = $1,600.",
+     "why": [
+      "",
+      "That's one month's payment.",
+      "That's the total paid, not the extra.",
+      "That's the price of the car."
+     ],
+     "src": "S4"
+    },
+    {
+     "id": "MB3-21",
+     "type": "mcq",
+     "skill": "Evaluate",
+     "topic": "3.1 Saving",
+     "stem": "Counting the rides she pays for while waiting as her opportunity cost, how much does Taylor come out ahead by waiting and paying cash?",
+     "options": [
+      "$1,600",
+      "$540",
+      "$2,140 ahead",
+      "$1,060"
+     ],
+     "ans": 3,
+     "exp": "Financing costs $1,600 extra; waiting costs $540 in rides; $1,600 − $540 = $1,060 ahead.",
+     "why": [
+      "Waiting also costs 6 × $90 = $540 in rides.",
+      "That's the cost of waiting, not the net gain.",
+      "Added the rides instead of subtracting.",
+      ""
+     ],
+     "src": "S4"
+    },
+    {
+     "id": "MB3-22",
+     "type": "mcq",
+     "skill": "Apply",
+     "topic": "3.2 Creditworthiness",
+     "stem": "The lender's 35% rule mainly measures which of the 5 Cs?",
+     "options": [
+      "Capacity",
+      "Character",
+      "Collateral",
+      "Capital"
+     ],
+     "ans": 0,
+     "exp": "Capacity is the ability to repay, judged from income compared with debt.",
+     "why": [
+      "",
+      "On-time history is character; this is income vs. debt.",
+      "That's the car pledged for the loan.",
+      "That's her own money in the deal."
+     ],
+     "src": "S4"
     }
    ]
   }

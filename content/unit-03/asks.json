@@ -902,6 +902,111 @@
    "exp": "Emergency money needs quick access plus some interest: high-yield savings or an MMA."
   }
  ],
+ "Opportunity cost": [
+  {
+   "q": "Leo can work a $90 Saturday shift or go to a free coding workshop that could help him land a better job. He picks the workshop. What is his opportunity cost?",
+   "right": "The $90 shift pay",
+   "wrong": [
+    [
+     "Nothing, because the coding workshop itself is free to attend",
+     "Free to attend still costs the pay he gave up."
+    ],
+    [
+     "The workshop's value",
+     "That's what he chose, not what he gave up."
+    ],
+    [
+     "$90 plus the workshop",
+     "Only the next-best choice counts."
+    ]
+   ],
+   "exp": "Opportunity cost is the value of the next-best choice given up: the $90 he didn't earn."
+  }
+ ],
+ "Simple interest": [
+  {
+   "q": "Mia puts $2,000 in an account that pays 3% simple interest a year. How much interest does she earn in 2 years?",
+   "right": "$120",
+   "wrong": [
+    [
+     "$60, since simple interest is only ever paid for a single year",
+     "That's one year; simple interest is amount × rate × years."
+    ],
+    [
+     "$121.80",
+     "That compounds; simple interest doesn't earn interest on interest."
+    ],
+    [
+     "$6",
+     "That multiplies 3% by 2 and forgets the $2,000."
+    ]
+   ],
+   "exp": "$2,000 × 0.03 × 2 = $120."
+  }
+ ],
+ "Interest after fees": [
+  {
+   "q": "Jon keeps $5,000 in an account paying 2% a year, but it charges a $5 monthly fee. What does he really earn in a year?",
+   "right": "$40",
+   "wrong": [
+    [
+     "$100, because fees are a separate charge and never change what savings earn",
+     "Fees come out of the same account: $100 − $60."
+    ],
+    [
+     "$95",
+     "That subtracts one month's fee, not twelve."
+    ],
+    [
+     "−$60",
+     "He still earns the $100 interest first."
+    ]
+   ],
+   "exp": "$5,000 × 2% = $100 interest; 12 × $5 = $60 in fees; $100 − $60 = $40."
+  }
+ ],
+ "Overdraft": [
+  {
+   "q": "Ava has $40 in checking. Her $65 phone bill auto-pays, and the bank covers it and charges a fee. What happened?",
+   "right": "An overdraft",
+   "wrong": [
+    [
+     "A balance transfer, because the bank moved the bill onto a lower-rate card",
+     "Nothing moved to a card; she spent below zero."
+    ],
+    [
+     "A grace period",
+     "That's interest-free time on a credit card."
+    ],
+    [
+     "Simple interest",
+     "A flat fee for going negative isn't interest."
+    ]
+   ],
+   "exp": "Spending more than the checking balance is an overdraft, and banks often charge a fee for it."
+  }
+ ],
+ "Overdraft buffer": [
+  {
+   "q": "Ben's pay lands on the 15th, but his $120 internet bill auto-pays on the 12th, when his checking balance often dips to about $80. What is the BEST fix?",
+   "right": "Keep $100 or more extra in checking",
+   "wrong": [
+    [
+     "Move all his savings into a CD so it earns a higher rate",
+     "A CD locks money up; the bill still overdrafts."
+    ],
+    [
+     "Stop checking his balance",
+     "That hides the problem."
+    ],
+    [
+     "Open a second credit card",
+     "Adds debt instead of a cushion."
+    ]
+   ],
+   "exp": "A buffer in checking, or a transfer from savings before the 12th, keeps the balance above zero."
+  }
+ ],
  "Credit": [
   {
    "q": "A store lets Ella take a $600 laptop home today and pay for it over the next six months. What is the store giving her?",
@@ -1971,6 +2076,27 @@
     ]
    ],
    "exp": "Being approved doesn't mean you can afford it; check total cost and payments first."
+  }
+ ],
+ "Debt-to-income ratio (DTI)": [
+  {
+   "q": "A lender approves loans only if total monthly debt payments stay at or under 35% of monthly income. Rosa earns $3,000 a month and already pays $900 on debts. What is the most her new car payment can be?",
+   "right": "$150",
+   "wrong": [
+    [
+     "$1,050, because 35% of her $3,000 income can go to the new payment alone",
+     "The 35% covers ALL debt payments, including the $900."
+    ],
+    [
+     "$900",
+     "That's what she already pays."
+    ],
+    [
+     "$315",
+     "That's 35% of the $900."
+    ]
+   ],
+   "exp": "35% × $3,000 = $1,050 limit; $1,050 − $900 = $150 left for a new payment."
   }
  ],
  "Principal": [

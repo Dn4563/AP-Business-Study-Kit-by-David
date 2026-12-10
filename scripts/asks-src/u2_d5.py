@@ -276,3 +276,12 @@ A = [
   ("Lower prices for seniors", "Legal.")],
  "Pricing based on race, nationality or sex is illegal discrimination."),
 ]
+
+A += [
+("Price fixing", "The three cement suppliers in a region meet and agree that none of them will sell below $140 a ton. Buyers have no cheaper option. What have the suppliers done?",
+ "Illegal price fixing",
+ [("Legal competitive pricing, since each supplier is simply matching what its rivals charge", "Matching on your own is legal; agreeing together is not."),
+  ("Price gouging", "Gouging is a sharp jump during an emergency."),
+  ("Penetration pricing", "That's a low price to win share, not an agreed floor.")],
+ "Rivals agreeing on prices (collusion) is price fixing, which antitrust law bans."),
+]

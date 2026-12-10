@@ -719,6 +719,27 @@
    "exp": "Breaches damage trust and reputation."
   }
  ],
+ "Customer persona": [
+  {
+   "q": "After interviewing 12 renters, a furniture startup writes up \"Maya, 26, moves every year, has no car, wants pieces that fold flat.\" The team checks every new design against Maya. What did the team build?",
+   "right": "A customer persona",
+   "wrong": [
+    [
+     "A random sample, since twelve renters were picked to stand in for all buyers",
+     "A sample is who you survey; Maya is the made-up buyer built from the results."
+    ],
+    [
+     "A focus group",
+     "A focus group is a moderated discussion, not a written buyer."
+    ],
+    [
+     "A value proposition",
+     "That states what problem you solve and how; Maya is the buyer it is for."
+    ]
+   ],
+   "exp": "A persona turns research into one named, typical buyer the team designs and markets for."
+  }
+ ],
  "Consumer behavior": [
   {
    "q": "A store owner asks why shoppers pick up snacks at the register but walk past the same snacks in aisle 5. Which field studies this?",
@@ -2277,6 +2298,27 @@
     ]
    ],
    "exp": "75% held by two firms means a concentrated market."
+  }
+ ],
+ "Sampling bias": [
+  {
+   "q": "A meal-kit company asks only people who already follow it on Instagram whether they'd pay more for organic kits; 82% say yes. What is the biggest problem with this result?",
+   "right": "Sampling bias toward fans",
+   "wrong": [
+    [
+     "A leading question, because asking about organic food always pushes answers up",
+     "The wording is neutral; the problem is who was asked."
+    ],
+    [
+     "The sample is qualitative",
+     "A yes/no percentage is quantitative data."
+    ],
+    [
+     "It is secondary research",
+     "The company collected it itself, so it is primary."
+    ]
+   ],
+   "exp": "Picking only followers over-counts the people who already like the brand, so the 82% leans high."
   }
  ],
  "Product (4 Ps)": [
@@ -4197,6 +4239,27 @@
     ]
    ],
    "exp": "Pricing based on race, nationality or sex is illegal discrimination."
+  }
+ ],
+ "Price fixing": [
+  {
+   "q": "The three cement suppliers in a region meet and agree that none of them will sell below $140 a ton. Buyers have no cheaper option. What have the suppliers done?",
+   "right": "Illegal price fixing",
+   "wrong": [
+    [
+     "Legal competitive pricing, since each supplier is simply matching what its rivals charge",
+     "Matching on your own is legal; agreeing together is not."
+    ],
+    [
+     "Price gouging",
+     "Gouging is a sharp jump during an emergency."
+    ],
+    [
+     "Penetration pricing",
+     "That's a low price to win share, not an agreed floor."
+    ]
+   ],
+   "exp": "Rivals agreeing on prices (collusion) is price fixing, which antitrust law bans."
   }
  ],
  "Brick-and-mortar": [

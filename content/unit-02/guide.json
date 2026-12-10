@@ -447,7 +447,9 @@
     "Desirability, feasibility, viability: the three tests for a new product.",
     "Random sampling: everyone has an equal chance; quota sampling: groups match the population's mix.",
     "A/B test: compare two working versions; focus group: small, moderated, in-depth reasons.",
-    "Collusion: rivals secretly fix prices (illegal); price gouging: big hikes in a crisis; price discrimination: different prices, same product.",
+    "Customer persona: a named, made-up buyer built from interviews; the team designs and markets for it.",
+    "Sampling bias: asking only some groups (e.g. newsletter fans), so results lean one way.",
+    "Price fixing (collusion): rivals agree on prices (illegal); price gouging: big hikes in a crisis; price discrimination: different prices, same product.",
     "Specific channels: required by law (prescription drugs, alcohol, hazardous waste, medical devices)."
    ]
   },
@@ -575,7 +577,10 @@
     "Markup = (price − cost) ÷ cost × 100; selling price = cost × (1 + markup).",
     "Profit margin = (price − cost) ÷ price × 100.",
     "CTR = clicks ÷ impressions × 100; conversion rate = conversions ÷ visitors × 100.",
-    "ROAS = ad revenue ÷ ad cost."
+    "ROAS = ad revenue ÷ ad cost.",
+    "Channel contribution = customers × LTV − that channel's marketing spend.",
+    "Net conversion = (orders − refunded orders) ÷ visitors × 100.",
+    "Profit at a price = (price − variable cost) × units sold − fixed costs. Highest revenue ≠ highest profit."
    ]
   },
   {
