@@ -65,7 +65,7 @@ SB = {
     ["Social ads", "$6,000", "200", "$20", "6"], ["Search ads", "$4,000", "50", "$25", "10"], ["Influencer posts", "$9,000", "150", "$15", "4"]]),
  "M8": tsrc("Lumen Lamps: an A/B test", "Practice scenario: conversion after refunds.",
    ["Lumen Lamps tested two product pages for its desk lamp, each shown to 4,000 visitors. Page A promised \"ships tomorrow\"; Page B showed real customer photos. Some buyers later returned the lamp for a refund."],
-   [["Page", "Visitors", "Orders", "Refunded orders"], ["A", "4,000", "240", "60"], ["B", "4,000", "200", "10"]]),
+   [["Page", "Visitors", "Orders", "Refunds"], ["A", "4,000", "240", "60"], ["B", "4,000", "200", "10"]]),
  "M9": tsrc("Ridgeline Bottles: a price test", "Practice scenario: profit at each price.",
    ["Ridgeline makes insulated water bottles. Each bottle costs $6 to make (variable cost), and rent, salaries and equipment cost $8,000 a month no matter how many it sells (fixed costs). It tested four prices for a month each."],
    [["Price", "$12", "$15", "$18", "$22"], ["Bottles sold per month", "2,000", "1,500", "1,000", "500"]]),
